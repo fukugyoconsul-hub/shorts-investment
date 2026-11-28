@@ -3355,5 +3355,22 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "TccCwwJwlQY"
+  },
+  {
+    "title": "デビットとクレジットの違いとは？",
+    "topics": [
+      "基礎:カード払いはプリペイド・デビット・クレジットの3種類で支払うタイミングが違う",
+      "仕組み:プリペイドとデビットは入金額や口座残高が上限、クレジットは審査で利用枠が決まる",
+      "注意点:クレジットだけは払った時点で自分のお金が動かない立て替えの信用取引"
+    ],
+    "date": "2026-11-28",
+    "publishedAt": "2026-12-01T23:00:00.000Z",
+    "videoId": "BlLqtCM5rN8",
+    "category": "決済",
+    "format": "kaisetsu",
+    "firstCardVariant": "old",
+    "chart": null,
+    "newsAngle": null,
+    "relatedMainVideoId": "sKOsRveCbos"
   }
 ]
