@@ -3372,5 +3372,22 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "sKOsRveCbos"
+  },
+  {
+    "title": "FXロスカットは損失を止める？",
+    "topics": [
+      "基礎:ロスカットは含み損が膨らむと業者が自動で強制決済する仕組みで、基準は証拠金維持率",
+      "仕組み:ドル円158.76円で1万通貨なら必要証拠金は約6万4千円、維持率が水準を割ると強制決済",
+      "注意点:ロスカットは損失の上限を保証せず、急変時は約定がずれて証拠金を超える不足金が出ることもある"
+    ],
+    "date": "2026-11-29",
+    "publishedAt": "2026-12-02T07:00:00.000Z",
+    "videoId": "LiTBS_CYipg",
+    "category": "FX",
+    "format": "kaisetsu",
+    "firstCardVariant": "new",
+    "chart": null,
+    "newsAngle": null,
+    "relatedMainVideoId": "d4nbxnh9gRw"
   }
 ]
