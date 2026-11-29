@@ -3389,5 +3389,20 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "d4nbxnh9gRw"
+  },
+  {
+    "title": "詐欺の高利回り、年利36％の落とし穴",
+    "topics": [
+      "日本10年国債2.75％という基準/複利で元本が増える数字の魔力/年利を見たら基準と比べるのがコツ"
+    ],
+    "date": "2026-11-29",
+    "publishedAt": "2026-12-02T23:00:00.000Z",
+    "videoId": "bqtQlQ1xia0",
+    "category": "詐欺",
+    "format": "qa",
+    "firstCardVariant": "old",
+    "chart": "IRLTLT01JPM156N",
+    "newsAngle": null,
+    "relatedMainVideoId": "_pNd50DvAN4"
   }
 ]
