@@ -3419,5 +3419,22 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "qT6uc7YwnrU"
+  },
+  {
+    "title": "平均貯蓄とは？中央値との差が大きい訳",
+    "topics": [
+      "基礎:平均値は合計÷人数、中央値は順に並べた真ん中の値",
+      "仕組み:10人中9人が100万円、1人が9100万円なら平均は1000万円",
+      "注意点:実は9人が平均を下回り中央値は100万円で、平均は一部の大きな値に引っ張られる"
+    ],
+    "date": "2026-11-30",
+    "publishedAt": "2026-12-03T23:00:00.000Z",
+    "videoId": "bkour5VN4so",
+    "category": "統計",
+    "format": "kaisetsu",
+    "firstCardVariant": "new",
+    "chart": null,
+    "newsAngle": null,
+    "relatedMainVideoId": "dRtz0b8U8gM"
   }
 ]
