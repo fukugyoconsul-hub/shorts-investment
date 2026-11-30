@@ -1,87 +1,80 @@
 {
-  "title": "詐欺の高利回り、年利36％の落とし穴",
+  "title": "含み益を急いで確定したくなる理由",
   "topics": [
-    "日本10年国債2.75％という基準/複利で元本が増える数字の魔力/年利を見たら基準と比べるのがコツ"
+    "含み益では安心を急ぎ損失には粘る/処分効果という心理の偏り/正体は利益と損失で感じ方が変わる錯覚"
   ],
-  "descriptionHook": "年利36％をうたう投資話はなぜ怪しい？日本の10年国債利回り2.75％と比べて、高利回り詐欺の仕組みを数字で確かめます。",
+  "descriptionHook": "含み益を早く確定したくなる心理「処分効果」を、損失回避の仕組みから初心者向けに解説します。",
   "tags": [
-    "投資詐欺",
-    "高利回り",
     "投資初心者",
-    "経済雑学",
-    "詐欺の手口",
-    "金融リテラシー",
-    "年利",
-    "国債利回り",
-    "複利",
-    "資産運用"
+    "投資心理",
+    "行動経済学",
+    "処分効果",
+    "損失回避",
+    "含み益",
+    "資産運用",
+    "経済雑学"
   ],
-  "seoNotes": "「投資詐欺」「高利回り」を軸に、検索されやすい「詐欺の手口」「投資初心者」「経済雑学」をタグ前方に配置し、タイトル前半に「詐欺の高利回り」を入れた。",
+  "seoNotes": "「含み益」「投資心理」「処分効果」を前方に置き、投資初心者や行動経済学など検索されやすい一般語のタグを先頭に並べた。",
   "segments": [
     {
       "id": "hook",
       "badge": null,
       "caption": [
-        "年利36％の投資話",
-        "本当に実在する？"
+        "含み益は早く確定したい",
+        "なぜか売りたくなる？"
       ],
-      "narration": "年利36％で運用できますと言われたら、あなたは信じますか？数字で確かめると、意外な事実が見えてきます。",
-      "pexelsQuery": "calculator money question"
+      "narration": "含み益が出ると、なぜか早く確定したくなる。この感覚が錯覚だと知っていますか？",
+      "pexelsQuery": "stock chart green profit"
     },
     {
       "id": "rank3",
       "badge": null,
       "caption": [
-        "日本の10年国債",
-        "利回り2.75％(2026年10月)"
+        "利益は確実に手にしたい",
+        "損失は先送りしたい"
       ],
-      "narration": "まず基準です。日本の10年国債のりまわりは、2026年10月の月平均で2.75％。国が借りるお金でも、この水準なんです。",
-      "pexelsQuery": "japan government bond finance"
+      "narration": "実は、利益が出た銘柄は早く手放し、損が出た銘柄は持ち続ける傾向が、投資家の取引データの研究で報告されています。",
+      "pexelsQuery": "investor looking at screen"
     },
     {
       "id": "rank2",
       "badge": null,
       "caption": [
-        "年利36％を複利なら",
-        "5年で約4.6倍"
+        "損失は利益の約2倍痛い",
+        "損失回避性"
       ],
-      "narration": "では年利36％が毎年続くとどうなるか。複利で計算すると、100万円は5年でおよそ460万円。実は、ここに大きな落とし穴があるんです。",
-      "pexelsQuery": "growing money chart coins"
+      "narration": "背景にあるのが、損失は同じ額の利益より約2倍痛いと感じる損失回避性です。ではなぜ、利益と損失で行動が逆になるのでしょうか。",
+      "pexelsQuery": "person thinking worried"
     },
     {
       "id": "rank1",
       "badge": null,
       "caption": [
-        "基準の約13倍",
-        "構造的に維持困難"
+        "正体は購入価格への固執",
+        "これが処分効果"
       ],
-      "narration": "36％は国債の約13倍です。この差を長く払い続けられる運用は現実的ではなく、配当が新規の出資金頼みなら、いずれ行き詰まります。高い数字を見たら、国債の利回りと比べるのがコツです。",
-      "pexelsQuery": "warning sign caution"
+      "narration": "答えは、購入価格を基準点にして、上なら利益、下なら損失と感じる錯覚です。これを処分効果と呼びます。ニュースで株価が動いたら、買値でなく今の値動きの理由を見るのがコツです。",
+      "pexelsQuery": "price tag decision"
     },
     {
       "id": "outro",
       "badge": null,
       "caption": [
-        "高い数字は基準と比較",
-        "情報提供が目的です"
+        "チャンネル登録で",
+        "お金の錯覚を数字で確認"
       ],
-      "narration": "情報提供が目的で、投資の勧誘ではありません。役に立ったらチャンネル登録を。あなたの意見もコメントで教えてください。",
-      "pexelsQuery": "subscribe notification smartphone"
+      "narration": "情報提供が目的で、投資の勧誘ではありません。チャンネル登録と、あなたの経験をコメントで教えてください。",
+      "pexelsQuery": "finance learning notebook"
     }
   ],
-  "chart": {
-    "seriesId": "IRLTLT01JPM156N",
-    "segment": "rank3",
-    "startYear": 2015,
-    "title": "日本10年国債利回り"
-  },
+  "chart": null,
   "newsAngle": null,
-  "category": "詐欺",
+  "category": "錯覚",
   "format": "qa",
-  "displayGenre": "詐欺",
+  "displayGenre": "錯覚",
   "relatedMainVideo": {
-    "id": "_pNd50DvAN4",
-    "title": "【これからFXを始める人へ】そもそもFXは稼げません。【プロスペクト理論】"
+    "id": "qT6uc7YwnrU",
+    "title": "やっぱり損切りは無し！FXで一番やってはいけない判断"
   },
-  "firstCardVariant": "old"
+  "firstCardVariant": "new"
 }
