@@ -3451,5 +3451,22 @@
     "chart": "DGS10",
     "newsAngle": "円相場、159円台後半で底堅い 米金利上昇と株高が支え",
     "relatedMainVideoId": "TccCwwJwlQY"
+  },
+  {
+    "title": "決算発表の日付とは？数字は何か月前？",
+    "topics": [
+      "基礎:決算は一定期間の成績を株主や債権者に報告する仕組みで、上場企業は3か月ごとに公表する",
+      "仕組み:損益計算書・貸借対照表・キャッシュフロー計算書の3表が示すもの",
+      "注意点:決算の締め日から発表まで45日以内が目安で、公表時点の数字はすでに過去のもの"
+    ],
+    "date": "2026-12-01",
+    "publishedAt": "2026-12-04T23:00:00.000Z",
+    "videoId": "vnDgimJBAZk",
+    "category": "決算",
+    "format": "kaisetsu",
+    "firstCardVariant": "old",
+    "chart": null,
+    "newsAngle": null,
+    "relatedMainVideoId": "GgjwCK32Pp8"
   }
 ]
