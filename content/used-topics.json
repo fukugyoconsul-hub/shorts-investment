@@ -3468,5 +3468,22 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "GgjwCK32Pp8"
+  },
+  {
+    "title": "為替介入とは？円安でも市場は動く？",
+    "topics": [
+      "基礎:為替介入は急変動をならすため政府が通貨を売買すること",
+      "仕組み:決定は財務大臣で実行は日銀、外貨準備を使う",
+      "注意点:介入は水準を決める道具ではなく一時的に動きをならすもの"
+    ],
+    "date": "2026-12-02",
+    "publishedAt": "2026-12-05T07:00:00.000Z",
+    "videoId": "lHmlT3z4sJk",
+    "category": "為替介入",
+    "format": "kaisetsu",
+    "firstCardVariant": "new",
+    "chart": "DEXJPUS",
+    "newsAngle": "為替市場で再燃する介入警戒感、円が対ドルで7月来安値の161円に迫る",
+    "relatedMainVideoId": "YCjXRSQY-UA"
   }
 ]
