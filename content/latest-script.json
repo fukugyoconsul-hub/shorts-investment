@@ -1,84 +1,87 @@
 {
-  "title": "譲渡損失は3年繰越できる？",
+  "title": "関税で物価が上がる？輸入品の仕組み",
   "topics": [
-    "基礎:株の譲渡損失は同年の利益と通算できる",
-    "仕組み:確定申告で最長3年間、翌年以降の利益と相殺できる",
-    "注意点:申告しないと繰越されず、NISA口座の損失は対象外"
+    "関税は輸入品への上乗せ課税/輸入業者から店頭価格へコストが転嫁される/負担は国内の買い手に回りやすい"
   ],
-  "descriptionHook": "株の譲渡損失を最長3年繰り越せる損失の繰越控除の仕組みと、確定申告が必要な理由を数字で解説します。",
+  "descriptionHook": "関税をかけると輸入品の値段が上がる仕組みを、ドル円159円の実データとあわせて数字で解説します。",
   "tags": [
-    "投資初心者",
-    "確定申告",
-    "株の税金",
-    "繰越控除",
-    "損益通算",
-    "譲渡損失",
-    "特定口座",
-    "NISA",
+    "関税",
+    "物価",
+    "貿易",
     "経済雑学",
-    "資産運用"
+    "投資初心者",
+    "輸入品",
+    "円安",
+    "保護貿易",
+    "自由貿易",
+    "貿易摩擦"
   ],
-  "seoNotes": "「譲渡損失」「繰越控除」「確定申告」「株の税金」を前方に置き、検索されやすい税金の一般語と「投資初心者」「資産運用」などの広いタグを組み合わせた。",
+  "seoNotes": "タイトル前方に検索されやすい「関税」「物価」を配置し、タグには「経済雑学」「投資初心者」の一般語と「輸入品」「保護貿易」など固有の語を組み合わせた。",
   "segments": [
     {
       "id": "hook",
       "badge": null,
       "caption": [
-        "株で100万円の損",
-        "その損、3年使える？"
+        "関税をかけると",
+        "なぜ値段が上がる？"
       ],
-      "narration": "株で100万円の損が出た年。実はその損、翌年以降の税金に使える場合があるのを、ご存じでしょうか。",
-      "pexelsQuery": "stock market loss chart"
+      "narration": "輸入品に100円の関税がかかると、お店の値札は100円以上上がるって、知っていますか？",
+      "pexelsQuery": "shipping containers port cargo",
+      "chart": null
     },
     {
       "id": "rank3",
       "badge": null,
       "caption": [
-        "譲渡損失の基礎",
-        "同年の利益と通算"
+        "関税は輸入時に",
+        "上乗せされる税金"
       ],
-      "narration": "株を売って出た損は譲渡損失と呼ばれます。同じ年の株の利益と合わせて計算でき、課税される利益が小さくなります。",
-      "pexelsQuery": "calculator tax documents"
+      "narration": "関税は、海外から品物を入れる時に国へ納める税金です。実は納めるのは外国の会社ではなく、品物を輸入する国内の業者なんです。",
+      "pexelsQuery": "customs inspection import goods",
+      "chart": null
     },
     {
       "id": "rank2",
       "badge": null,
       "caption": [
-        "繰越控除の仕組み",
-        "最長3年間の相殺"
+        "納めた税は",
+        "仕入れ値に加算"
       ],
-      "narration": "通算しても引ききれない損は、確定申告をすることで、翌年から最長3年間、株の利益から差し引けます。",
-      "pexelsQuery": "calendar year planning"
+      "narration": "輸入業者が納めた税は、仕入れ値に加わります。しかも為替が円安だと、円換算の仕入れ値はさらに膨らみます。ドル円は一年で156円台から159円台へ動きました。では、最終的に誰が負担するのでしょうか。",
+      "pexelsQuery": "warehouse supply chain trucks",
+      "chart": null
     },
     {
       "id": "rank1",
       "badge": null,
       "caption": [
-        "申告しないと消える",
-        "NISAの損は対象外"
+        "負担は国内の",
+        "買い手に回りやすい"
       ],
-      "narration": "実は、申告しなければ繰り越されません。特定口座で源泉徴収されていてもです。NISA口座の損失も対象外です。損が出た年は、申告の要否も一緒に確認するのがコツです。",
-      "pexelsQuery": "tax return form"
+      "narration": "答えは、国内の買い手です。企業が利益を削って吸収する場合もありますが、多くは価格に転嫁されます。ニュースで関税と聞いたら、為替や仕入れ値も一緒に見るのがコツです。",
+      "pexelsQuery": "supermarket shopping prices",
+      "chart": null
     },
     {
       "id": "outro",
       "badge": null,
       "caption": [
-        "制度は事実の確認から",
-        "チャンネル登録を"
+        "チャンネル登録で",
+        "数字の常識チェック"
       ],
-      "narration": "制度の事実を知るだけでも見え方は変わります。情報提供が目的で勧誘ではありません。チャンネル登録とコメントもぜひ。",
-      "pexelsQuery": "finance learning notebook"
+      "narration": "情報提供が目的で、投資の勧誘や助言ではありません。チャンネル登録と、あなたの意見のコメントもお待ちしています。",
+      "pexelsQuery": "calm city skyline sunset",
+      "chart": null
     }
   ],
   "chart": null,
   "newsAngle": null,
-  "category": "税金",
-  "format": "kaisetsu",
-  "displayGenre": "税金",
+  "category": "貿易",
+  "format": "qa",
+  "displayGenre": "貿易",
   "relatedMainVideo": {
-    "id": "dRtz0b8U8gM",
-    "title": "副業もNISAも勧めたのは国なのに…厚労省が保険料の議論"
+    "id": "YCjXRSQY-UA",
+    "title": "【経済・為替】「円高・円安」を世界一分かりやすく解説します！"
   },
   "firstCardVariant": "old"
 }
