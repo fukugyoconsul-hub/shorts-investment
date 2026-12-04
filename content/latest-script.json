@@ -1,87 +1,89 @@
 {
-  "title": "関税で物価が上がる？輸入品の仕組み",
+  "title": "物価上昇率とは？値段が戻らない理由",
   "topics": [
-    "関税は輸入品への上乗せ課税/輸入業者から店頭価格へコストが転嫁される/負担は国内の買い手に回りやすい"
+    "基礎:物価上昇率は物価水準の前年からの変化率",
+    "仕組み:上昇率3.2％でも前年の値段に積み上がる",
+    "注意点:上昇率が下がっても値段は戻らず水準は高いまま"
   ],
-  "descriptionHook": "関税をかけると輸入品の値段が上がる仕組みを、ドル円159円の実データとあわせて数字で解説します。",
+  "descriptionHook": "物価上昇率とは何か、上昇率が下がっても値段が元に戻らない理由を日本の公的統計の数字で解説します。",
   "tags": [
-    "関税",
-    "物価",
-    "貿易",
-    "経済雑学",
+    "物価上昇率",
+    "インフレ",
     "投資初心者",
-    "輸入品",
-    "円安",
-    "保護貿易",
-    "自由貿易",
-    "貿易摩擦"
+    "経済雑学",
+    "消費者物価指数",
+    "物価高",
+    "お金の価値",
+    "家計",
+    "デフレ",
+    "金融リテラシー"
   ],
-  "seoNotes": "タイトル前方に検索されやすい「関税」「物価」を配置し、タグには「経済雑学」「投資初心者」の一般語と「輸入品」「保護貿易」など固有の語を組み合わせた。",
+  "seoNotes": "タイトル前方に検索されやすい「物価上昇率」を置き、「インフレ」「消費者物価指数」「物価高」など一般的な語をタグに入れて幅広い検索に対応した。",
   "segments": [
     {
       "id": "hook",
       "badge": null,
       "caption": [
-        "関税をかけると",
-        "なぜ値段が上がる？"
+        "物価上昇率が下がれば",
+        "値段も下がる？"
       ],
-      "narration": "輸入品に100円の関税がかかると、お店の値札は100円以上上がるって、知っていますか？",
-      "pexelsQuery": "shipping containers port cargo",
-      "chart": null
+      "narration": "ニュースで物価の上昇が鈍ったと聞くと、値段も下がったと思いませんか。実は、数字の読み方には知らないと損する落とし穴があります。",
+      "pexelsQuery": "supermarket shopping prices"
     },
     {
       "id": "rank3",
       "badge": null,
       "caption": [
-        "関税は輸入時に",
-        "上乗せされる税金"
+        "物価上昇率とは",
+        "前年からの変化率"
       ],
-      "narration": "関税は、海外から品物を入れる時に国へ納める税金です。実は納めるのは外国の会社ではなく、品物を輸入する国内の業者なんです。",
-      "pexelsQuery": "customs inspection import goods",
-      "chart": null
+      "narration": "物価上昇率とは、物価の水準が前年と比べて何％変わったかを示す数字です。公的統計では消費者物価指数の前年比で表され、日本の2025年は3.2％でした。",
+      "pexelsQuery": "calculator statistics chart"
     },
     {
       "id": "rank2",
       "badge": null,
       "caption": [
-        "納めた税は",
-        "仕入れ値に加算"
+        "上昇率3.2％でも",
+        "値段は積み上がる"
       ],
-      "narration": "輸入業者が納めた税は、仕入れ値に加わります。しかも為替が円安だと、円換算の仕入れ値はさらに膨らみます。ドル円は一年で156円台から159円台へ動きました。では、最終的に誰が負担するのでしょうか。",
-      "pexelsQuery": "warehouse supply chain trucks",
-      "chart": null
+      "narration": "たとえば100円の品物が、3.2％の上昇で103.2円になります。翌年にさらに上がれば、その103.2円を土台にして計算されるため、上昇が続くほど水準は積み上がります。",
+      "pexelsQuery": "price tag increase store"
     },
     {
       "id": "rank1",
       "badge": null,
       "caption": [
-        "負担は国内の",
-        "買い手に回りやすい"
+        "上昇率が鈍っても",
+        "水準は戻らない"
       ],
-      "narration": "答えは、国内の買い手です。企業が利益を削って吸収する場合もありますが、多くは価格に転嫁されます。ニュースで関税と聞いたら、為替や仕入れ値も一緒に見るのがコツです。",
-      "pexelsQuery": "supermarket shopping prices",
-      "chart": null
+      "narration": "実は、上昇率が2％に下がっても、値段は下がらず、ゆっくり上がり続けているだけです。値段が前年より下がるのは前年比マイナスのときで、日本では2021年に物価上昇率がマイナス0.2％でした。ニュースで上昇率を見たら、水準も一緒に見るのがコツです。",
+      "pexelsQuery": "grocery receipt shopping"
     },
     {
       "id": "outro",
       "badge": null,
       "caption": [
-        "チャンネル登録で",
-        "数字の常識チェック"
+        "上昇率と水準は",
+        "別の話"
       ],
-      "narration": "情報提供が目的で、投資の勧誘や助言ではありません。チャンネル登録と、あなたの意見のコメントもお待ちしています。",
-      "pexelsQuery": "calm city skyline sunset",
-      "chart": null
+      "narration": "今回の内容は情報提供が目的で、投資の勧誘や助言ではありません。役に立ったらチャンネル登録を。あなたの値上げの実感もコメントで教えてください。",
+      "pexelsQuery": "person thinking money"
     }
   ],
-  "chart": null,
+  "chart": {
+    "seriesId": "FPCPITOTLZGJPN",
+    "segment": "rank1",
+    "startYear": 2015,
+    "title": "日本の物価上昇率"
+  },
   "newsAngle": null,
-  "category": "貿易",
-  "format": "qa",
-  "displayGenre": "貿易",
+  "category": "物価",
+  "format": "kaisetsu",
+  "displayGenre": "物価",
   "relatedMainVideo": {
     "id": "YCjXRSQY-UA",
     "title": "【経済・為替】「円高・円安」を世界一分かりやすく解説します！"
   },
-  "firstCardVariant": "old"
+  "firstCardVariant": "new"
 }
