@@ -1,82 +1,84 @@
 {
-  "title": "家計の固定費、見直し効果が続く理由",
+  "title": "MACDとは？2本の線の差で見る指標",
   "topics": [
-    "固定費と変動費の違い/節約の効果が続くかの差/一度の見直しが毎月自動で効く結論"
+    "基礎:MACDは短期と長期の移動平均線の差を示す指標",
+    "仕組み:MACD線とシグナル線の位置関係を見る",
+    "注意点:MACDは過去の値動きの計算で、方向を保証しない"
   ],
-  "descriptionHook": "家計の固定費と変動費の違いを、金額の比較で解説。見直し効果が毎月続く仕組みがわかります。",
+  "descriptionHook": "MACDとは何を計算した指標か、12日と26日の移動平均の差という仕組みを初心者向けに解説します。",
   "tags": [
-    "家計管理",
-    "節約",
-    "固定費",
-    "変動費",
+    "MACD",
     "投資初心者",
+    "テクニカル分析入門",
+    "移動平均線",
+    "シグナル線",
+    "チャートの見方",
     "経済雑学",
-    "家計簿",
-    "貯金",
-    "お金の基本",
-    "生活費"
+    "資産運用",
+    "ゴールデンクロス",
+    "指数平滑移動平均"
   ],
-  "seoNotes": "「家計管理」「節約」「固定費」を前方に置き、「投資初心者」「経済雑学」など一般的な検索語を混ぜた。タイトルは固定費と見直しを軸にした。",
+  "seoNotes": "タイトル前方に検索されやすい「MACD」「とは」を置き、タグには「投資初心者」「経済雑学」「資産運用」など一般的な語と「シグナル線」「移動平均線」など固有語を混ぜた。",
   "segments": [
     {
       "id": "hook",
       "badge": null,
       "caption": [
-        "節約が続かない人",
-        "共通する落とし穴"
+        "MACDの正体は",
+        "たった1つの引き算"
       ],
-      "narration": "毎月の食費を削っても貯金が増えない。実はその原因は、削る場所の選び方にあるって知っていますか？",
-      "pexelsQuery": "household budget notebook calculator"
+      "narration": "チャートに出てくるMACD、実は引き算1つでできています。ただ、この線には知らないと誤解しやすい落とし穴があるんです。",
+      "pexelsQuery": "stock chart analysis screen"
     },
     {
       "id": "rank3",
       "badge": null,
       "caption": [
-        "家計は2種類に分類",
-        "固定費と変動費"
+        "MACD線＝",
+        "12日EMA−26日EMA"
       ],
-      "narration": "家計の支出は、家賃や通信費のように毎月ほぼ一定の固定費と、食費や娯楽費のように月ごとに変わる変動費に分かれます。では、どちらを削るほうが楽なのでしょうか。",
-      "pexelsQuery": "monthly bills paper desk"
+      "narration": "MACDは、直近を重く見る12日と26日の指数平滑移動平均、EMAの差です。差がプラスなら短期が長期より上にあることを示します。",
+      "pexelsQuery": "line graph moving average"
     },
     {
       "id": "rank2",
       "badge": null,
       "caption": [
-        "変動費は毎月が勝負",
-        "意志力に頼る節約"
+        "MACD線を平均した",
+        "シグナル線は9日"
       ],
-      "narration": "変動費の節約は、使うたびに我慢と記録が必要です。たとえば月5000円を削る場合、毎月その判断を繰り返さなければならず、気を抜くと元に戻ります。",
-      "pexelsQuery": "grocery shopping supermarket"
+      "narration": "このMACD線をさらに9日間で平均した線がシグナル線です。二つの線の位置関係や交差を見ることで、勢いの変化を読み取ります。",
+      "pexelsQuery": "two lines crossing graph"
     },
     {
       "id": "rank1",
       "badge": null,
       "caption": [
-        "固定費は一度で自動",
-        "月1万円×10年=120万円"
+        "実は過去の計算",
+        "方向は教えない"
       ],
-      "narration": "実は固定費は一度見直せば、効果が毎月自動で続きます。月1万円の削減なら10年で120万円です。ニュースで物価高と聞いたら、支出の中の固定費の割合も一緒に見るのがコツです。",
-      "pexelsQuery": "saving money piggy bank coins"
+      "narration": "実は、MACDは過去の終値だけで計算した数字で、これからの方向を示すものではありません。ニュースで線が交差したと聞いたら、それは現在までの勢いの記録だと捉えるのがコツです。",
+      "pexelsQuery": "businessman looking at chart"
     },
     {
       "id": "outro",
       "badge": null,
       "caption": [
-        "節約は仕組みで続く",
-        "チャンネル登録"
+        "チャンネル登録で",
+        "指標の仕組みを理解"
       ],
-      "narration": "情報提供が目的で、投資の勧誘や助言ではありません。あなたの家計の固定費は何ですか？コメントで教えてください。チャンネル登録もお願いします。",
-      "pexelsQuery": "calm home living room"
+      "narration": "情報提供が目的で、売買の助言ではありません。チャンネル登録と、あなたの感想をコメントで教えてください。",
+      "pexelsQuery": "calm city skyline sunset"
     }
   ],
   "chart": null,
   "newsAngle": null,
-  "category": "家計",
-  "format": "qa",
-  "displayGenre": "家計",
+  "category": "テクニカル",
+  "format": "kaisetsu",
+  "displayGenre": "テクニカル",
   "relatedMainVideo": {
-    "id": "dRtz0b8U8gM",
-    "title": "副業もNISAも勧めたのは国なのに…厚労省が保険料の議論"
+    "id": "Q27Sf-LZEhU",
+    "title": "【FX】Twitterで見つけたMACD手法を検証したら結果がヤバすぎたwww【過去検証】"
   },
-  "firstCardVariant": "new"
+  "firstCardVariant": "old"
 }
