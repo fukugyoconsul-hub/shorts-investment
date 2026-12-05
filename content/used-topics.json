@@ -3581,5 +3581,22 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "Q27Sf-LZEhU"
+  },
+  {
+    "title": "米10年債5.08％とは？金利と債券の関係",
+    "topics": [
+      "基礎:債券は利率と満期が決まった借用証書で、利回りは価格との関係で動く",
+      "仕組み:既発債は市場金利が上がると見劣りして価格が下がる",
+      "注意点:米10年債利回りは1年で4.06％から5.08％へ上昇、満期まで持てば額面は戻るが途中売却は損益が出る"
+    ],
+    "date": "2026-12-05",
+    "publishedAt": "2026-12-08T23:00:00.000Z",
+    "videoId": "C_WQ-T7t82g",
+    "category": "債券",
+    "format": "kaisetsu",
+    "firstCardVariant": "new",
+    "chart": "DGS10",
+    "newsAngle": "「超低金利は終わった」…申煥鍾（シン・ファンジョン）顧問「巨額資産家は資産の60〜70%を米国債に」",
+    "relatedMainVideoId": "TccCwwJwlQY"
   }
 ]
