@@ -3681,5 +3681,20 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "d4nbxnh9gRw"
+  },
+  {
+    "title": "政策金利とは？預金金利が動く理由",
+    "topics": [
+      "政策金利は銀行同士の超短期の貸し借りの金利/日本の短期金利は1年で0.477%から1.227%へ上昇/預金や住宅ローンの金利は市場を通じて遅れて連動する"
+    ],
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-11T23:00:00.000Z",
+    "videoId": "1r_HtgZeXug",
+    "category": "中央銀行",
+    "format": "qa",
+    "firstCardVariant": "old",
+    "chart": "IRSTCI01JPM156N",
+    "newsAngle": "2026-12-08 12月日銀会合、利上げ到達点1.75%と2%に予想集まる",
+    "relatedMainVideoId": "YCjXRSQY-UA"
   }
 ]
