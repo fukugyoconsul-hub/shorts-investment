@@ -3664,5 +3664,22 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "_pNd50DvAN4"
+  },
+  {
+    "title": "CFDの税金とは？株の損と通算できる？",
+    "topics": [
+      "基礎:CFDの利益は申告分離課税で税率20.315％",
+      "仕組み:同じ区分の損益は通算でき、損失は確定申告で3年繰越できる",
+      "注意点:株の売買損益とは通算できず別々に計算される"
+    ],
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-11T07:00:00.000Z",
+    "videoId": "-p51DYU6bc0",
+    "category": "CFD",
+    "format": "kaisetsu",
+    "firstCardVariant": "old",
+    "chart": null,
+    "newsAngle": null,
+    "relatedMainVideoId": "d4nbxnh9gRw"
   }
 ]
