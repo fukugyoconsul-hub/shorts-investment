@@ -3747,5 +3747,22 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "Gd0uIJF8Ku4"
+  },
+  {
+    "title": "日経平均6万円目前！株価の見方3選",
+    "topics": [
+      "3位 日経平均は1年で50603円から59814円へ上昇",
+      "2位 PERは株価÷1株利益で株の割高感を測る物差し",
+      "1位 2026年6月に72366円の高値をつけた後の値動きと見方"
+    ],
+    "date": "2026-12-10",
+    "publishedAt": "2026-12-13T23:00:00.000Z",
+    "videoId": "6vCT2jSUrz0",
+    "category": "株式",
+    "format": "ranking",
+    "firstCardVariant": "new",
+    "chart": "NIKKEI225",
+    "newsAngle": null,
+    "relatedMainVideoId": null
   }
 ]
