@@ -3764,5 +3764,22 @@
     "chart": "NIKKEI225",
     "newsAngle": null,
     "relatedMainVideoId": null
+  },
+  {
+    "title": "流動性リスクとは？売れない怖さ",
+    "topics": [
+      "基礎:流動性リスクは売りたいときに売れないリスク",
+      "仕組み:取引が少ないと買値と売値の差が広がり価格が大きく動く",
+      "注意点:平時は気づけず、急落時に売買が滞る(2020年3月VIX82.7)"
+    ],
+    "date": "2026-12-11",
+    "publishedAt": "2026-12-14T07:00:00.000Z",
+    "videoId": "-WlQ285YGYc",
+    "category": "リスク",
+    "format": "kaisetsu",
+    "firstCardVariant": "old",
+    "chart": "VIXCLS",
+    "newsAngle": null,
+    "relatedMainVideoId": "sKOsRveCbos"
   }
 ]
