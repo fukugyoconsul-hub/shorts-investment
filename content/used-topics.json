@@ -3843,5 +3843,20 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": null
+  },
+  {
+    "title": "円安とは？円の価値が下がる理由",
+    "topics": [
+      "円安は円で見たドルの値段が上がること/1ドルの円の値段で見る為替レートの仕組み/円安は円の価値がドルに対して下がった状態という結論"
+    ],
+    "date": "2026-12-13",
+    "publishedAt": "2026-12-16T23:00:00.000Z",
+    "videoId": "lehqGW5nbpg",
+    "category": "金融用語",
+    "format": "qa",
+    "firstCardVariant": "new",
+    "chart": "DEXJPUS",
+    "newsAngle": "ドル／円は日米金融政策のスタンス見極め、株価がかく乱要因＝今週の外為市場",
+    "relatedMainVideoId": "YCjXRSQY-UA"
   }
 ]
