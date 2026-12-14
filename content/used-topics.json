@@ -3858,5 +3858,22 @@
     "chart": "DEXJPUS",
     "newsAngle": "ドル／円は日米金融政策のスタンス見極め、株価がかく乱要因＝今週の外為市場",
     "relatedMainVideoId": "YCjXRSQY-UA"
+  },
+  {
+    "title": "上場前の未公開株、なぜ詐欺が多い？",
+    "topics": [
+      "基礎:未公開株は取引所に上場していない会社の株で価格が公開されない",
+      "仕組み:上場すれば数倍という説明は買った時点で誰も約束できない",
+      "注意点:最大の問題は買った株を売る場所がなく換金できないこと"
+    ],
+    "date": "2026-12-14",
+    "publishedAt": "2026-12-17T07:00:00.000Z",
+    "videoId": "2xtygvnfvAw",
+    "category": "金融詐欺",
+    "format": "kaisetsu",
+    "firstCardVariant": "old",
+    "chart": null,
+    "newsAngle": null,
+    "relatedMainVideoId": "cDHLbyTW1jA"
   }
 ]
