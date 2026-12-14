@@ -3875,5 +3875,22 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "cDHLbyTW1jA"
+  },
+  {
+    "title": "金利0.5％差で総額いくら変わる？",
+    "topics": [
+      "基礎:住宅ローンの利息は借入残高×年利で計算し、元利均等では返済初期ほど利息の割合が大きい",
+      "仕組み:3000万円・35年・年1.0％なら月約8.5万円、総利息は約556万円(仮定の試算)",
+      "注意点:年1.5％なら月約9.2万円、総利息は約858万円で、0.5％差でも総額は約300万円違う"
+    ],
+    "date": "2026-12-14",
+    "publishedAt": "2026-12-17T23:00:00.000Z",
+    "videoId": "9kcjeER_C3k",
+    "category": "金利",
+    "format": "kaisetsu",
+    "firstCardVariant": "old",
+    "chart": null,
+    "newsAngle": null,
+    "relatedMainVideoId": "sKOsRveCbos"
   }
 ]
