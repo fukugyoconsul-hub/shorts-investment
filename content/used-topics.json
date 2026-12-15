@@ -3892,5 +3892,20 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "sKOsRveCbos"
+  },
+  {
+    "title": "ビットコイン半値？価格が荒れる理由",
+    "topics": [
+      "基礎:ビットコインは企業の利益や利払いのような裏付けを持たない暗号資産/仕組み:2025年10月の最高値124720ドルから約1年で45515ドルへ、需給と期待で価格が動く/注意点:仮に価格が半分になっても元に戻すには倍の上昇が必要という非対称性"
+    ],
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-18T07:00:00.000Z",
+    "videoId": "rOq2XfXYKrw",
+    "category": "暗号資産",
+    "format": "kaisetsu",
+    "firstCardVariant": "new",
+    "chart": "CBBTCUSD",
+    "newsAngle": null,
+    "relatedMainVideoId": "efGieI7HsrE"
   }
 ]
