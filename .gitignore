@@ -7,6 +7,7 @@ youtube-token.json
 tac633-token.json
 tac633-video-ids.json
 /tiktok-token.json
+content/tiktok-token.json
 service-account.json
 pipeline.log
 catchup.log

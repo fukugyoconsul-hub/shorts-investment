@@ -30,6 +30,12 @@ if (!CLIENT_KEY || !CLIENT_SECRET) {
   process.exit(1);
 }
 
+// 2026-12-17: 公開リポジトリに認証情報を置かないよう、tiktok-token.json をリポジトリから外した（ユーザー指示「一旦外して」）。
+// ファイルが無い間は TikTok への投稿をしない（再開するときは認証をやり直し、公開リポジトリには置かない）
+if (!fs.existsSync(tokenPath)) {
+  console.log("TikTok: 認証ファイルが無いため投稿しません（停止中）");
+  process.exit(0);
+}
 const stored = JSON.parse(fs.readFileSync(tokenPath, "utf-8"));
 
 // TikTokのrefresh_tokenは使うたびにローテーション(値が変わる)するため、

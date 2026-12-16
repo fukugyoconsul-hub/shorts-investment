@@ -199,3 +199,5 @@ FX(kaisetsu) / テクニカル(kaisetsu) / ファンダメンタルズ(kaisetsu)
 - **案内コメント**: 猫ミームの動画には「メインチャンネルもやってます。遊びに来てね」＋メインチャンネルのURLだけ(`post-promo-comment.mjs`)。LINE・講座・アフィリエイトのリンクは概要欄にも入れない
 - **対象外にしたもの**: `fix-past-metadata.mjs`(カテゴリを教育に戻す処理)・`auto-retry-seo.mjs`(投資解説用のSEO書き直し)は猫ミームの動画に触らない。カテゴリはエンターテインメント(24)
 - **数字の振り返り**: ローカルの`publish/stats.mjs`が`research/performance.md`に動画ごと・型ごと・ジャンルごとの1日あたり再生をまとめ、次の台本選びに使う
+
+- 2026-12-17: TikTokの認証情報(content/tiktok-token.json)を公開リポジトリから外し、.gitignore に追加(ユーザー指示「一旦外して」)。ファイルが無い間、tiktok-upload.mjs は投稿せずに終わる。過去のコミットには残っているので、無効にするにはTikTok側で連携を解除する
