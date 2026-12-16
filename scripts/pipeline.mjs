@@ -109,6 +109,19 @@ function computeUpcomingSlots(now, count, takenIsoSet) {
 
 log("========== パイプライン開始(バッファチェック) ==========");
 
+// 2026-12-17 猫ミームショートに切り替え(ユーザー指示「猫ミーム統一で自動運用」)。
+// 猫ミームはローカルPC(C:\video-projects\neko-meme-shorts)で作って予約投稿し、used-topics.jsonにstyle:"neko"で記録する。
+// content/production-mode.json の mode が "neko-local" の間は、ここで旧形式(ナレーション解説)の動画を作らない。
+// 元に戻すときは mode を "cloud" にする。
+{
+  const modePath = path.join(root, "content", "production-mode.json");
+  const mode = fs.existsSync(modePath) ? JSON.parse(fs.readFileSync(modePath, "utf-8")).mode : "cloud";
+  if (mode === "neko-local") {
+    log("猫ミームショート(ローカル作成)に切り替え済みのため、ここでは動画を作りません(content/production-mode.json)");
+    process.exit(0);
+  }
+}
+
 // 最初に、認証トークンが正しいチャンネル(@tac_group)に紐づいているかを確認する。
 // 違うチャンネルなら何も作らずに止めてシートに報告する(誤チャンネル投稿事故の再発防止)。
 // 通信エラー等の一時的な失敗は数回やり直す。

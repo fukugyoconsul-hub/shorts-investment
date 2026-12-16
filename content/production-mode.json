@@ -1,0 +1,5 @@
+{
+  "mode": "neko-local",
+  "since": "2026-12-17",
+  "note": "猫ミームショートはローカルPC(C:\\video-projects\\neko-meme-shorts)で作って予約投稿する。cloud にすると旧形式の自動作成に戻る"
+}

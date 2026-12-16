@@ -111,6 +111,7 @@ const usedTopics = JSON.parse(fs.readFileSync(usedTopicsPath, "utf-8"));
 const now = new Date();
 const candidates = usedTopics.filter((t) => {
   if (!t.videoId || !t.publishedAt) return false;
+  if (t.style === "neko") return false; // 猫ミームショートは対象外(2026-12-17)
   if (!t.seoRetriedAt) return true; // 未リトライ
   const daysSinceRetry = (now - new Date(t.seoRetriedAt)) / 86400000;
   return daysSinceRetry >= RETRY_COOLDOWN_DAYS; // クールダウン明けなら再対象

@@ -24,6 +24,13 @@ const categoryById = new Map(
     .map((t) => [t.videoId, t.category])
 );
 
+// 猫ミームショート(style:"neko")は投資解説とはカテゴリ・ハッシュタグが違うので触らない(2026-12-17)
+const nekoIds = new Set(
+  JSON.parse(fs.readFileSync(path.join(root, "content", "used-topics.json"), "utf-8"))
+    .filter((t) => t.style === "neko" && t.videoId)
+    .map((t) => t.videoId)
+);
+
 const ch = await youtube.channels.list({ part: ["contentDetails"], mine: true });
 const ids = [];
 let pageToken;
@@ -43,6 +50,7 @@ for (let i = 0; i < ids.length; i += 50) {
   const r = await youtube.videos.list({ part: ["snippet"], id: ids.slice(i, i + 50) });
   for (const v of r.data.items) {
     const s = v.snippet;
+    if (nekoIds.has(v.id) || /#猫ミーム/.test(s.title ?? "")) continue;
     const description = fixHashtagLine(s.description, categoryById.get(v.id), s.title);
     if (s.categoryId !== "27" || s.defaultLanguage !== "ja" || s.defaultAudioLanguage !== "ja" || description !== s.description) {
       pending.push({ id: v.id, snippet: s, description });

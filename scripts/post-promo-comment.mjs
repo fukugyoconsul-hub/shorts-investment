@@ -27,9 +27,19 @@ https://www.youtube.com/channel/UCpmL0HqTr-rqJSoSa6trPoQ
 https://www.youtube.com/channel/UCiPr3RQd39CFUV1NXZMtWLA`;
 const CLOSING = "概要欄からクリックしてみてください！";
 
+// 猫ミームショート(used-topics.json の style:"neko")には、軽い案内だけを付ける(2026-12-17 ユーザー指示)
+const NEKO_MARKER = "メインチャンネルもやってます";
+const NEKO_TEXT = `メインチャンネルもやってます。遊びに来てね\nhttps://www.youtube.com/channel/UCpmL0HqTr-rqJSoSa6trPoQ`;
+const nekoIds = new Set(
+  JSON.parse(fs.readFileSync(path.join(root, "content", "used-topics.json"), "utf-8"))
+    .filter((t) => t.style === "neko" && t.videoId)
+    .map((t) => t.videoId)
+);
+
 // 概要欄に関連するメインチャンネル動画の誘導(write-description.mjsが入れる)があれば、コメントにも同じ動画を入れる
 const RELATED_RE = /▼この動画に関連する解説はメインチャンネルで！\n(.+)\n(https:\/\/www\.youtube\.com\/watch\?v=[\w-]+)/;
 function commentTextFor(video) {
+  if (nekoIds.has(video.id)) return NEKO_TEXT;
   const m = video.snippet.description?.match(RELATED_RE);
   const related = m ? `\n\n【この動画に関連するメインチャンネルの解説】\n${m[1]}\n${m[2]}` : "";
   return `${BASE_TEXT}${related}\n\n${CLOSING}`;
@@ -64,12 +74,13 @@ const publicVideos = videos
   .sort((a, b) => new Date(b.snippet.publishedAt) - new Date(a.snippet.publishedAt));
 
 async function findOwnComment(videoId) {
+  const marker = nekoIds.has(videoId) ? NEKO_MARKER : MARKER;
   let token;
   do {
     const r = await youtube.commentThreads.list({ part: ["snippet"], videoId, maxResults: 100, pageToken: token });
     for (const t of r.data.items ?? []) {
       const c = t.snippet.topLevelComment;
-      if (c.snippet.authorChannelId?.value === channelId && c.snippet.textOriginal?.includes(MARKER)) return c;
+      if (c.snippet.authorChannelId?.value === channelId && c.snippet.textOriginal?.includes(marker)) return c;
     }
     token = r.data.nextPageToken;
   } while (token);
