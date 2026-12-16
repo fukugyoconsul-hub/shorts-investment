@@ -3924,5 +3924,22 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "efGieI7HsrE"
+  },
+  {
+    "title": "GDP年率換算とは？数字が大きく見える訳",
+    "topics": [
+      "基礎:GDP成長率には前年同期比と前期比がある",
+      "仕組み:前期比を1年分に換算したのが年率で、前期比0.5％は約2.0％になる",
+      "注意点:年率は1四半期の動きを約4倍に拡大するため、前期比や前年同期比も併せて見る"
+    ],
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-19T07:00:00.000Z",
+    "videoId": "mWhmLZ8ejx8",
+    "category": "経済指標",
+    "format": "kaisetsu",
+    "firstCardVariant": "new",
+    "chart": null,
+    "newsAngle": null,
+    "relatedMainVideoId": "YCjXRSQY-UA"
   }
 ]
