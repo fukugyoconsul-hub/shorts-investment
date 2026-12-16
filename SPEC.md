@@ -200,4 +200,4 @@ FX(kaisetsu) / テクニカル(kaisetsu) / ファンダメンタルズ(kaisetsu)
 - **対象外にしたもの**: `fix-past-metadata.mjs`(カテゴリを教育に戻す処理)・`auto-retry-seo.mjs`(投資解説用のSEO書き直し)は猫ミームの動画に触らない。カテゴリはエンターテインメント(24)
 - **数字の振り返り**: ローカルの`publish/stats.mjs`が`research/performance.md`に動画ごと・型ごと・ジャンルごとの1日あたり再生をまとめ、次の台本選びに使う
 
-- 2026-12-17: TikTokの認証情報(content/tiktok-token.json)を公開リポジトリから外し、.gitignore に追加(ユーザー指示「一旦外して」)。ファイルが無い間、tiktok-upload.mjs は投稿せずに終わる。過去のコミットには残っているので、無効にするにはTikTok側で連携を解除する
+- 2026-12-17: TikTokの認証情報(content/tiktok-token.json)を公開リポジトリから外し、.gitignore に追加(ユーザー指示「一旦外して」)。ファイルが無い間、tiktok-upload.mjs は投稿せずに終わる。過去のコミットには残っていたため、同日 TikTok 公式の取り消し窓口(/v2/oauth/revoke/)で認証を取り消し、公開された refresh_token と手元の古いものの両方が invalid_grant になることを確認済み。TikTok投稿を再開するときは、ユーザーがTikTokで認証し直し、新しい値は GitHub の Secrets に置く(リポジトリには置かない)
