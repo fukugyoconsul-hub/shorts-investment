@@ -1,0 +1,206 @@
+{
+ "id": "007_fx",
+ "layout": "simple",
+ "format": "段階・時系列",
+ "genre": "FX",
+ "ending": "ループ",
+ "title": [
+  "FX初心者の1か月",
+  "口座残高のリアル"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/level-up.mp3",
+  "credit": "Music: Level Up by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "1日目",
+   "bg": "home_desk_night",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m030",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "初めてのFX！\n10万円で始めよう"
+    }
+   ]
+  },
+  {
+   "tag": "3日目",
+   "bg": "trading_desk",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "勝った！！\n才能あるかも",
+     "pop": {
+      "text": "+12,000円",
+      "color": "green"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "10日目",
+   "bg": "trading_desk",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m002",
+     "ss": 0.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "もう会社\n辞めよっかな〜",
+     "pop": {
+      "text": "+38,000円",
+      "color": "green"
+     }
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "20日目",
+   "bg": "trading_desk",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.6,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "は？\nなんで戻らないの",
+     "pop": {
+      "text": "−52,000円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "25日目",
+   "bg": "dark_room",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m077",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "追加で入れれば\n戻るはず！！",
+     "pop": {
+      "text": "−58,000円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "30日目",
+   "bg": "dark_room",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ロスカット\nされました…",
+     "pop": {
+      "text": "残高0円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "30日目",
+   "bg": "dark_room",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m024",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "次こそ…\n勝つ…",
+     "pop": {
+      "text": "+10万円",
+      "color": "green"
+     }
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "trading_desk",
+  "actor": {
+   "id": "m043",
+   "ss": 2.0,
+   "h": 980
+  },
+  "top": [
+   "FX初心者の1か月",
+   "口座残高のリアル"
+  ],
+  "from": "100,000円",
+  "to": "？？？円",
+  "bottom": "10日目に調子に乗った"
+ },
+ "upload": {
+  "title": "FX初心者の1か月、口座残高のリアル #猫ミーム",
+  "hook": "初勝利で調子に乗って…FX初心者の1か月の気持ちと残高を猫ミームで。",
+  "tags": [
+   "FX",
+   "初心者",
+   "ロスカット",
+   "投資",
+   "あるある"
+  ],
+  "hashtags": [
+   "#FX",
+   "#投資",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": false,
+  "note": "2026-12-18 新しい型（simple）で作り直した案。予約済みの旧版との差し替えはユーザーの了承待ち"
+ }
+}

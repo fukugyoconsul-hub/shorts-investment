@@ -1,0 +1,222 @@
+{
+ "id": "004_isshukan",
+ "layout": "simple",
+ "format": "段階・時系列",
+ "genre": "会社員の日常",
+ "ending": "ループ",
+ "title": [
+  "会社員の1週間",
+  "曜日別の気持ち"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/wallpaper.mp3",
+  "credit": "Music: Wallpaper by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "月曜 7:00",
+   "bg": "station_platform",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m077",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "また1週間が\n始まる…"
+    }
+   ]
+  },
+  {
+   "tag": "火曜 10:00",
+   "bg": "office_day",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m014",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "仕事が\n終わらない…"
+    }
+   ]
+  },
+  {
+   "tag": "火曜 10:00",
+   "bg": "office_day",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m024",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "まだ火曜…？"
+    }
+   ]
+  },
+  {
+   "tag": "水曜 17:55",
+   "bg": "office_day",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m059",
+     "ss": 0,
+     "h": 1050,
+     "label": "上司",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "これ今日中で\nよろしく"
+    }
+   ]
+  },
+  {
+   "tag": "水曜 17:55",
+   "bg": "office_day",
+   "dur": 2.4,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.6,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "は？"
+    }
+   ]
+  },
+  {
+   "tag": "木曜 22:00",
+   "bg": "office_night",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "あと1日…\nあと1日…"
+    }
+   ]
+  },
+  {
+   "tag": "金曜 18:00",
+   "bg": "city_street",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m070",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "華金だーー！！\n飲みに行くぞ！"
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "土曜 14:00",
+   "bg": "living_room_day",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m030",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "休みサイコー！\n何もしない！"
+    }
+   ]
+  },
+  {
+   "tag": "日曜 21:00",
+   "bg": "bed_night",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 1.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "明日から\nまた月曜…"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "station_platform",
+  "actor": {
+   "id": "m077",
+   "ss": 2.4,
+   "h": 980
+  },
+  "top": [
+   "会社員の1週間",
+   "曜日別の気持ち"
+  ],
+  "big": [
+   "月曜→日曜",
+   "心の温度差"
+  ],
+  "bottom": "金曜だけ別人になる"
+ },
+ "upload": {
+  "title": "会社員の1週間、曜日別の気持ちの変化 #猫ミーム",
+  "hook": "月曜の絶望から金曜の夜、そして日曜の夕方まで。会社員の1週間の気持ちを猫ミームで。",
+  "tags": [
+   "会社員",
+   "1週間",
+   "月曜日",
+   "華金",
+   "あるある"
+  ],
+  "hashtags": [
+   "#会社員",
+   "#月曜日",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": false,
+  "note": "2026-12-18 新しい型（simple）で作り直した案。予約済みの旧版との差し替えはユーザーの了承待ち"
+ }
+}

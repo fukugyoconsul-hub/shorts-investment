@@ -160,10 +160,10 @@ def ui_image_simple(beat, ph, placed):
         py = int(pop.get("y", bottom + 6)); img.alpha_composite(pi, ((W - pi.width) // 2, py)); bottom = max(bottom, py + pi.height - 20)
     for a, p in placed:  # 名前：縁取りの文字だけ（ミームの下のほう。ショートの下の文字にかからない高さまで）
         if not a.get("label") or a.get("at", 0) > ph["t"] + 1e-6: continue
-        fl = font(76); t = a["label"]; tw = text_w(fl, t)
+        fl = font(94); t = a["label"]; tw = text_w(fl, t)
         col = {"red": "#e8141c", "blue": "#1f5fd6"}.get(a.get("label_color"), "black")
-        cx = min(max(p["x"] + p["w"] / 2, tw / 2 + 30), W - tw / 2 - 30); cy = max(min(p["y"] + p["h"] - 150, H - 360), bottom + 60)
-        draw_center(d, cx, cy, t, fl, fill=col, stroke_width=10, stroke_fill="white")
+        cx = min(max(p["x"] + p["w"] / 2, tw / 2 + 34), W - tw / 2 - 34); cy = max(min(p["y"] + p["h"] * 0.82, H - 340), bottom + 70)
+        draw_center(d, cx, cy, t, fl, fill=col, stroke_width=13, stroke_fill="white")
     return img, bottom
 
 def base_image(beat):
@@ -259,7 +259,8 @@ for bi, beat in enumerate(story["beats"], 1):
         info = analyze(a["file"], a.get("ss", 0), need)
         bx, by, bw, bh = info["box"]
         maxw = a.get("maxw", 1040)
-        if LAYOUT == "simple": a.pop("behind_bubble", None)  # simple には吹き出しがない。切り口は白いふちでシールの形に見せる（上位の動画と同じ）
+        if LAYOUT == "simple" and a.pop("behind_bubble", None):  # 頭が上で平らに切れている素材。simple には隠す吹き出しがないので使えない
+            raise SystemExit(f"{a.get('id')} は頭が上で切れている素材で、新しい型（simple）では切り口が隠せません。別のミームにしてください")
         if a.get("behind_bubble"):  # 吹き出しの後ろからのぞく置き方: 素材の上の切り口を吹き出しの下の辺に隠す（頭が上で切れている素材用）
             for ph in beat["phases"]: ui_image(beat, ph, [])
             boxes = [BUBBLES.get(id(ph)) for ph in beat["phases"] if ph["t"] < dur]
@@ -271,6 +272,9 @@ for bi, beat in enumerate(story["beats"], 1):
         cx = a.get("cx", W // 2); bottom = a.get("bottom", H if info["touch_bottom"] else (H - 150 if LAYOUT == "simple" else H - 60))
         y = bottom - h
         top_limit = max(ui_image(beat, ph, [])[1] for ph in beat["phases"] if ph["t"] < dur) + 14
+        if LAYOUT == "simple" and beat.get("stamp"):  # 大きな文字（stamp）はセリフのすぐ下。ミームはその下から（顔に文字をかぶせない）
+            _si = stamp_image(beat["stamp"]["text"]); _si = _si.crop(_si.getbbox())
+            beat["stamp"].setdefault("y", top_limit - 8); top_limit = beat["stamp"]["y"] + _si.height - 6
         if y < top_limit and not a.get("overlap_ok") and not a.get("behind_bubble"):
             cut = 0.18 if info["touch_bottom"] else 0.10  # 下にはみ出してよい割合（ショートの下は文字が重なる所）
             if (top_limit + h) - H <= cut * h: y = top_limit
@@ -294,7 +298,7 @@ for bi, beat in enumerate(story["beats"], 1):
         args += (["-stream_loop", "-1"] if p["loop"] else []) + ["-ss", f"{a.get('ss', 0)}", "-t", f"{dur - a.get('at', 0):.3f}", "-i", str(ROOT / "assets/memes/raw" / a["file"])]
     for p, _, _ in uis: args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur}", "-i", str(p)]
     if beat.get("stamp"):
-        sp = WORK / f"beat{bi:02d}_stamp.png"; stamp_image(beat["stamp"]["text"]).save(sp)
+        sp = WORK / f"beat{bi:02d}_stamp.png"; _si = stamp_image(beat["stamp"]["text"]); (_si.crop(_si.getbbox()) if LAYOUT == "simple" else _si).save(sp)
         args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur}", "-i", str(sp)]
     fc = []; cur = "[0:v]"; n_act = len(placed)
     for i, (a, p) in enumerate(placed, 1):

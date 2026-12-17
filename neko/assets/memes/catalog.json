@@ -261,8 +261,11 @@
   "emotions": [
    "talk"
   ],
-  "note": "仕事・トレード中",
+  "note": "仕事・トレード中／緑が暗い素材。place の sim:0.06 で抜く（既定の0.16だと猫ごと抜けて欠ける。2026-12-18）",
   "meme": "typing-cat",
+  "place": {
+   "sim": 0.06
+  },
   "freshness": "現役",
   "channels180": 22,
   "sec": 5.6,
@@ -279,7 +282,7 @@
   "emotions": [
    "joy"
   ],
-  "note": "既存の曲入り／頭が上の端で平らに切れている素材。place の behind_bubble で吹き出しの後ろからのぞかせて切り口を隠す。置く場面はどの段階にも吹き出しが要る（2026-12-17）",
+  "note": "既存の曲入り／頭が上の端で平らに切れている素材。place の behind_bubble で吹き出しの後ろからのぞかせて切り口を隠す。置く場面はどの段階にも吹き出しが要る（2026-12-17）／新しい型（simple）では切り口が隠せないので使えない（make_short.py が止める）",
   "meme": "chipi-chipi",
   "place": {
    "behind_bubble": true
@@ -1042,8 +1045,11 @@
   "emotions": [
    "tired"
   ],
-  "note": "",
+  "note": "緑が暗い素材。place の sim:0.07 で抜く（既定の0.16だと猫が白い切れ端だけになる。2026-12-18）",
   "meme": "generic-m59",
+  "place": {
+   "sim": 0.07
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 11.2,
@@ -1262,8 +1268,13 @@
   "emotions": [
    "sad"
   ],
-  "note": "",
+  "note": "place の sim:0.24・despill:0・erode:2 で抜く（001・004 で調整した値。2026-12-18）",
   "meme": "banana-cat",
+  "place": {
+   "sim": 0.24,
+   "despill": 0,
+   "erode": 2
+  },
   "freshness": "現役",
   "channels180": 19,
   "sec": 30.8,

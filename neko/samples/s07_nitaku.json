@@ -1,5 +1,6 @@
 {
  "id": "s07_nitaku",
+ "layout": "simple",
  "format": "二択の心理実験",
  "genre": "投資",
  "ending": "オチ",
@@ -7,6 +8,7 @@
   "損切りの心理実験",
   "あなたならどっち？"
  ],
+ "unit": "円",
  "bgm": {
   "file": "assets/bgm/deliberate-thought.mp3",
   "credit": "Music: Deliberate Thought by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
@@ -17,15 +19,14 @@
   {
    "tag": "問題",
    "bg": "classroom",
-   "dur": 5,
+   "dur": 3.6,
    "actors": [
     {
      "id": "m074",
      "ss": 0.6,
-     "h": 820,
+     "h": 1050,
      "label": "出題者",
-     "label_color": "red",
-     "bottom": 1945
+     "label_color": "red"
     }
    ],
    "phases": [
@@ -38,13 +39,12 @@
   {
    "tag": "あなたは？",
    "bg": "classroom",
-   "dur": 4.5,
+   "dur": 2.8,
    "actors": [
     {
      "id": "m043",
      "ss": 0.6,
-     "h": 860,
-     "label": "僕"
+     "h": 1050
     }
    ],
    "phases": [
@@ -57,13 +57,12 @@
   {
    "tag": "心の中",
    "bg": "classroom",
-   "dur": 4.5,
+   "dur": 2.8,
    "actors": [
     {
      "id": "m068",
-     "ss": 0,
-     "h": 820,
-     "label": "僕"
+     "ss": 1.0,
+     "h": 1050
     }
    ],
    "phases": [
@@ -71,24 +70,17 @@
      "t": 0,
      "say": "損を確定\nさせたくない…"
     }
-   ],
-   "tint": [
-    120,
-    0,
-    0,
-    0.22
    ]
   },
   {
    "tag": "決断",
    "bg": "classroom",
-   "dur": 4.5,
+   "dur": 2.8,
    "actors": [
     {
-     "id": "m050",
-     "ss": 1.0,
-     "h": 900,
-     "label": "僕"
+     "id": "m070",
+     "ss": 0,
+     "h": 1050
     }
    ],
    "phases": [
@@ -101,24 +93,39 @@
   {
    "tag": "答え",
    "bg": "classroom",
-   "dur": 5.5,
+   "dur": 2.8,
    "actors": [
     {
      "id": "m074",
      "ss": 5.9,
-     "h": 820,
+     "h": 1050,
      "label": "出題者",
-     "label_color": "red",
-     "bottom": 1945
+     "label_color": "red"
     }
    ],
    "phases": [
     {
      "t": 0,
      "say": "どちらが正解とは\n言えません…"
-    },
+    }
+   ]
+  },
+  {
+   "tag": "答え",
+   "bg": "classroom",
+   "dur": 2.8,
+   "actors": [
     {
-     "t": 2.2,
+     "id": "m074",
+     "ss": 4.0,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
      "say": "ただ多くの人は\nBを選びがちです"
     }
    ]
@@ -126,13 +133,12 @@
   {
    "tag": "人の心理",
    "bg": "classroom",
-   "dur": 4.5,
+   "dur": 3.0,
    "actors": [
     {
      "id": "m043",
      "ss": 3.0,
-     "h": 860,
-     "label": "僕"
+     "h": 1050
     }
    ],
    "phases": [
@@ -140,12 +146,6 @@
      "t": 0,
      "say": "損を確定\nさせたくない心理"
     }
-   ],
-   "tint": [
-    0,
-    30,
-    90,
-    0.28
    ]
   }
  ],
@@ -186,7 +186,7 @@
   ]
  },
  "qa": {
-  "ok": true,
-  "note": "2026-12-17 コマ一覧とサムネイルを確認。問題の吹き出しが出題者の名札に重なって見えたので名札（sayer）を外した。文字の重なり・緑のふち・黒いコマなし（問題文は幅いっぱいだが切れていない）。数字は問題の設定だけで、答えは「多くの人はBを選びがち」と心理の話にとどめ売買の推奨はしていない。サムネイルは答えを出していない"
+  "ok": false,
+  "note": "2026-12-18 新しい型（simple）で作り直した試作（ユーザー「枠が多すぎて観づらい」）。投稿しない"
  }
 }

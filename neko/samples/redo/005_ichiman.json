@@ -1,0 +1,265 @@
+{
+ "id": "005_ichiman",
+ "layout": "simple",
+ "format": "比較",
+ "genre": "男女・年齢別",
+ "ending": "オチ",
+ "title": [
+  "1万円もらったら",
+  "世代別のリアルな使い道"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/monkeys-spinning-monkeys.mp3",
+  "credit": "Music: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "20代",
+   "bg": "city_street",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m002",
+     "ss": 0.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "1万円ゲット！\n今夜はパーッと！"
+    }
+   ]
+  },
+  {
+   "tag": "20代",
+   "bg": "izakaya",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "楽しかったから\nOK！",
+     "pop": {
+      "text": "−9,500円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "30代",
+   "bg": "supermarket",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m059",
+     "ss": 0,
+     "h": 1050,
+     "label": "妻",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "おむつとミルク\nお願いね"
+    }
+   ]
+  },
+  {
+   "tag": "30代",
+   "bg": "supermarket",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.6,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "僕の分は…？",
+     "pop": {
+      "text": "−7,800円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "30代",
+   "bg": "shopping_mall",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m044",
+     "ss": 1.0,
+     "h": 1050,
+     "label": "子ども",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "おもちゃ\n買って〜！"
+    }
+   ]
+  },
+  {
+   "tag": "30代",
+   "bg": "shopping_mall",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m052",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "1万円…\n一瞬で消えた",
+     "pop": {
+      "text": "−2,200円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "50代",
+   "bg": "hospital",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "健康診断で\n再検査…",
+     "pop": {
+      "text": "−6,000円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "50代",
+   "bg": "home_desk_night",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "全部 体に\n消えていく…",
+     "pop": {
+      "text": "−4,000円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "70代",
+   "bg": "living_room_day",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m047",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "孫に全部\nあげちゃう♪"
+    }
+   ]
+  },
+  {
+   "tag": "70代",
+   "bg": "living_room_day",
+   "dur": 3.2,
+   "actors": [
+    {
+     "id": "m030",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "これが一番\nしあわせ",
+     "pop": {
+      "text": "全額 孫へ",
+      "color": "yellow"
+     }
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "city_street",
+  "actor": {
+   "id": "m050",
+   "ss": 1.0,
+   "h": 950
+  },
+  "top": [
+   "1万円もらったら",
+   "世代別の使い道"
+  ],
+  "big": [
+   "20代・30代・50代",
+   "どう使う？"
+  ],
+  "bottom": "最後の世代がいちばん幸せ？"
+ },
+ "upload": {
+  "title": "1万円もらったら？世代別のリアルな使い道 #猫ミーム",
+  "hook": "20代・30代・50代・70代。同じ1万円でも、世代でこんなに使い道が違う。",
+  "tags": [
+   "1万円",
+   "世代別",
+   "使い道",
+   "お金",
+   "あるある"
+  ],
+  "hashtags": [
+   "#世代別",
+   "#お金",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": false,
+  "note": "2026-12-18 新しい型（simple）で作り直した案。予約済みの旧版との差し替えはユーザーの了承待ち"
+ }
+}
