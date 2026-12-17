@@ -43,26 +43,6 @@
     "repo": true,
     "sheet": true
   },
-  "005_ichiman": {
-    "videoId": "tEd__MyLfyw",
-    "publishAt": "2026-12-18T23:00:00.000Z",
-    "title": "1万円もらったら？世代別のリアルな使い道 #猫ミーム",
-    "format": "比較",
-    "genre": "男女・年齢別",
-    "memes": [
-      "m042",
-      "m034",
-      "m033",
-      "m044",
-      "m050",
-      "m036",
-      "m047"
-    ],
-    "uploadedAt": "2026-12-17T10:26:09.354Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true
-  },
   "006_nitaku": {
     "videoId": "gUqHhKv5DxM",
     "publishAt": "2026-12-19T07:00:00.000Z",
@@ -231,6 +211,32 @@
       "m066"
     ],
     "uploadedAt": "2026-12-17T18:14:48.406Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "swapOf": "JJIX_JzuxpU"
+  },
+  "005_ichiman@tEd__MyLfyw": {
+    "videoId": "tEd__MyLfyw",
+    "publishAt": "2026-12-18T23:00:00.000Z",
+    "title": "1万円もらったら？世代別のリアルな使い道 #猫ミーム",
+    "format": "比較",
+    "genre": "男女・年齢別",
+    "memes": [
+      "m042",
+      "m034",
+      "m033",
+      "m044",
+      "m050",
+      "m036",
+      "m047"
+    ],
+    "uploadedAt": "2026-12-17T10:26:09.354Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "replaced": true,
+    "replacedAt": "2026-12-17T18:17:32.008Z",
+    "slot": "2026-12-18T23:00:00.000Z"
   }
 }
