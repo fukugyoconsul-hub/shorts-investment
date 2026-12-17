@@ -256,7 +256,9 @@ for bi, beat in enumerate(story["beats"], 1):
     placed = []
     for a in beat["actors"]:
         at = a.get("at", 0.0); need = dur - at
-        info = analyze(a["file"], a.get("ss", 0), need)
+        # until: 素材のこの秒から先は切れ端が映るので、その手前のコマで止める（上司のヤギ m059 は2.0秒から左に体の切れ端。2026-12-18）
+        vneed = min(need, max(a["until"] - a.get("ss", 0), 0.3)) if a.get("until") else need
+        info = analyze(a["file"], a.get("ss", 0), vneed)
         bx, by, bw, bh = info["box"]
         maxw = a.get("maxw", 1040)
         if LAYOUT == "simple" and a.pop("behind_bubble", None):  # 頭が上で平らに切れている素材。simple には隠す吹き出しがないので使えない
@@ -305,7 +307,8 @@ for bi, beat in enumerate(story["beats"], 1):
         at = a.get("at", 0.0); bx, by, bw, bh = p["box"]
         R = OUTLINE if LAYOUT == "simple" and not a.get("no_outline") else 0  # 白いふち（シールの形）の太さ
         pad = f",pad={p['w'] + 2 * R}:{p['h'] + 2 * R}:{R}:{R}:color=black@0" if R else ""  # ふちの分だけ周りを空ける
-        fc.append(f"[{i}:v]fps={FPS},crop={bw}:{bh}:{bx}:{by},chromakey=color={p['key']}:similarity={a.get('sim', 0.16)}:blend=0.08,{'despill=type=green:mix=%s:expand=0,' % a.get('despill', 0.35) if a.get('despill', 0.35) else ''}"
+        vt = f"trim=end={max(a['until'] - a.get('ss', 0), 0.3):.3f},setpts=PTS-STARTPTS," if a.get("until") and not p["loop"] else ""
+        fc.append(f"[{i}:v]{vt}fps={FPS},crop={bw}:{bh}:{bx}:{by},chromakey=color={p['key']}:similarity={a.get('sim', 0.16)}:blend=0.08,{'despill=type=green:mix=%s:expand=0,' % a.get('despill', 0.35) if a.get('despill', 0.35) else ''}"
                   f"scale={p['w']}:{p['h']}:flags=lanczos,format=yuva420p{pad},split[k{i}][q{i}]")
         er = a.get("erode", 1)  # 透明のふちを削る回数（緑のふち残りを消す）
         fc.append(f"[q{i}]alphaextract" + ",erosion" * er + f"[m{i}]")

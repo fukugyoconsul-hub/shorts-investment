@@ -1106,8 +1106,11 @@
    "talk",
    "smug"
   ],
-  "note": "",
+  "note": "2.0秒から左に体の切れ端が映る。place の until 1.95 でその手前のコマで止める。ss は 0〜1.0 で使う（2026-12-18）",
   "meme": "generic-m63",
+  "place": {
+   "until": 1.95
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 5.0,

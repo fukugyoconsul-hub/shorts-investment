@@ -425,8 +425,8 @@
  "thumb": {
   "bg": "trading_desk",
   "actor": {
-   "id": "m043",
-   "ss": 2.0,
+   "id": "m002",
+   "ss": 1.0,
    "h": 980
   },
   "top": [

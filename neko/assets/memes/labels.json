@@ -701,8 +701,11 @@
    "talk",
    "smug"
   ],
-  "note": "",
-  "meme": "generic-m63"
+  "note": "2.0秒から左に体の切れ端が映る。place の until 1.95 でその手前のコマで止める。ss は 0〜1.0 で使う（2026-12-18）",
+  "meme": "generic-m63",
+  "place": {
+   "until": 1.95
+  }
  },
  "memesstyle/Teemo Space Groove Skin Material - Hit the spot .mp4": {
   "skip": "ゲームのキャラ（使わない）"

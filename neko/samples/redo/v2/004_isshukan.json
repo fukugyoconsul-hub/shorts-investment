@@ -455,8 +455,8 @@
  "thumb": {
   "bg": "station_platform",
   "actor": {
-   "id": "m077",
-   "ss": 2.4,
+   "id": "m066",
+   "ss": 1.6,
    "h": 980
   },
   "top": [

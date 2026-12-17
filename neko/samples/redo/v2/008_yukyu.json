@@ -151,7 +151,7 @@
    "actors": [
     {
      "id": "m059",
-     "ss": 1.0,
+     "ss": 0.5,
      "h": 1050,
      "label": "上司",
      "label_color": "red"
@@ -207,7 +207,7 @@
    "actors": [
     {
      "id": "m059",
-     "ss": 2.0,
+     "ss": 0,
      "h": 1050,
      "label": "上司",
      "label_color": "red"
