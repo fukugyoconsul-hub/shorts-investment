@@ -1,5 +1,5 @@
 {
-  "mode": "neko-local",
+  "mode": "neko-cloud",
   "since": "2026-12-17",
-  "note": "猫ミームショートはローカルPC(C:\\video-projects\\neko-meme-shorts)で作って予約投稿する。cloud にすると旧形式の自動作成に戻る"
+  "note": "猫ミームショートをクラウド(GitHub Actions の neko.yml、作業フォルダ neko/)で作って予約投稿する(2026-12-17 ユーザー指示「クラウド上で全て自動化させてください」)。neko-local にすると手元のPCで作る形、cloud にすると旧形式の自動作成に戻る"
 }
