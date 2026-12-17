@@ -45,6 +45,7 @@
   - 毎日: daily-pipeline.yml（GitHub の定時＋外部の定時トリガー。1日4回）から task=daily で呼ばれ、在庫が6本を切った分だけ Claude Code が cloud/daily.md の手順で作って予約投稿（1回最大3本）
   - 毎週月曜 9:00: weekly-research.yml から task=weekly（cloud/weekly.md。WEEKLY.md の手順）
   - 手動: Actions タブの Neko Meme Shorts → Run workflow（task=daily／weekly／render-test、extra_videos で上乗せ）
+  - 試作（投稿しない）: task=samples・samples=本数。手順は cloud/samples.md、台本は samples/、動画・サムネイル・コマ一覧は成果物「samples」に14日残る（2026-12-17 ユーザー指示「一旦、プラスで10本ほど作って下さい。それらのクオリティーを確認してからきめる」）
 - 実行の記録: research/run_log.md（新しい順）。動画ごとの記録は publish/published.json、数字は research/performance.md
 - ミーム素材: 第三者の動画・曲入りなので、公開リポジトリには assets/memes/enc/ に1本ずつ暗号化して置く（build/memes_crypt.py。鍵は GitHub Secrets の GOOGLE_CLIENT_SECRET_JSON から作るので新しい秘密情報は要らない）。実行時に raw/ へ戻し、新しく集めた素材は実行の最後に自動で暗号化して残す。手元で素材を足したら `python -X utf8 build/memes_crypt.py encrypt` してからコミット
 - フォント: クラウドは Noto Sans CJK JP Black（HG創英角ゴシックUB は Windows 付属で再配布できないため）。場所の違いは build/env.py にまとめた
