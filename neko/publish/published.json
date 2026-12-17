@@ -43,26 +43,6 @@
     "repo": true,
     "sheet": true
   },
-  "004_isshukan": {
-    "videoId": "JJIX_JzuxpU",
-    "publishAt": "2026-12-18T07:00:00.000Z",
-    "title": "会社員の1週間、曜日別の気持ちの変化 #猫ミーム",
-    "format": "段階・時系列",
-    "genre": "会社員の日常",
-    "memes": [
-      "m077",
-      "m014",
-      "m043",
-      "m036",
-      "m070",
-      "m030",
-      "m068"
-    ],
-    "uploadedAt": "2026-12-17T10:23:41.642Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true
-  },
   "005_ichiman": {
     "videoId": "tEd__MyLfyw",
     "publishAt": "2026-12-18T23:00:00.000Z",
@@ -194,5 +174,28 @@
     "repo": true,
     "sheet": true,
     "swapOf": "9KG6BLX0asI"
+  },
+  "004_isshukan@JJIX_JzuxpU": {
+    "videoId": "JJIX_JzuxpU",
+    "publishAt": "2026-12-18T07:00:00.000Z",
+    "title": "会社員の1週間、曜日別の気持ちの変化 #猫ミーム",
+    "format": "段階・時系列",
+    "genre": "会社員の日常",
+    "memes": [
+      "m077",
+      "m014",
+      "m043",
+      "m036",
+      "m070",
+      "m030",
+      "m068"
+    ],
+    "uploadedAt": "2026-12-17T10:23:41.642Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "replaced": true,
+    "replacedAt": "2026-12-17T18:14:44.683Z",
+    "slot": "2026-12-18T07:00:00.000Z"
   }
 }
