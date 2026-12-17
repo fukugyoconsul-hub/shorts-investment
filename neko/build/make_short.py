@@ -257,7 +257,7 @@ if bg and bg.get("beats"):
 else:
     mixed = cat
 Lm = loudness(["-i", str(mixed)]); gm = max(min(-14 - Lm, 8), -8)
-run(["-i", str(mixed), "-af", f"volume={gm:.2f}dB,alimiter=limit=0.89:level=false", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(final)])  # faststart＝再生ソフトがすぐ音と映像を読めるように
+run(["-i", str(mixed), "-af", f"volume={gm:.2f}dB,alimiter=limit=0.75:level=false", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(final)])  # faststart＝再生ソフトがすぐ音と映像を読めるように。limit=0.75（約-2.5dB）は AAC にしたあとの山（真のピーク）が0dBを超えないため（2026-12-17、0.89だと+0.3dBTPの動画が出た）
 print("完成:", final, f"{total:.1f}秒", "音量", round(loudness(["-i", str(final)]) or 0, 1), "LUFS")
 
 if "--snap" in sys.argv:

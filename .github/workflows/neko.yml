@@ -4,6 +4,7 @@ name: Neko Meme Shorts
 #   daily       … 在庫（猫ミームの予約済み）が6本を切った分だけ、Claude Code が台本→書き出し→目で確認→予約投稿（1回最大3本）
 #   weekly      … 週次リサーチ（流行の型・新しいミーム・素材の鮮度・素材集め）
 #   render-test … 書き出しだけ試す（投稿しない）。確認用のコマ一覧とサムネイルを1日だけ残す
+#   rerender    … 指定した台本を書き出し直すだけ（投稿しない・Claude は使わない）。動画・サムネイル・コマ一覧を7日残す
 #   samples     … 試作を作るだけ（投稿しない）。台本は neko/samples/、動画・サムネイル・コマ一覧は成果物として14日残す
 #                 （2026-12-17 ユーザー指示「一旦、プラスで10本ほど作って下さい。それらのクオリティーを確認してからきめる」）
 # daily は daily-pipeline.yml（外部の定時トリガーあり）から、weekly は weekly-research.yml から、content/production-mode.json が
@@ -22,7 +23,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "daily（作って予約）/ weekly（週次リサーチ）/ render-test（書き出しだけ試す）/ samples（試作を作るだけ・投稿しない）"
+        description: "daily（作って予約）/ weekly（週次リサーチ）/ render-test（書き出しだけ試す）/ samples（試作を作るだけ・投稿しない）/ rerender（指定の台本を書き出し直す）"
         default: daily
       extra_videos:
         description: "目標在庫(6本)にさらに上乗せして作る本数(通常は0)"
@@ -30,6 +31,9 @@ on:
       samples:
         description: "samples のときに作る試作の本数"
         default: "10"
+      stories:
+        description: "rerender のときに書き出し直す台本（neko/ から見た場所を空白区切り。例: samples/s01_kirenai.json）"
+        default: ""
 
 permissions:
   contents: write
@@ -98,6 +102,28 @@ jobs:
           path: /tmp/out
           retention-days: 1
 
+      - name: Re-render given stories (no upload)
+        if: inputs.task == 'rerender'
+        env:
+          STORIES: ${{ inputs.stories }}
+        run: |
+          set -e
+          cd neko && mkdir -p /tmp/out
+          for s in $STORIES; do
+            python -X utf8 build/make_short.py "$s" --snap
+            python -X utf8 build/make_thumb.py "$s"
+            id=$(python -c "import json,sys; print(json.load(open(sys.argv[1], encoding='utf-8'))['id'])" "$s")
+            cp "renders/$id.mp4" "renders/${id}_thumbnail.png" /tmp/out/
+            cp "build/$id/snap.jpg" "/tmp/out/${id}_snap.jpg"
+          done
+
+      - uses: actions/upload-artifact@v4
+        if: inputs.task == 'rerender'
+        with:
+          name: rerender
+          path: /tmp/out
+          retention-days: 7
+
       - name: Make and schedule shorts (Claude Code)
         if: inputs.task == 'daily'
         env:
@@ -147,7 +173,7 @@ jobs:
             neko/samples/
 
       - name: Save records (stories, research, materials, stock)
-        if: always() && inputs.task != 'render-test'
+        if: always() && inputs.task != 'render-test' && inputs.task != 'rerender'
         run: |
           python -X utf8 neko/build/memes_crypt.py encrypt
           git add neko content/used-topics.json
