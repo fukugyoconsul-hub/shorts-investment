@@ -1,0 +1,446 @@
+{
+ "id": "t1218c_sms",
+ "layout": "simple",
+ "format": "あるある",
+ "genre": "詐欺・マルチ",
+ "ending": "ループ",
+ "title": [
+  "未納料金のSMS",
+  "開く前に深呼吸"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/sneaky-snitch.mp3",
+  "credit": "Music: Sneaky Snitch by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "18:42 通知",
+   "bg": "train_crowded",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m006",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "【至急】未納料金が\nあります"
+    }
+   ]
+  },
+  {
+   "tag": "18:42 通知",
+   "bg": "train_crowded",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m045",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "え、払い忘れ？\n心当たりゼロ"
+    }
+   ]
+  },
+  {
+   "tag": "18:42 通知",
+   "bg": "train_crowded",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m016",
+     "ss": 1.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "「本日中に連絡」\n今日！？"
+    }
+   ]
+  },
+  {
+   "tag": "18:50 焦る",
+   "bg": "station_platform",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m053",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "延滞金とか\n取られるの…？"
+    }
+   ]
+  },
+  {
+   "tag": "18:50 焦る",
+   "bg": "station_platform",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m032",
+     "ss": 0.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今月カツカツ\nなのに…"
+    }
+   ]
+  },
+  {
+   "tag": "18:55 焦る",
+   "bg": "city_street",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m031",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "リンクの先で\n払えるっぽい…"
+    }
+   ]
+  },
+  {
+   "tag": "18:55 焦る",
+   "bg": "city_street",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 1.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "押す前に\n一回待て！",
+     "pop": {
+      "text": "待て！",
+      "color": "red"
+     }
+    }
+   ],
+   "burst": "red"
+  },
+  {
+   "tag": "19:05 確認",
+   "bg": "living_room_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m014",
+     "ss": 0.0,
+     "h": 1050,
+     "sim": 0.06
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "まず公式アプリを\n開いてみる"
+    }
+   ]
+  },
+  {
+   "tag": "19:05 確認",
+   "bg": "living_room_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 1.3,
+     "h": 1050,
+     "label": "アプリ",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "お客様の\n未納は0件です"
+    }
+   ]
+  },
+  {
+   "tag": "19:05 確認",
+   "bg": "living_room_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m002",
+     "ss": 0.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "払うものは\n何もなかった…"
+    }
+   ]
+  },
+  {
+   "tag": "19:10 気づく",
+   "bg": "home_desk_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "見抜いた俺\n天才では？"
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "19:10 気づく",
+   "bg": "home_desk_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m027",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "宛名がない\n名前を書いてない"
+    }
+   ]
+  },
+  {
+   "tag": "19:10 気づく",
+   "bg": "home_desk_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m071",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "「至急」って\n急かしてくる"
+    }
+   ]
+  },
+  {
+   "tag": "19:10 気づく",
+   "bg": "home_desk_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m030",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "知らないリンク\nは押さない！"
+    }
+   ]
+  },
+  {
+   "tag": "21:00 家族",
+   "bg": "living_room_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m067",
+     "ss": 1.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "母「さっき届いた\nSMS押したかも…」"
+    }
+   ]
+  },
+  {
+   "tag": "21:00 家族",
+   "bg": "living_room_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 7.0,
+     "h": 1050,
+     "label": "相談先",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "迷ったら188\n消費者ホットライン"
+    }
+   ]
+  },
+  {
+   "tag": "21:10 家族",
+   "bg": "living_room_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m062",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "何も入力してなくて\n本当によかった"
+    }
+   ]
+  },
+  {
+   "tag": "21:10 家族",
+   "bg": "living_room_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "家族にも\n共有しとこう"
+    }
+   ]
+  },
+  {
+   "tag": "翌朝 7:30",
+   "bg": "bed_night",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m037",
+     "ss": 0.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ぐっすり\n寝てた…"
+    }
+   ]
+  },
+  {
+   "tag": "翌朝 7:30",
+   "bg": "bed_night",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m072",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "スマホの通知\n鳴ってる…"
+    }
+   ]
+  },
+  {
+   "tag": "翌朝 7:31",
+   "bg": "bed_night",
+   "dur": 3.4,
+   "actors": [
+    {
+     "id": "m006",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ピロン♪\n【至急】未納料金が…"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "city_street",
+  "actor": {
+   "id": "m050",
+   "ss": 2.0,
+   "h": 980
+  },
+  "top": [
+   "未納料金のSMS",
+   "届いた夜の話"
+  ],
+  "big": [
+   "【至急】",
+   "今日中に連絡？"
+  ],
+  "bottom": "押す前に思い出して"
+ },
+ "upload": {
+  "title": "「未納料金があります」SMSが届いた夜 #猫ミーム",
+  "hook": "知らない番号から届く「至急」のSMS。リンクを押す前に確かめること。",
+  "tags": [
+   "詐欺",
+   "SMS",
+   "未納料金",
+   "あるある",
+   "お金"
+  ],
+  "hashtags": [
+   "#詐欺",
+   "#SMS",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-18 試し作り（投稿しない）採点8/10（21場面・57.3秒。通知→焦る→公式で確認→見抜いた山→母のSMSで谷→翌朝また通知でループ。あるある14/21場面）。snap・scenes・サムネ確認: 文字の重なり・はみ出しなし、緑の残りなし。弱い点: 場面12（口説く猫）がぼやける・場面19の寝る猫の切れ形が不自然"
+ }
+}

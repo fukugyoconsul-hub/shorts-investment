@@ -1,0 +1,438 @@
+{
+ "id": "t1218d_nitaku",
+ "layout": "simple",
+ "format": "二択の心理実験",
+ "genre": "お金",
+ "ending": "オチ",
+ "title": [
+  "お金の心理実験",
+  "5万円か12万円か"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/deliberate-thought.mp3",
+  "credit": "Music: Deliberate Thought by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "第1問",
+   "bg": "classroom",
+   "dur": 3.4,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 1.2,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "A：確実に5万円\nB：50%で12万円"
+    }
+   ]
+  },
+  {
+   "tag": "第1問",
+   "bg": "classroom",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.6,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "Bのほうが\n大きくない？"
+    }
+   ]
+  },
+  {
+   "tag": "第1問",
+   "bg": "classroom",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m031",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "12万の半分で\n平均6万円…"
+    }
+   ]
+  },
+  {
+   "tag": "第1問",
+   "bg": "classroom",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m016",
+     "ss": 1.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "でも半分は\n0円なんだよな…"
+    }
+   ]
+  },
+  {
+   "tag": "第1問",
+   "bg": "classroom",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "男は度胸！\nBに賭ける！"
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "結果",
+   "bg": "classroom",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m045",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "コインが\n回ってる…"
+    }
+   ]
+  },
+  {
+   "tag": "結果",
+   "bg": "classroom",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m002",
+     "ss": 0.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "当たり！\n12万円！！",
+     "pop": {
+      "text": "＋12万円",
+      "color": "green"
+     }
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "結果",
+   "bg": "classroom",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 6.9,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "多くの人は\nAを選びます"
+    }
+   ]
+  },
+  {
+   "tag": "第2問",
+   "bg": "classroom",
+   "dur": 3.4,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 4.0,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "A：確実に5万円失う\nB：50%で12万円失う"
+    }
+   ]
+  },
+  {
+   "tag": "第2問",
+   "bg": "classroom",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m032",
+     "ss": 0.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "どっちも\nいやなんだけど！"
+    }
+   ]
+  },
+  {
+   "tag": "第2問",
+   "bg": "classroom",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "5万円は\n確実に痛い…"
+    }
+   ]
+  },
+  {
+   "tag": "第2問",
+   "bg": "classroom",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m001",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "払いたくない！\nBに賭ける！"
+    }
+   ]
+  },
+  {
+   "tag": "第2問",
+   "bg": "classroom",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 1.2,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "多くの人は\nBを選びます"
+    }
+   ]
+  },
+  {
+   "tag": "種明かし",
+   "bg": "classroom",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 1.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "得ならA\n損ならB…？"
+    }
+   ]
+  },
+  {
+   "tag": "種明かし",
+   "bg": "classroom",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 4.0,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "平均で考えると\n1問目B・2問目A"
+    }
+   ]
+  },
+  {
+   "tag": "種明かし",
+   "bg": "classroom",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 3.0,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "これを\n「損失回避」と言う"
+    }
+   ]
+  },
+  {
+   "tag": "心の中",
+   "bg": "dark_room",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m025",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "得したい僕\nvs 損したくない僕"
+    }
+   ]
+  },
+  {
+   "tag": "心の中",
+   "bg": "dark_room",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 1.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "損したくない僕が\nいつも勝つ…"
+    }
+   ]
+  },
+  {
+   "tag": "その夜",
+   "bg": "home_desk_night",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m052",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "含み損の画面\n開くの怖い…"
+    }
+   ]
+  },
+  {
+   "tag": "1か月後",
+   "bg": "home_desk_night",
+   "dur": 3.5,
+   "actors": [
+    {
+     "id": "m053",
+     "ss": 0.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "気づけば\n1か月放置…"
+    }
+   ],
+   "stamp": {
+    "text": "損失回避",
+    "t": 1.2
+   }
+  }
+ ],
+ "thumb": {
+  "bg": "classroom",
+  "actor": {
+   "id": "m043",
+   "ss": 2.0,
+   "h": 950
+  },
+  "top": [
+   "お金の心理実験",
+   "あなたならどっち？"
+  ],
+  "big": [
+   "確実に5万円",
+   "半々で12万円"
+  ],
+  "bottom": "多くの人が選ぶのは…？"
+ },
+ "upload": {
+  "title": "確実に5万円か、50%で12万円か。あなたならどっち？ #猫ミーム",
+  "hook": "得のときと損のとき、同じ平均でも答えが逆になる？お金の心理実験を猫ミームで。",
+  "tags": [
+   "心理実験",
+   "お金",
+   "二択",
+   "あなたならどっち"
+  ],
+  "hashtags": [
+   "#心理実験",
+   "#お金",
+   "#あなたならどっち"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-18 試し作り（投稿しない）採点8/10（20場面・56.9秒。第1問で賭けに勝つ山→第2問（損）で逆の答え→損失回避の種明かし→含み損を放置のオチ。出題者は最後まで同じ猫。数字: 12万×50%=平均6万円で正しい）。snap・scenes・サムネ確認: 重なりなし、サムネは答えを出していない。弱い点: 場面15の出題者猫は1コマだけ顔が欠ける・場面14の「得ならA損ならB」はやや説明的"
+ }
+}
