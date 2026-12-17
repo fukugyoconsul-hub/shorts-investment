@@ -43,25 +43,6 @@
     "repo": true,
     "sheet": true
   },
-  "008_yukyu": {
-    "videoId": "I_rwkPiExbM",
-    "publishAt": "2026-12-20T07:00:00.000Z",
-    "title": "有給休暇を申請するときの会社員のリアル #猫ミーム",
-    "format": "あるある",
-    "genre": "会社員の日常",
-    "memes": [
-      "m014",
-      "m050",
-      "m033",
-      "m072",
-      "m070",
-      "m052"
-    ],
-    "uploadedAt": "2026-12-17T10:46:02.281Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true
-  },
   "003_bonus@9KG6BLX0asI": {
     "videoId": "9KG6BLX0asI",
     "publishAt": "2026-12-17T23:00:00.000Z",
@@ -334,6 +315,31 @@
       "m020"
     ],
     "uploadedAt": "2026-12-17T18:22:59.733Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "swapOf": "9aCwCuHDvig"
+  },
+  "008_yukyu@I_rwkPiExbM": {
+    "videoId": "I_rwkPiExbM",
+    "publishAt": "2026-12-20T07:00:00.000Z",
+    "title": "有給休暇を申請するときの会社員のリアル #猫ミーム",
+    "format": "あるある",
+    "genre": "会社員の日常",
+    "memes": [
+      "m014",
+      "m050",
+      "m033",
+      "m072",
+      "m070",
+      "m052"
+    ],
+    "uploadedAt": "2026-12-17T10:46:02.281Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "replaced": true,
+    "replacedAt": "2026-12-17T18:25:49.363Z",
+    "slot": "2026-12-20T07:00:00.000Z"
   }
 }
