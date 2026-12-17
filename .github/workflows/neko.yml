@@ -5,6 +5,8 @@ name: Neko Meme Shorts
 #   weekly      … 週次リサーチ（流行の型・新しいミーム・素材の鮮度・素材集め）
 #   render-test … 書き出しだけ試す（投稿しない）。確認用のコマ一覧とサムネイルを1日だけ残す
 #   rerender    … 指定した台本を書き出し直すだけ（投稿しない・Claude は使わない）。動画・サムネイル・コマ一覧を7日残す
+#   swap        … 予約中の動画を、作り直した台本（stories）で同じ日時に上げ直す。旧版は消さずに非公開（予約なし）で残す（2026-12-18）
+#   trial       … 毎日（daily）と同じ作り方で試し作り。投稿しない。台本は neko/samples/trial/、動画は成果物として14日残す（2026-12-18）
 #   samples     … 試作を作るだけ（投稿しない）。台本は neko/samples/、動画・サムネイル・コマ一覧は成果物として14日残す
 #                 （2026-12-17 ユーザー指示「一旦、プラスで10本ほど作って下さい。それらのクオリティーを確認してからきめる」）
 # daily は daily-pipeline.yml（外部の定時トリガーあり）から、weekly は weekly-research.yml から、content/production-mode.json が
@@ -23,13 +25,13 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "daily（作って予約）/ weekly（週次リサーチ）/ render-test（書き出しだけ試す）/ samples（試作を作るだけ・投稿しない）/ rerender（指定の台本を書き出し直す）/ swap（予約中の動画を作り直した版に差し替える）"
+        description: "daily（作って予約）/ weekly（週次リサーチ）/ render-test（書き出しだけ試す）/ samples（試作を作るだけ・投稿しない）/ rerender（指定の台本を書き出し直す）/ swap（予約中の動画を作り直した版に差し替える）/ trial（毎日と同じ作り方で試し作り・投稿しない。本数は samples）"
         default: daily
       extra_videos:
         description: "目標在庫(6本)にさらに上乗せして作る本数(通常は0)"
         default: "0"
       samples:
-        description: "samples のときに作る試作の本数"
+        description: "samples・trial のときに作る本数"
         default: "10"
       stories:
         description: "rerender・swap のときの台本（neko/ から見た場所を空白区切り。例: stories/004_isshukan.json）"
@@ -185,6 +187,31 @@ jobs:
             neko/renders/s*_thumbnail.png
             neko/build/s*/snap.jpg
             neko/samples/
+
+      - name: Trial shorts made exactly like daily, without uploading (Claude Code)
+        if: inputs.task == 'trial'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          NEKO_TRIAL: ${{ inputs.samples }}
+        run: |
+          set -o pipefail
+          claude -p "$(cat neko/cloud/trial.md)" \
+            --allowedTools "Bash,Read,Write,Edit,Glob,Grep" \
+            --output-format stream-json --verbose \
+            | jq -r --unbuffered 'if .type=="assistant" then (.message.content[]? | if .type=="text" then "💬 " + .text elif .type=="tool_use" then "🔧 " + .name + " " + ((.input.command // .input.file_path // .input.pattern // "") | tostring | .[0:240]) else empty end) elif .type=="result" then "=== 結果 ===\n" + (.result // "") else empty end'
+
+      - uses: actions/upload-artifact@v4
+        if: always() && inputs.task == 'trial'
+        with:
+          name: trial
+          retention-days: 14
+          if-no-files-found: warn
+          path: |
+            neko/renders/t*.mp4
+            neko/renders/t*_thumbnail.png
+            neko/build/t*/snap.jpg
+            neko/build/t*/scenes.jpg
+            neko/samples/trial/
 
       - name: Save records (stories, research, materials, stock)
         if: always() && inputs.task != 'render-test' && inputs.task != 'rerender'
