@@ -1,0 +1,470 @@
+{
+ "id": "t1218a_sabusuku",
+ "layout": "simple",
+ "format": "段階・時系列",
+ "genre": "お金",
+ "ending": "ループ",
+ "title": [
+  "サブスク地獄",
+  "月いくら引かれてる？"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/monkeys-spinning-monkeys.mp3",
+  "credit": "Music: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "契約0個",
+   "bg": "home_desk_day",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m047",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "30日間無料？\nお得すぎる！"
+    }
+   ]
+  },
+  {
+   "tag": "契約1個",
+   "bg": "living_room_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "動画見放題\n月990円なら安い",
+     "pop": {
+      "text": "月990円",
+      "color": "yellow"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "契約1個",
+   "bg": "living_room_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m062",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "週末が全部\nドラマで消える"
+    }
+   ]
+  },
+  {
+   "tag": "契約2個",
+   "bg": "train_crowded",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m071",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "通勤用に\n音楽も入れとくか",
+     "pop": {
+      "text": "月2,070円",
+      "color": "yellow"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "契約2個",
+   "bg": "train_crowded",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m047",
+     "ss": 2.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "もう曲を\n探さなくていい！"
+    }
+   ]
+  },
+  {
+   "tag": "契約3個",
+   "bg": "cafe",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m027",
+     "ss": 0.6,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "本も読み放題\n意識が高い私",
+     "pop": {
+      "text": "月3,050円",
+      "color": "yellow"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "契約3個",
+   "bg": "cafe",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m073",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "積んだ本が\n増えただけ"
+    }
+   ]
+  },
+  {
+   "tag": "契約4個",
+   "bg": "tiny_room",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m005",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "運動アプリ\n明日から本気出す",
+     "pop": {
+      "text": "月4,550円",
+      "color": "yellow"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "契約4個",
+   "bg": "tiny_room",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m037",
+     "ss": 0.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "3日目で\n開かなくなった"
+    }
+   ]
+  },
+  {
+   "tag": "契約5個",
+   "bg": "home_desk_night",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m016",
+     "ss": 1.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "無料体験の\n解約日っていつ？"
+    }
+   ]
+  },
+  {
+   "tag": "契約5個",
+   "bg": "home_desk_night",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m045",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "見なかったことに\nしておこう"
+    }
+   ]
+  },
+  {
+   "tag": "契約6個",
+   "bg": "pachinko",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m058",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ゲームも月額で\n特典がすごい！",
+     "pop": {
+      "text": "月6,150円",
+      "color": "yellow"
+     }
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "月末",
+   "bg": "home_desk_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m031",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "引き落とし明細を\n開いてみる"
+    }
+   ]
+  },
+  {
+   "tag": "月末",
+   "bg": "home_desk_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m053",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "6個で\n月6,150円…",
+     "pop": {
+      "text": "月6,150円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "月末",
+   "bg": "home_desk_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 1.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "年にすると\n7万円超え！？",
+     "pop": {
+      "text": "年73,800円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "月末",
+   "bg": "dark_room",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "半分は\nほぼ見てない…"
+    }
+   ]
+  },
+  {
+   "tag": "解約へ",
+   "bg": "home_desk_night",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m001",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "全部\n解約してやる！"
+    }
+   ],
+   "burst": "red"
+  },
+  {
+   "tag": "解約へ",
+   "bg": "home_desk_night",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m072",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "解約ボタンが\n見つからない…"
+    }
+   ]
+  },
+  {
+   "tag": "3個解約",
+   "bg": "living_room_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m062",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "やっと\n3個解約できた"
+    }
+   ]
+  },
+  {
+   "tag": "翌月",
+   "bg": "home_desk_day",
+   "dur": 2.7,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "月3,270円！\n2,880円浮いた",
+     "pop": {
+      "text": "−2,880円",
+      "color": "green"
+     }
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "契約0個",
+   "bg": "home_desk_day",
+   "dur": 3.4,
+   "actors": [
+    {
+     "id": "m047",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "新サービス\n初月無料だって！"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "home_desk_night",
+  "actor": {
+   "id": "m053",
+   "ss": 0.5,
+   "h": 980
+  },
+  "top": [
+   "サブスク地獄",
+   "1個ずつ増えると…"
+  ],
+  "big": [
+   "月いくら？",
+   "年でいくら？"
+  ],
+  "bottom": "明細を見て固まった"
+ },
+ "upload": {
+  "title": "サブスクを1個ずつ増やすと月いくら引かれる？ #猫ミーム",
+  "hook": "無料体験から始まって、気づけば6個。引き落とし明細を見た日の話。",
+  "tags": [
+   "サブスク",
+   "月額",
+   "節約",
+   "お金",
+   "あるある"
+  ],
+  "hashtags": [
+   "#サブスク",
+   "#節約",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-18 試し作り（投稿しない）採点8/10（21場面・57.5秒。契約0→6個で月額が積み上がり、年73,800円で谷、解約で戻り、初月無料で冒頭へループ。あるある15/21場面）。snap・scenes・サムネ確認: 文字の重なり・はみ出しなし、答え（年額）はサムネに出していない。弱い点: 場面8（運転猫）と9（寝返りの猫）は表情が弱い"
+ }
+}

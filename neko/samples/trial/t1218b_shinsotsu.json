@@ -1,0 +1,517 @@
+{
+ "id": "t1218b_shinsotsu",
+ "layout": "simple",
+ "format": "比較",
+ "genre": "会社員の日常",
+ "ending": "ループ",
+ "title": [
+  "新卒1年目と10年目",
+  "月曜の1日の違い"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/wallpaper.mp3",
+  "credit": "Music: Wallpaper by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "月曜 6:30",
+   "bg": "bed_night",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m047",
+     "ss": 0,
+     "h": 1000,
+     "label": "新卒1年目",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今日も\n全力でいくぞ！"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 6:30",
+   "bg": "bed_night",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m037",
+     "ss": 6.0,
+     "h": 1000,
+     "label": "10年目",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "あと5分\nだけ…"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 7:30",
+   "bg": "train_crowded",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m047",
+     "ss": 0,
+     "h": 1000,
+     "label": "新卒1年目",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "人の多さに\nワクワクする"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 7:30",
+   "bg": "train_crowded",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m037",
+     "ss": 6.0,
+     "h": 1000,
+     "label": "10年目",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "満員電車で\n無になる技術"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 9:00 朝礼",
+   "bg": "meeting_room",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m047",
+     "ss": 0,
+     "h": 1000,
+     "label": "新卒1年目",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "メモ取りまくる！"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 9:00 朝礼",
+   "bg": "meeting_room",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m037",
+     "ss": 6.0,
+     "h": 1000,
+     "label": "10年目",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "目を開けたまま\n寝る"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 10:00",
+   "bg": "office_day",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m047",
+     "ss": 0,
+     "h": 1000,
+     "label": "新卒1年目",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "返信は\n3分以内！"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 10:00",
+   "bg": "office_day",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m037",
+     "ss": 6.0,
+     "h": 1000,
+     "label": "10年目",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "返信は\n『確認します』"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 12:00",
+   "bg": "konbini",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m047",
+     "ss": 0,
+     "h": 1000,
+     "label": "新卒1年目",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "先輩とお昼\n楽しみです！"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 12:00",
+   "bg": "konbini",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m037",
+     "ss": 6.0,
+     "h": 1000,
+     "label": "10年目",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今日は一人で\n静かに食べたい"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 14:00 会議",
+   "bg": "meeting_room",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m047",
+     "ss": 0,
+     "h": 1000,
+     "label": "新卒1年目",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "質問が\nあります！"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 14:00 会議",
+   "bg": "meeting_room",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m037",
+     "ss": 6.0,
+     "h": 1000,
+     "label": "10年目",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "それ去年も\n出た質問"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 15:00",
+   "bg": "office_day",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m047",
+     "ss": 0,
+     "h": 1000,
+     "label": "新卒1年目",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "初めて\n褒められた！"
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "月曜 15:00",
+   "bg": "office_day",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m037",
+     "ss": 6.0,
+     "h": 1000,
+     "label": "10年目",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今のうちに\n味わっとけ"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 17:55",
+   "bg": "office_night",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m047",
+     "ss": 0,
+     "h": 1000,
+     "label": "新卒1年目",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "急ぎの依頼？\nやります！"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 17:55",
+   "bg": "office_night",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m037",
+     "ss": 6.0,
+     "h": 1000,
+     "label": "10年目",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ほら来た\n定時前の依頼"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 21:30",
+   "bg": "office_night",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m047",
+     "ss": 0,
+     "h": 1000,
+     "label": "新卒1年目",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "初めての残業\n楽しい…かも"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 21:30",
+   "bg": "office_night",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m037",
+     "ss": 6.0,
+     "h": 1000,
+     "label": "10年目",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ようこそ\nこちら側へ"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 23:30",
+   "bg": "tiny_room",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m073",
+     "ss": 0,
+     "h": 1000,
+     "label": "新卒1年目",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "家に着いたら\n動けない"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 23:30",
+   "bg": "tiny_room",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m037",
+     "ss": 6.0,
+     "h": 1000,
+     "label": "10年目",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "それが\n普通の月曜"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 24:00",
+   "bg": "bed_night",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m073",
+     "ss": 0,
+     "h": 1000,
+     "label": "新卒1年目",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "明日も\nあるの…？"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 24:00",
+   "bg": "bed_night",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m037",
+     "ss": 6.0,
+     "h": 1000,
+     "label": "10年目",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "新卒1年目の\n顔になってる"
+    }
+   ]
+  },
+  {
+   "tag": "火曜 6:30",
+   "bg": "bed_night",
+   "dur": 3.4,
+   "actors": [
+    {
+     "id": "m037",
+     "ss": 6.0,
+     "h": 1000,
+     "label": "10年目",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "あと5分\nだけ…"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "office_day",
+  "actor": {
+   "id": "m047",
+   "ss": 2.0,
+   "h": 980
+  },
+  "top": [
+   "新卒1年目と10年目",
+   "月曜の1日の違い"
+  ],
+  "big": [
+   "元気 vs 無",
+   "どっちも自分"
+  ],
+  "bottom": "朝と夜で別人？"
+ },
+ "upload": {
+  "title": "新卒1年目と10年目の月曜日、温度差がすごい #猫ミーム",
+  "hook": "朝は元気な新卒と、無になる10年目。夜になると…？",
+  "tags": [
+   "新卒",
+   "会社員",
+   "月曜日",
+   "あるある"
+  ],
+  "hashtags": [
+   "#会社員",
+   "#新卒",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-18 試し作り（投稿しない）採点8/10（23場面・60.6秒。朝は新卒が元気・10年目が無、15時が山、21時以降の新卒が疲れて同じ顔になり、翌朝へループ）。snap・scenes・サムネ確認: 重なり・はみ出しなし、オチはサムネに出していない。弱い点: 全場面の音の割合が高くBGMが入らない／10年目の猫は寝返り中のコマ"
+ }
+}
