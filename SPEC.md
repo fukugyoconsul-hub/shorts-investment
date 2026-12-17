@@ -203,4 +203,4 @@ FX(kaisetsu) / テクニカル(kaisetsu) / ファンダメンタルズ(kaisetsu)
 - 2026-12-17: TikTokの認証情報(content/tiktok-token.json)を公開リポジトリから外し、.gitignore に追加(ユーザー指示「一旦外して」)。ファイルが無い間、tiktok-upload.mjs は投稿せずに終わる。過去のコミットには残っていたため、同日 TikTok 公式の取り消し窓口(/v2/oauth/revoke/)で認証を取り消し、公開された refresh_token と手元の古いものの両方が invalid_grant になることを確認済み。TikTok投稿を再開するときは、ユーザーがTikTokで認証し直し、新しい値は GitHub の Secrets に置く(リポジトリには置かない)
 
 - 2026-12-17 夜: ユーザー指示「クラウド上で全て自動化させてください」で、猫ミームの作成もクラウドに移した。content/production-mode.json を neko-cloud にし、daily-pipeline.yml(1日4回・外部トリガーあり)が .github/workflows/neko.yml(task=daily)を、weekly-research.yml が同じく task=weekly を呼ぶ。Claude Code が neko/cloud/daily.md・weekly.md の手順で、台本→書き出し→コマとサムネイルを目で確認→予約投稿・週次リサーチを行う。ミーム素材は neko/assets/memes/enc/ に1本ずつ暗号化して置き(鍵は GOOGLE_CLIENT_SECRET_JSON から作る)、実行時だけ戻す。フォントは Noto Sans CJK JP Black。実行の記録は neko/research/run_log.md。手元PCの定期実行は止めた
-
+- 2026-12-17 夜: ユーザーの了承（「再生リストを作る」）で、猫ミームのシリーズ再生リスト「猫ミームで見る お金と仕事のあるある」（公開）を scripts/series.json に足した。watchdog の add-to-series.mjs が公開予定の動画も含めて自動で入れる（非公開のうちは視聴者に見えない）。入れる順を公開日時の古い順に変え、既に入っていた8本も公開順に並べ直した
