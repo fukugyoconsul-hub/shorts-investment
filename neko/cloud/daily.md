@@ -2,6 +2,7 @@
 
 背景: 2026-12-17 にユーザーが「実際に猫ミーム統一で自動運用し始めてください」と指示し、このチャンネルの新しい動画は猫ミームのショート（ナレーションなし。ミームの映像と音＋見出し・タグ・数字・吹き出し＋BGMで1本1ストーリー）に切り替わった。同じ日に「クラウド上で全て自動化させてください」と指示があり、作るのはこのクラウド（GitHub Actions）になった。投稿枠は毎日 8:00 と 16:00（日本時間）で、常に3日分（6本）を予約しておく。旧形式（ナレーション解説）の残り5本は、ユーザーの指示で 12/18〜12/22 の 12:00 に1日1本ずつ予約してある（作り直し・削除・付け替えはしない。在庫の本数にも数えない。slots.mjs は猫ミームだけを数える）。
 
+時刻: この環境の時計はすでに日本時間（TZ=Asia/Tokyo）。date の結果に9時間を足さない。
 作業フォルダ: リポジトリ直下の neko/（Bash の先頭で毎回 cd neko）。ffmpeg・日本語フォント・Python（Pillow・numpy）・Node はワークフローが用意済み。ミーム素材は assets/memes/raw/ に、BGM は assets/bgm/ に戻してある。
 
 最初に読むもの（必ず全部）: README.md、research/STORY_GUIDE.md（台本の書き方・禁止事項・確認の手順。これが正）、research/formats.md、research/topic_bank.json、assets/bg/INDEX.md、assets/bgm/INDEX.md、publish/published.json、research/performance.md（あれば）、research/ の日付フォルダのうちいちばん新しい report.md（あれば）。手本の台本は stories/ の既存のもの（001_kyuryobi.json・002_kanyu.json・003_bonus.json など）。
