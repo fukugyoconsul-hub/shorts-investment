@@ -4,6 +4,8 @@ name: Neko Meme Shorts
 #   daily       … 在庫（猫ミームの予約済み）が6本を切った分だけ、Claude Code が台本→書き出し→目で確認→予約投稿（1回最大3本）
 #   weekly      … 週次リサーチ（流行の型・新しいミーム・素材の鮮度・素材集め）
 #   render-test … 書き出しだけ試す（投稿しない）。確認用のコマ一覧とサムネイルを1日だけ残す
+#   samples     … 試作を作るだけ（投稿しない）。台本は neko/samples/、動画・サムネイル・コマ一覧は成果物として14日残す
+#                 （2026-12-17 ユーザー指示「一旦、プラスで10本ほど作って下さい。それらのクオリティーを確認してからきめる」）
 # daily は daily-pipeline.yml（外部の定時トリガーあり）から、weekly は weekly-research.yml から、content/production-mode.json が
 # neko-cloud のときに呼ばれる。手動でも Actions タブから実行できる。
 # ミーム素材は第三者のものなので、公開リポジトリには暗号化して置き（neko/assets/memes/enc/）、実行時だけ戻す。
@@ -20,11 +22,14 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "daily（作って予約）/ weekly（週次リサーチ）/ render-test（書き出しだけ試す）"
+        description: "daily（作って予約）/ weekly（週次リサーチ）/ render-test（書き出しだけ試す）/ samples（試作を作るだけ・投稿しない）"
         default: daily
       extra_videos:
         description: "目標在庫(6本)にさらに上乗せして作る本数(通常は0)"
         default: "0"
+      samples:
+        description: "samples のときに作る試作の本数"
+        default: "10"
 
 permissions:
   contents: write
@@ -116,6 +121,30 @@ jobs:
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch" \
             --output-format stream-json --verbose \
             | jq -r --unbuffered 'if .type=="assistant" then (.message.content[]? | if .type=="text" then "💬 " + .text elif .type=="tool_use" then "🔧 " + .name + " " + ((.input.command // .input.file_path // .input.query // .input.url // "") | tostring | .[0:240]) else empty end) elif .type=="result" then "=== 結果 ===\n" + (.result // "") else empty end'
+
+      - name: Make sample shorts without uploading (Claude Code)
+        if: inputs.task == 'samples'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          NEKO_SAMPLES: ${{ inputs.samples }}
+        run: |
+          set -o pipefail
+          claude -p "$(cat neko/cloud/samples.md)" \
+            --allowedTools "Bash,Read,Write,Edit,Glob,Grep" \
+            --output-format stream-json --verbose \
+            | jq -r --unbuffered 'if .type=="assistant" then (.message.content[]? | if .type=="text" then "💬 " + .text elif .type=="tool_use" then "🔧 " + .name + " " + ((.input.command // .input.file_path // .input.pattern // "") | tostring | .[0:240]) else empty end) elif .type=="result" then "=== 結果 ===\n" + (.result // "") else empty end'
+
+      - uses: actions/upload-artifact@v4
+        if: always() && inputs.task == 'samples'
+        with:
+          name: samples
+          retention-days: 14
+          if-no-files-found: warn
+          path: |
+            neko/renders/s*.mp4
+            neko/renders/s*_thumbnail.png
+            neko/build/s*/snap.jpg
+            neko/samples/
 
       - name: Save records (stories, research, materials, stock)
         if: always() && inputs.task != 'render-test'
