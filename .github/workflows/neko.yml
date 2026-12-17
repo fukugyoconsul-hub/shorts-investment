@@ -1,0 +1,134 @@
+name: Neko Meme Shorts
+
+# 猫ミームショート（TACグループ）をクラウドで作って予約投稿する（2026-12-17〜。ユーザー指示「クラウド上で全て自動化させてください」）
+#   daily       … 在庫（猫ミームの予約済み）が6本を切った分だけ、Claude Code が台本→書き出し→目で確認→予約投稿（1回最大3本）
+#   weekly      … 週次リサーチ（流行の型・新しいミーム・素材の鮮度・素材集め）
+#   render-test … 書き出しだけ試す（投稿しない）。確認用のコマ一覧とサムネイルを1日だけ残す
+# daily は daily-pipeline.yml（外部の定時トリガーあり）から、weekly は weekly-research.yml から、content/production-mode.json が
+# neko-cloud のときに呼ばれる。手動でも Actions タブから実行できる。
+# ミーム素材は第三者のものなので、公開リポジトリには暗号化して置き（neko/assets/memes/enc/）、実行時だけ戻す。
+
+on:
+  workflow_call:
+    inputs:
+      task:
+        type: string
+        default: daily
+      extra_videos:
+        type: string
+        default: "0"
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "daily（作って予約）/ weekly（週次リサーチ）/ render-test（書き出しだけ試す）"
+        default: daily
+      extra_videos:
+        description: "目標在庫(6本)にさらに上乗せして作る本数(通常は0)"
+        default: "0"
+
+permissions:
+  contents: write
+
+env:
+  TZ: Asia/Tokyo
+  PYTHON: python
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    concurrency:
+      group: neko-pipeline
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools (ffmpeg, Japanese fonts, Python libs, Claude Code)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-cjk fonts-noto-cjk-extra jq
+          pip install pillow numpy
+          npm ci --prefix neko/publish
+          npm install -g @anthropic-ai/claude-code
+
+      - name: Reconstruct secret files
+        run: |
+          echo '${{ secrets.GOOGLE_CLIENT_SECRET_JSON }}' > client_secret.json
+          echo '${{ secrets.YOUTUBE_TOKEN_JSON }}' > youtube-token.json
+          echo '${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}' > service-account.json
+
+      - name: Sync to latest main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git pull --ff-only origin main
+
+      - name: Restore meme materials and BGM
+        run: |
+          python -X utf8 neko/build/memes_crypt.py decrypt
+          for f in public/bgm/library/*.mp3; do ln -sf "$PWD/$f" neko/assets/bgm/; done
+          ls neko/assets/bgm
+
+      - name: Render test (no upload)
+        if: inputs.task == 'render-test'
+        run: |
+          cd neko
+          python -X utf8 build/make_short.py stories/001_kyuryobi.json --snap
+          python -X utf8 build/make_thumb.py stories/001_kyuryobi.json
+          ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of compact renders/001_kyuryobi.mp4
+          mkdir -p /tmp/out && cp build/001_kyuryobi/snap.jpg renders/001_kyuryobi_thumbnail.png /tmp/out/
+
+      - uses: actions/upload-artifact@v4
+        if: inputs.task == 'render-test'
+        with:
+          name: render-test
+          path: /tmp/out
+          retention-days: 1
+
+      - name: Make and schedule shorts (Claude Code)
+        if: inputs.task == 'daily'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          EXTRA: ${{ inputs.extra_videos }}
+        run: |
+          set -o pipefail
+          export NEKO_TARGET=$((6 + ${EXTRA:-0}))
+          claude -p "$(cat neko/cloud/daily.md)" \
+            --allowedTools "Bash,Read,Write,Edit,Glob,Grep" \
+            --output-format stream-json --verbose \
+            | jq -r --unbuffered 'if .type=="assistant" then (.message.content[]? | if .type=="text" then "💬 " + .text elif .type=="tool_use" then "🔧 " + .name + " " + ((.input.command // .input.file_path // .input.pattern // "") | tostring | .[0:240]) else empty end) elif .type=="result" then "=== 結果 ===\n" + (.result // "") else empty end'
+
+      - name: Weekly research (Claude Code)
+        if: inputs.task == 'weekly'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          set -o pipefail
+          claude -p "$(cat neko/cloud/weekly.md)" \
+            --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch" \
+            --output-format stream-json --verbose \
+            | jq -r --unbuffered 'if .type=="assistant" then (.message.content[]? | if .type=="text" then "💬 " + .text elif .type=="tool_use" then "🔧 " + .name + " " + ((.input.command // .input.file_path // .input.query // .input.url // "") | tostring | .[0:240]) else empty end) elif .type=="result" then "=== 結果 ===\n" + (.result // "") else empty end'
+
+      - name: Save records (stories, research, materials, stock)
+        if: always() && inputs.task != 'render-test'
+        run: |
+          python -X utf8 neko/build/memes_crypt.py encrypt
+          git add neko content/used-topics.json
+          git diff --staged --quiet && exit 0
+          git commit -m "chore: neko-meme ${{ inputs.task }} run records [skip ci]"
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            echo "push rejected (attempt $i/5), rebasing onto latest main..."
+            git pull --rebase --autostash origin main || { git rebase --abort || true; sleep 5; }
+            sleep 3
+          done
+          echo "::error::記録の push に5回失敗しました"
+          exit 1

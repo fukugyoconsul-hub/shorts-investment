@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/cold_room.png",
+  "prompt": "photo of a cold dim small japanese apartment room in winter, frosted window, bare floor, heater turned off, blue cold tone, no people, realistic",
+  "seed": 107,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed"
+}

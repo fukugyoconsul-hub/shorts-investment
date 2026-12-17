@@ -1,0 +1,58 @@
+// 投稿した猫ミームショートの数字を集めて research/performance.md に書く（次の台本の型・ジャンル・ミーム選びに使う）
+// 使い方: node publish/stats.mjs
+import fs from "node:fs";
+import path from "node:path";
+import { google } from "googleapis";
+import { ROOT, PUBLISHED, readJson, youtubeClient, jstLabel } from "./common.mjs";
+
+const pub = readJson(PUBLISHED, {});
+const live = Object.entries(pub).filter(([, p]) => p.videoId && new Date(p.publishAt).getTime() < Date.now());
+const { youtube, auth } = await youtubeClient();
+const stats = new Map();
+for (let i = 0; i < live.length; i += 50) {
+  const r = await youtube.videos.list({ part: ["statistics"], id: live.slice(i, i + 50).map(([, p]) => p.videoId) });
+  for (const v of r.data.items ?? []) stats.set(v.id, v.statistics);
+}
+// 平均視聴率（取れなければ空欄）
+const avp = new Map();
+try {
+  const ya = google.youtubeAnalytics({ version: "v2", auth });
+  const ids = live.map(([, p]) => p.videoId);
+  for (let i = 0; i < ids.length; i += 200) {
+    const r = await ya.reports.query({ ids: "channel==MINE", startDate: "2026-12-01", endDate: new Date().toISOString().slice(0, 10),
+      metrics: "views,averageViewPercentage,subscribersGained", dimensions: "video", filters: `video==${ids.slice(i, i + 200).join(",")}` });
+    for (const row of r.data.rows ?? []) avp.set(row[0], { pct: row[2], subs: row[3] });
+  }
+} catch (e) { console.log("平均視聴率は取れませんでした:", e.message.slice(0, 120)); }
+
+const rows = live.map(([sid, p]) => {
+  const s = stats.get(p.videoId) ?? {}; const a = avp.get(p.videoId) ?? {};
+  const days = Math.max((Date.now() - new Date(p.publishAt).getTime()) / 864e5, 0.5);
+  return { sid, ...p, views: Number(s.viewCount ?? 0), likes: Number(s.likeCount ?? 0), comments: Number(s.commentCount ?? 0),
+           perDay: Number(s.viewCount ?? 0) / days, pct: a.pct, subs: a.subs, days };
+}).sort((a, b) => b.perDay - a.perDay);
+
+const group = (key) => {
+  const m = new Map();
+  for (const r of rows) for (const k of [].concat(r[key] ?? "不明")) { const g = m.get(k) ?? []; g.push(r); m.set(k, g); }
+  return [...m].map(([k, g]) => `| ${k} | ${g.length} | ${Math.round(g.reduce((s, r) => s + r.perDay, 0) / g.length)} |`).join("\n");
+};
+const md = [
+  `# 猫ミームショートの数字（${new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace("T", " ")} JST 更新）`,
+  "",
+  "公開済みの本数: " + rows.length + "（公開から2日未満の動画はまだ判断しない）",
+  "",
+  "## 動画ごと（1日あたり再生の多い順）",
+  "| 台本 | 公開 | 型 | ジャンル | 再生 | 1日あたり | 平均視聴率 | 高評価 | 登録 |",
+  "|---|---|---|---|---|---|---|---|---|",
+  ...rows.map((r) => `| ${r.sid} | ${jstLabel(r.publishAt)} | ${r.format ?? ""} | ${r.genre ?? ""} | ${r.views} | ${Math.round(r.perDay)} | ${r.pct != null ? r.pct.toFixed(1) + "%" : ""} | ${r.likes} | ${r.subs ?? ""} |`),
+  "",
+  "## 型ごと（平均の1日あたり再生）",
+  "| 型 | 本数 | 1日あたり |", "|---|---|---|", group("format"),
+  "",
+  "## ジャンルごと",
+  "| ジャンル | 本数 | 1日あたり |", "|---|---|---|", group("genre"),
+  "",
+].join("\n");
+fs.writeFileSync(path.join(ROOT, "research", "performance.md"), md);
+console.log(md.split("\n").slice(0, 14).join("\n"));

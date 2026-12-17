@@ -1,0 +1,4 @@
+{
+ "memesstyle.com": {"url": "https://www.memesstyle.com/cat-meme-list", "how": "一覧ページに出る配布リンク（r2.dev）を直接保存。trend_research.py が毎週自動で確認", "terms": "「ご自由に」の記載のみ。商用・収益化・クレジットの記載なし", "checked": "2026-12-17"},
+ "neko-meme-site.vercel.app": {"url": "https://neko-meme-site.vercel.app/sozai-list", "how": "元のYouTube動画へのリンク集でファイル配布なし → 使わない（YouTubeから落とさない）", "terms": "記載なし", "checked": "2026-12-17"}
+}

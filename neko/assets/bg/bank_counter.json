@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/bank_counter.png",
+  "prompt": "photo of a japanese bank branch interior, teller counters, waiting chairs, bright, no people, realistic, sharp, vertical composition",
+  "seed": 221,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed"
+}

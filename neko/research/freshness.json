@@ -1,0 +1,663 @@
+{
+ "angry-cat": {
+  "q": "angry cat meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 37,
+  "n90": 33,
+  "n180": 33,
+  "n365": 33,
+  "span50": 4,
+  "median_views_180": 143,
+  "seen180": 0,
+  "status": "現役",
+  "per30": 278
+ },
+ "girlfriend-cat": {
+  "q": "girlfriend cat dance meme",
+  "checked": "2026-12-17",
+  "found": 15,
+  "matched": 7,
+  "n90": 2,
+  "n180": 5,
+  "n365": 6,
+  "span50": null,
+  "median_views_180": 99419,
+  "seen180": 0,
+  "status": "現役"
+ },
+ "wop-cat": {
+  "q": "wop cat meme",
+  "checked": "2026-12-17",
+  "found": 18,
+  "matched": 6,
+  "n90": 0,
+  "n180": 3,
+  "n365": 6,
+  "span50": null,
+  "median_views_180": 3831,
+  "seen180": 0,
+  "status": "下火"
+ },
+ "driving-cat": {
+  "q": "cat driving meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 47,
+  "n90": 42,
+  "n180": 42,
+  "n365": 42,
+  "span50": 19,
+  "median_views_180": 30,
+  "seen180": 0,
+  "status": "現役",
+  "per30": 74
+ },
+ "screaming-cat": {
+  "q": "screaming cat meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 34,
+  "n90": 31,
+  "n180": 31,
+  "n365": 32,
+  "span50": 192,
+  "median_views_180": 2359,
+  "seen180": 0,
+  "status": "現役",
+  "per30": 5
+ },
+ "typing-cat": {
+  "q": "typing cat meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 28,
+  "n90": 17,
+  "n180": 22,
+  "n365": 26,
+  "span50": 263,
+  "median_views_180": 1759,
+  "seen180": 0,
+  "status": "現役",
+  "per30": 3
+ },
+ "chipi-chipi": {
+  "q": "chipi chipi chapa chapa cat",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 49,
+  "n90": 26,
+  "n180": 26,
+  "n365": 26,
+  "span50": 21,
+  "median_views_180": 988,
+  "seen180": 0,
+  "status": "現役",
+  "per30": 70
+ },
+ "dj-cat": {
+  "q": "dj cat meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 21,
+  "n90": 17,
+  "n180": 20,
+  "n365": 20,
+  "span50": 165,
+  "median_views_180": 1265,
+  "seen180": 0,
+  "status": "現役",
+  "per30": 4
+ },
+ "koto-nai": {
+  "q": "beat the koto nai cat",
+  "checked": "2026-12-17",
+  "found": 44,
+  "matched": 1,
+  "n90": 0,
+  "n180": 0,
+  "n365": 1,
+  "span50": null,
+  "median_views_180": 0,
+  "seen180": 0,
+  "status": "少ない"
+ },
+ "cat-fight": {
+  "q": "two cats fighting meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 38,
+  "n90": 21,
+  "n180": 33,
+  "n365": 38,
+  "span50": 285,
+  "median_views_180": 14586,
+  "seen180": 0,
+  "status": "現役",
+  "per30": 4
+ },
+ "rizz-cat": {
+  "q": "rizz cat meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 43,
+  "n90": 28,
+  "n180": 28,
+  "n365": 28,
+  "span50": 57,
+  "median_views_180": 1167,
+  "seen180": 0,
+  "status": "現役",
+  "per30": 23
+ },
+ "smiling-dog": {
+  "q": "smiling dog meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 47,
+  "n90": 42,
+  "n180": 44,
+  "n365": 46,
+  "span50": 224,
+  "median_views_180": 1520,
+  "seen180": 0,
+  "status": "現役",
+  "per30": 6
+ },
+ "dog-computer": {
+  "q": "dog computer meme",
+  "checked": "2026-12-17",
+  "found": 13,
+  "matched": 0,
+  "n90": 0,
+  "n180": 0,
+  "n365": 0,
+  "span50": null,
+  "per30": 0,
+  "median_views_180": 0,
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "huh-cat": {
+  "q": "huh cat meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 50,
+  "n90": 47,
+  "n180": 48,
+  "n365": 48,
+  "span50": 119,
+  "median_views_180": 1276,
+  "seen180": 2,
+  "status": "現役",
+  "per30": 13
+ },
+ "laughing-dog": {
+  "q": "laughing dog meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 46,
+  "n90": 36,
+  "n180": 36,
+  "n365": 36,
+  "span50": 72,
+  "median_views_180": 10435,
+  "seen180": 0,
+  "status": "現役",
+  "per30": 19
+ },
+ "sad-dog": {
+  "q": "sad dog meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 36,
+  "n90": 19,
+  "n180": 19,
+  "n365": 19,
+  "span50": 67,
+  "median_views_180": 28340,
+  "seen180": 0,
+  "status": "現役",
+  "per30": 16
+ },
+ "oiiai-cat": {
+  "q": "oiiai cat",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 8,
+  "n90": 5,
+  "n180": 6,
+  "n365": 7,
+  "span50": 187,
+  "median_views_180": 7212,
+  "seen180": 0,
+  "status": "現役",
+  "per30": 1
+ },
+ "happy-cat": {
+  "q": "happy happy happy cat meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 24,
+  "n90": 17,
+  "n180": 17,
+  "n365": 17,
+  "span50": 47,
+  "median_views_180": 204,
+  "seen180": 0,
+  "status": "現役",
+  "per30": 15
+ },
+ "hungry-cat": {
+  "q": "hungry cat meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 45,
+  "n90": 44,
+  "n180": 44,
+  "n365": 45,
+  "span50": 307,
+  "per30": 4,
+  "median_views_180": 6068,
+  "seen180": 0,
+  "status": "現役"
+ },
+ "maxwell-cat": {
+  "q": "maxwell cat",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 50,
+  "n90": 37,
+  "n180": 37,
+  "n365": 37,
+  "span50": 26,
+  "median_views_180": 537,
+  "seen180": 1,
+  "status": "現役",
+  "per30": 58
+ },
+ "generic-m61": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m68": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m51": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m62": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m23": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m41": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m10": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m55": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "screaming-bird": {
+  "q": "screaming bird meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 41,
+  "n90": 18,
+  "n180": 33,
+  "n365": 35,
+  "span50": 251,
+  "per30": 5,
+  "median_views_180": 2258,
+  "seen180": 2,
+  "status": "現役"
+ },
+ "generic-m81": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "banana-cat": {
+  "q": "banana cat crying",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 50,
+  "n90": 19,
+  "n180": 19,
+  "n365": 19,
+  "span50": 26,
+  "per30": 58,
+  "median_views_180": 38856,
+  "seen180": 2,
+  "status": "現役"
+ },
+ "generic-m57": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "pop-cat": {
+  "q": "pop cat meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 40,
+  "n90": 33,
+  "n180": 35,
+  "n365": 36,
+  "span50": 286,
+  "per30": 4,
+  "median_views_180": 1092,
+  "seen180": 0,
+  "status": "現役"
+ },
+ "generic-m11": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m06": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "smiling-shiba": {
+  "q": "smiling shiba meme",
+  "checked": "2026-12-17",
+  "found": 11,
+  "matched": 9,
+  "n90": 4,
+  "n180": 4,
+  "n365": 8,
+  "span50": null,
+  "per30": 1,
+  "median_views_180": 2524,
+  "seen180": 2,
+  "status": "下火"
+ },
+ "crying-cat": {
+  "q": "crying cat meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 30,
+  "n90": 25,
+  "n180": 27,
+  "n365": 27,
+  "span50": 175,
+  "per30": 5,
+  "median_views_180": 2206,
+  "seen180": 1,
+  "status": "現役"
+ },
+ "generic-m29": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m33": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m52": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "goose": {
+  "q": "goose meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 47,
+  "n90": 36,
+  "n180": 36,
+  "n365": 36,
+  "span50": 5,
+  "per30": 282,
+  "median_views_180": 1025,
+  "seen180": 1,
+  "status": "現役"
+ },
+ "generic-m63": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "customer-service-cat": {
+  "q": "customer service cat 客服猫",
+  "checked": "2026-12-17",
+  "found": 15,
+  "matched": 14,
+  "n90": 3,
+  "n180": 7,
+  "n365": 10,
+  "span50": null,
+  "per30": 1,
+  "median_views_180": 3821,
+  "seen180": 0,
+  "status": "現役"
+ },
+ "generic-m77": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m02": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "driftveil-cat": {
+  "q": "driftveil city cat",
+  "checked": "2026-12-17",
+  "found": 18,
+  "matched": 6,
+  "n90": 2,
+  "n180": 3,
+  "n365": 6,
+  "span50": null,
+  "per30": 1,
+  "median_views_180": 822,
+  "seen180": 0,
+  "status": "下火"
+ },
+ "generic-m12": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "screaming-marmot": {
+  "q": "screaming marmot meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 50,
+  "n90": 19,
+  "n180": 19,
+  "n365": 19,
+  "span50": 80,
+  "per30": 19,
+  "median_views_180": 845,
+  "seen180": 1,
+  "status": "現役"
+ },
+ "generic-m66": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m19": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m28": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "shivering-dog": {
+  "q": "shivering dog meme",
+  "checked": "2026-12-17",
+  "found": 25,
+  "matched": 21,
+  "n90": 5,
+  "n180": 8,
+  "n365": 21,
+  "span50": null,
+  "per30": 2,
+  "median_views_180": 86,
+  "seen180": 0,
+  "status": "現役"
+ },
+ "generic-m49": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "punch-monkey": {
+  "q": "punch the monkey",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 49,
+  "n90": 49,
+  "n180": 49,
+  "n365": 49,
+  "span50": 4,
+  "per30": 368,
+  "median_views_180": 3940,
+  "seen180": 1,
+  "status": "現役"
+ },
+ "generic-m21": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m54": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m39": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m20": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m18": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m44": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m71": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m78": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m69": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m70": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m31": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m76": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "thurston-waffles": {
+  "q": "thurston waffles cat",
+  "checked": "2026-12-17",
+  "found": 34,
+  "matched": 33,
+  "n90": 10,
+  "n180": 16,
+  "n365": 28,
+  "span50": null,
+  "per30": 3,
+  "median_views_180": 43,
+  "seen180": 0,
+  "status": "現役"
+ },
+ "generic-m24": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m36": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m13": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m04": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m59": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m58": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m43": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "pointing-laughing-cat": {
+  "q": "cat pointing and laughing meme",
+  "checked": "2026-12-17",
+  "found": 27,
+  "matched": 20,
+  "n90": 4,
+  "n180": 13,
+  "n365": 20,
+  "span50": null,
+  "per30": 2,
+  "median_views_180": 2992,
+  "seen180": 0,
+  "status": "現役"
+ },
+ "generic-m16": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m27": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m07": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m60": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "generic-m48": {
+  "seen180": 0,
+  "status": "未確認"
+ },
+ "dancing-hamster": {
+  "q": "dancing hamster meme",
+  "checked": "2026-12-17",
+  "found": 50,
+  "matched": 44,
+  "n90": 40,
+  "n180": 43,
+  "n365": 43,
+  "span50": 175,
+  "per30": 8,
+  "median_views_180": 501,
+  "seen180": 0,
+  "status": "現役"
+ }
+}

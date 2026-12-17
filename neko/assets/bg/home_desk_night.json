@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/home_desk_night.png",
+  "prompt": "photo of a home desk at night, laptop glowing, energy drink cans, messy papers, dark room, no people, realistic, sharp, vertical composition",
+  "seed": 220,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed"
+}

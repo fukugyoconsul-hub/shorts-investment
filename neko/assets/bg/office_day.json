@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/office_day.png",
+  "prompt": "photo of a bright modern japanese office interior, rows of white desks with computer monitors, large windows with daylight, clean, wide angle, no people, realistic, sharp",
+  "seed": 101,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed"
+}

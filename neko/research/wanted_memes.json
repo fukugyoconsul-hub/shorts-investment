@@ -1,0 +1,7 @@
+{
+ "screaming-bird": {"meme": "screaming-bird", "name": "叫ぶ青い鳥", "q": "screaming bird meme", "must": ["bird"], "status": "未入手", "note": "ほのぼの猫ミーム・ネコ太郎で多用（2026-12-17リサーチ）"},
+ "goose": {"meme": "goose", "name": "白い鳥（ガチョウ・カモメ）", "q": "goose meme", "must": ["goose", "gull"], "status": "未入手", "note": "ほのぼの猫ミームの「友達」「課長」役"},
+ "smiling-shiba": {"meme": "smiling-shiba", "name": "にっこり柴犬", "q": "smiling shiba meme", "must": ["shiba"], "status": "未入手", "note": "ほのぼの猫ミーム・ネコ太郎でドヤ役"},
+ "crying-cat": {"meme": "crying-cat", "name": "涙目の猫", "q": "crying cat meme", "must": ["cry"], "status": "未入手", "note": "ほのぼの猫ミームの悲しみ役"},
+ "punch-monkey": {"meme": "punch-monkey", "name": "パンチ（子ザル）", "q": "punch the monkey", "must": ["punch"], "status": "未入手", "note": "Cat Memes Hub「Rest in Peace, Punch」（2026-12-17リサーチ）。新顔の候補"}
+}

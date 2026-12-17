@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/city_street.png",
+  "prompt": "photo of a busy tokyo shopping street at dusk, neon signs, wet pavement, no people, wide angle, realistic, sharp, vertical composition",
+  "seed": 209,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed"
+}

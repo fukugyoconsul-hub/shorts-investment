@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/luxury_room.png",
+  "prompt": "photo of a luxury penthouse living room, floor to ceiling windows with night city view, gold accents, no people, realistic, sharp, vertical composition",
+  "seed": 217,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed"
+}

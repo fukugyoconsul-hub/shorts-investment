@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/bed_night.png",
+  "prompt": "photo of a dark small bedroom at night, smartphone glowing on the bed, blue moonlight from the window, no people, realistic, moody",
+  "seed": 105,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed"
+}

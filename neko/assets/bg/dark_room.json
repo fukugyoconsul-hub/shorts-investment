@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/dark_room.png",
+  "prompt": "photo of an empty dark tiny room at night, single dim desk lamp, empty wallet on the table, lonely atmosphere, no people, realistic",
+  "seed": 108,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed"
+}

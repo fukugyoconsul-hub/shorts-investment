@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/tiny_room.png",
+  "prompt": "photo of a very small cramped japanese one room apartment, futon on floor, clothes hanging, dim light, no people, realistic, sharp, vertical composition",
+  "seed": 218,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed"
+}

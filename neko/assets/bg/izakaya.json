@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/izakaya.png",
+  "prompt": "photo of a lively japanese izakaya interior, wooden table with beer mugs and yakitori plates, paper lanterns, warm orange lighting, no people, realistic",
+  "seed": 104,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed"
+}

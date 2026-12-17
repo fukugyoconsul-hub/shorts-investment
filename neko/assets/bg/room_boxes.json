@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/room_boxes.png",
+  "prompt": "photo of a small cozy japanese apartment living room in the evening, several cardboard delivery boxes piled on the floor, sofa, warm lamp light, no people, realistic",
+  "seed": 102,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "neko-meme-publish",
+  "private": true,
+  "type": "module",
+  "description": "猫ミームショートを TACグループ チャンネルへ予約投稿し、管理シートと used-topics.json に記録する",
+  "dependencies": {
+    "googleapis": "^144.0.0"
+  }
+}

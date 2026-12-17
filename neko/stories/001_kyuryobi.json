@@ -1,0 +1,350 @@
+{
+ "id": "001_kyuryobi",
+ "type": "段階・時系列（日付）＋残高メーター",
+ "title": [
+  "給料日から次の給料日まで",
+  "会社員の口座残高のリアル"
+ ],
+ "max_balance": 231320,
+ "bgm": {
+  "file": "assets/bgm/monkeys-spinning-monkeys.mp3",
+  "credit": "Music: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": [
+   3,
+   5,
+   7
+  ],
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "dur": 5.5,
+   "bg": "office_day",
+   "tag": "25日（給料日）",
+   "phases": [
+    {
+     "t": 0,
+     "balance": 320
+    },
+    {
+     "t": 0.5,
+     "balance": 231320,
+     "delta": [
+      [
+       "給料",
+       231000
+      ]
+     ],
+     "say": "今月こそ貯金するぞ！！"
+    }
+   ],
+   "actors": [
+    {
+     "file": "memesstyle/Happy Happy Happy Cat Meme Green Screen 猫ミーム素材 cat meme.mp4",
+     "ss": 0,
+     "h": 1000,
+     "label": "僕"
+    }
+   ]
+  },
+  {
+   "dur": 5.5,
+   "bg": "room_boxes",
+   "tag": "26日",
+   "phases": [
+    {
+     "t": 0,
+     "balance": 231320
+    },
+    {
+     "t": 0.5,
+     "balance": 198320,
+     "delta": [
+      [
+       "Amazon",
+       -33000
+      ]
+     ],
+     "say": "頑張った自分に\nご褒美♪"
+    }
+   ],
+   "actors": [
+    {
+     "file": "memesstyle/中国猫ミーム（男性バージョン) 洗操歌.mp4",
+     "ss": 0,
+     "h": 1000,
+     "label": "僕"
+    }
+   ]
+  },
+  {
+   "dur": 5.5,
+   "bg": "atm",
+   "tag": "27日",
+   "phases": [
+    {
+     "t": 0,
+     "balance": 198320
+    },
+    {
+     "t": 0.4,
+     "balance": 61320,
+     "delta": [
+      [
+       "家賃",
+       -75000
+      ],
+      [
+       "カード",
+       -62000
+      ]
+     ],
+     "say": "は？カードの請求\n6万円…？"
+    }
+   ],
+   "actors": [
+    {
+     "file": "memesstyle/Huh Cat Meme Green Screen 猫ミーム素材 cat meme.mp4",
+     "ss": 0.55,
+     "h": 950,
+     "label": "僕"
+    }
+   ]
+  },
+  {
+   "dur": 6.0,
+   "bg": "izakaya",
+   "tag": "28日",
+   "phases": [
+    {
+     "t": 0,
+     "balance": 61320,
+     "say": "今日は俺の\nおごりだ！"
+    },
+    {
+     "t": 3.0,
+     "balance": 45320,
+     "delta": [
+      [
+       "飲み会",
+       -16000
+      ]
+     ],
+     "say": "ゴチでーす！",
+     "sayer": "同期"
+    }
+   ],
+   "actors": [
+    {
+     "file": "memesstyle/DJ Cat Meme Green Screen Chroma Key Template 猫ミーム素材.mp4",
+     "ss": 0,
+     "h": 720,
+     "cx": 300,
+     "label": "僕"
+    },
+    {
+     "file": "memesstyle/Green Screen Laughing Dog Meme 猫ミーム素材 cat meme .mp4",
+     "ss": 3.0,
+     "at": 3.0,
+     "h": 900,
+     "cx": 790,
+     "label": "同期",
+     "label_color": "red"
+    }
+   ]
+  },
+  {
+   "dur": 5.5,
+   "bg": "bed_night",
+   "tag": "1日",
+   "phases": [
+    {
+     "t": 0,
+     "balance": 45320
+    },
+    {
+     "t": 0.5,
+     "balance": 35320,
+     "delta": [
+      [
+       "サブスク7個",
+       -10000
+      ]
+     ],
+     "say": "解約するの\n忘れてた…"
+    }
+   ],
+   "actors": [
+    {
+     "file": "memesstyle/猫ミーム素材　叫ぶマーモット (Cat meme green screen).mp4",
+     "ss": 1.6,
+     "h": 1000,
+     "label": "僕"
+    }
+   ]
+  },
+  {
+   "dur": 5.0,
+   "bg": "trading_desk",
+   "tag": "10日",
+   "phases": [
+    {
+     "t": 0,
+     "balance": 35320,
+     "say": "FXで2倍にすれば\n余裕っしょ"
+    }
+   ],
+   "actors": [
+    {
+     "file": "memesstyle/Cat Driving  Green Screen Template猫ミーム素材.mp4",
+     "ss": 0,
+     "h": 950,
+     "label": "僕"
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": "trading_desk",
+   "tint": [
+    255,
+    0,
+    0,
+    0.35
+   ],
+   "tag": "11日",
+   "phases": [
+    {
+     "t": 0,
+     "balance": 35320
+    },
+    {
+     "t": 1.1,
+     "balance": 5320,
+     "delta": [
+      [
+       "FX",
+       -30000
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "強制ロスカット",
+    "t": 1.1,
+    "y": 790
+   },
+   "actors": [
+    {
+     "file": "memesstyle/thurston waffles green screen 猫ミーム素材 cat meme .mp4",
+     "ss": 0,
+     "h": 800,
+     "label": "僕",
+     "align": "right"
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": "cold_room",
+   "tag": "20日",
+   "phases": [
+    {
+     "t": 0,
+     "balance": 5320
+    },
+    {
+     "t": 0.5,
+     "balance": 1980,
+     "delta": [
+      [
+       "もやし生活",
+       -3340
+      ]
+     ],
+     "say": "暖房つけたら\n負け…"
+    }
+   ],
+   "actors": [
+    {
+     "file": "memesstyle/SHIVERING dog meme - Green Screen 猫ミーム素材 cat meme .mp4",
+     "ss": 0.3,
+     "h": 1000,
+     "label": "僕"
+    }
+   ]
+  },
+  {
+   "dur": 4.35,
+   "bg": "dark_room",
+   "tag": "24日",
+   "phases": [
+    {
+     "t": 0,
+     "balance": 1980
+    },
+    {
+     "t": 0.5,
+     "balance": 320,
+     "delta": [
+      [
+       "コンビニ",
+       -1660
+      ]
+     ],
+     "say": "あと1日…\n耐えろ…"
+    }
+   ],
+   "actors": [
+    {
+     "file": "memesstyle/【素材】バナナ猫泣く_X.mp4",
+     "ss": 0,
+     "h": 1000,
+     "label": "僕",
+     "despill": 0,
+     "erode": 2,
+     "sim": 0.24
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "atm",
+  "actor": {
+   "file": "memesstyle/Huh Cat Meme Green Screen 猫ミーム素材 cat meme.mp4",
+   "ss": 2.0,
+   "h": 980
+  },
+  "top": [
+   "手取り23万の",
+   "会社員の口座残高"
+  ],
+  "from": "231,320円",
+  "to": "？？？円",
+  "bottom": "給料日から30日後…"
+ },
+ "loop": "最後は24日・残高320円で切る → ループ先の冒頭が「25日・残高320円 → 給料」なので続きになる。バナナ猫の歌の切れ目（素材の4.30〜4.40秒が無音）で切る",
+ "format": "段階・時系列",
+ "genre": "お金",
+ "upload": {
+  "title": "給料日から次の給料日まで 会社員の口座残高のリアル #猫ミーム",
+  "hook": "手取り23万の会社員。給料日から30日で、口座のお金はどう消える？",
+  "tags": [
+   "会社員",
+   "給料日",
+   "口座残高",
+   "あるある",
+   "お金"
+  ],
+  "hashtags": [
+   "#会社員",
+   "#給料日",
+   "#お金",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-17 ユーザーが試作を見て「全体的にいいね」。ループ版を確認済み"
+ }
+}

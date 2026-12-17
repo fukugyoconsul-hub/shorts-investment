@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/classroom.png",
+  "prompt": "photo of an empty japanese school classroom, wooden desks, blackboard, afternoon sunlight, realistic, sharp, vertical composition",
+  "seed": 211,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed"
+}
