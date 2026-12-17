@@ -856,7 +856,7 @@
   "emotions": [
    "talk"
   ],
-  "note": "窓口・税務署・銀行の役",
+  "note": "窓口・税務署・銀行の役／声が出るのは 1.3〜3.3秒・7.0〜8.9秒・12.5〜14.1秒。ss 0 だと最初の1.2秒が無音（1場面目なら ss 1.2）（2026-12-18）",
   "meme": "customer-service-cat",
   "q": "customer service cat 客服猫",
   "must": [

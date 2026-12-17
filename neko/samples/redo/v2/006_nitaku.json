@@ -23,7 +23,7 @@
    "actors": [
     {
      "id": "m074",
-     "ss": 0,
+     "ss": 1.2,
      "h": 1050,
      "label": "出題者",
      "label_color": "red"
@@ -97,7 +97,7 @@
    "actors": [
     {
      "id": "m074",
-     "ss": 2.0,
+     "ss": 6.9,
      "h": 1050,
      "label": "出題者",
      "label_color": "red"
@@ -155,7 +155,7 @@
    "actors": [
     {
      "id": "m074",
-     "ss": 2.0,
+     "ss": 1.2,
      "h": 1050,
      "label": "出題者",
      "label_color": "red"
@@ -249,7 +249,7 @@
    "actors": [
     {
      "id": "m074",
-     "ss": 2.0,
+     "ss": 6.9,
      "h": 1050,
      "label": "出題者",
      "label_color": "red"
@@ -384,7 +384,7 @@
    "actors": [
     {
      "id": "m074",
-     "ss": 0,
+     "ss": 1.2,
      "h": 1050,
      "label": "出題者",
      "label_color": "red"

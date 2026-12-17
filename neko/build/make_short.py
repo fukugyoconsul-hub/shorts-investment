@@ -351,7 +351,11 @@ def density(seg):
     r = subprocess.run([FF, "-hide_banner", "-nostats", "-i", str(seg), "-af", "asetnsamples=4800,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level", "-f", "null", "-"],
                        capture_output=True, text=True, encoding="utf-8", errors="ignore")
     v = [float(x) for x in re.findall(r"RMS_level=(-?[\d.]+|-inf)", r.stderr.replace("-inf", "-200"))]
-    return sum(1 for x in v if x > -35) / len(v) if v else 0
+    if not v: return 0
+    run = best = 0
+    for x in v: run = run + 1 if x <= -35 else 0; best = max(best, run)
+    # 1秒以上静かな所がある場面は BGM を流す（音の割合が高くても。2026-12-18: 006 の1場面目が1.3秒静かだった）。曲入りのミームは途切れないので当たらない
+    return min(sum(1 for x in v if x > -35) / len(v), 0.59 if best >= 10 else 1)
 lst = WORK / "concat.txt"; lst.write_text("".join(f"file '{s.as_posix()}'\n" for s in segs), encoding="utf-8")
 cat = WORK / "concat.mp4"; run(["-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(cat)])
 total = t_acc; final = ROOT / "renders" / f"{SID}.mp4"
@@ -372,6 +376,12 @@ else:
 Lm = loudness(["-i", str(mixed)]); gm = max(min(-14 - Lm, 8), -8)
 run(["-i", str(mixed), "-af", f"volume={gm:.2f}dB,alimiter=limit=0.75:level=false", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(final)])  # faststart＝再生ソフトがすぐ音と映像を読めるように。limit=0.75（約-2.5dB）は AAC にしたあとの山（真のピーク）が0dBを超えないため（2026-12-17、0.89だと+0.3dBTPの動画が出た）
 print("完成:", final, f"{total:.1f}秒", "音量", round(loudness(["-i", str(final)]) or 0, 1), "LUFS")
+# 音の途切れ（2026-12-18 追加: 006 の1場面目が素材の無音で1.2秒静かだった）。冒頭0.4秒以上・途中1.0秒以上の無音を知らせる
+_sd = subprocess.run([FF, "-hide_banner", "-nostdin", "-i", str(final), "-af", "silencedetect=n=-38dB:d=0.4", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="ignore").stderr
+for _st, _en in zip(re.findall(r"silence_start: ([\d.]+)", _sd), re.findall(r"silence_end: ([\d.]+)", _sd)):
+    _st, _en = float(_st), float(_en); _k = next((k for k, (a0, b0) in enumerate(windows) if a0 <= _st < b0), len(windows) - 1)
+    if (_st < 0.3 and _en > 0.4) or _en - _st >= 1.0:
+        print(f"注意: 音がほとんどない所 {_st:.1f}〜{_en:.1f}秒（{_k + 1}場面目）。ミームの ss を声の出る位置にずらすか、no_bgm を外す")
 
 if "--snap" in sys.argv:
     times = []
