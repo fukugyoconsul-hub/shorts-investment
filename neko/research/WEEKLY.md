@@ -33,7 +33,7 @@ APIの使用量は1回で約2,500ユニット（1日の上限1万）。投稿・
 
 ## 5. 台帳を更新する
 1. `python -X utf8 build/inspect_memes.py`
-2. `python -X utf8 build/catalog.py` → 「未分類」に出たものは assets/memes/_peek の画像を見て assets/memes/labels.json にラベル（name・animal・emotions・note・meme・q・must）を足し、もう一度 catalog.py
+2. `python -X utf8 build/catalog.py` → 「未分類」に出たものは assets/memes/_peek の画像を見て assets/memes/labels.json にラベル（name・animal・emotions・note・meme・q・must）を足し、もう一度 catalog.py。_peek の画像で動物がまっすぐな線で切れている素材（切り口）は、place に置き方を書く（右や左が切れている → {"align": "right"} / {"align": "left"}、頭が上で切れている → {"behind_bubble": true}）。下が切れているのは画面の下に付くので書かなくてよい
 3. 人の顔・ゲームやアニメのキャラ・UIの効果だけのものは {"skip": "理由"}
 
 ## 6. 報告

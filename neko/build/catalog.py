@@ -15,7 +15,7 @@ for key, x in sorted(info.items()):
     if lb and lb.get("skip"): continue
     if not lb: todo.append((key, x)); continue
     f = fresh.get(lb.get("meme"), {})
-    cat.append({"file": "raw/" + key, **{k: lb.get(k) for k in ("name", "animal", "emotions", "note", "meme")}, "freshness": f.get("status", "未確認"),
+    cat.append({"file": "raw/" + key, **{k: lb.get(k) for k in ("name", "animal", "emotions", "note", "meme")}, **({"place": lb["place"]} if lb.get("place") else {}), "freshness": f.get("status", "未確認"),
                 "channels180": max(f.get("n180", 0), f.get("seen180", 0)), "sec": x["sec"], "size": f"{x['w']}x{x['h']}", "audio": x["audio"], "source": key.split("/")[0], "peek": x["peek"]})
 for j, c in enumerate(cat): c["id"] = f"m{j:03d}"
 json.dump(cat, open(ROOT / "assets/memes/catalog.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

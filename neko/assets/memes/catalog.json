@@ -279,8 +279,11 @@
   "emotions": [
    "joy"
   ],
-  "note": "既存の曲入り",
+  "note": "既存の曲入り／頭が上の端で平らに切れている素材。place の behind_bubble で吹き出しの後ろからのぞかせて切り口を隠す。置く場面はどの段階にも吹き出しが要る（2026-12-17）",
   "meme": "chipi-chipi",
+  "place": {
+   "behind_bubble": true
+  },
   "freshness": "現役",
   "channels180": 26,
   "sec": 13.1,
@@ -555,8 +558,11 @@
    "joy",
    "smug"
   ],
-  "note": "笑う犬",
+  "note": "笑う犬／右側がまっすぐ切れている素材。place の align:right で切り口を画面の右端に隠す（2026-12-17）",
   "meme": "smiling-dog",
+  "place": {
+   "align": "right"
+  },
   "freshness": "現役",
   "channels180": 44,
   "sec": 12.7,

@@ -30,6 +30,7 @@ def resolve(a):
         it = next((c for c in _CAT if c["id"] == a["id"]), None)
         if not it: raise SystemExit(f"素材 id が見つかりません: {a['id']}")
         a["file"] = it["file"].removeprefix("raw/")
+        for k, v in (it.get("place") or {}).items(): a.setdefault(k, v)  # 素材ごとの置き方（切り口の向きなど。catalog の place）
     f = a["file"].removeprefix("raw/")
     if not (ROOT / "assets/memes/raw" / f).exists():
         k = unicodedata.normalize("NFKC", f).replace(" ", "").lower()
@@ -103,6 +104,8 @@ def base_image(beat):
 
 def meter_color(r): return "#18a34a" if r > 0.5 else ("#f08c00" if r > 0.15 else "#e01e1e")
 
+BUBBLES = {}  # 段階ごとの吹き出しの枠（behind_bubble の置き方で使う）
+
 def ui_image(beat, ph, placed):
     """文字の画像と、文字のいちばん下の y を返す"""
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(img); bottom = 640
@@ -139,7 +142,7 @@ def ui_image(beat, ph, placed):
         while max(text_w(fs, l) for l in lines) > W - 160: fs = font(fs.size - 3)
         bw = max(text_w(fs, l) for l in lines) + 100; bh = 44 + int(fs.size * 1.22) * len(lines)
         x0 = (W - bw) // 2; y0 = max(y, (800 if ph.get("balance") is not None else 560) if not ph.get("delta") else y)
-        rounded(d, (x0, y0, x0 + bw, y0 + bh), 38, "white", "#21b04b", 12)
+        rounded(d, (x0, y0, x0 + bw, y0 + bh), 38, "white", "#21b04b", 12); BUBBLES[id(ph)] = (x0, y0, x0 + bw, y0 + bh)
         for k, l in enumerate(lines):
             d.text(((W - text_w(fs, l)) // 2, y0 + 24 + int(fs.size * 1.22) * k), l, font=fs, fill="black")
         if ph.get("sayer"):
@@ -172,16 +175,25 @@ for bi, beat in enumerate(story["beats"], 1):
         at = a.get("at", 0.0); need = dur - at
         info = analyze(a["file"], a.get("ss", 0), need)
         bx, by, bw, bh = info["box"]
-        sc = min(a.get("h", 1000) / bh, a.get("maxw", 1040) / bw)
+        maxw = a.get("maxw", 1040)
+        if a.get("behind_bubble"):  # 吹き出しの後ろからのぞく置き方: 素材の上の切り口を吹き出しの下の辺に隠す（頭が上で切れている素材用）
+            for ph in beat["phases"]: ui_image(beat, ph, [])
+            boxes = [BUBBLES.get(id(ph)) for ph in beat["phases"] if ph["t"] < dur]
+            if any(b is None for b in boxes): raise SystemExit(f"behind_bubble の素材（{a.get('id')}）を置く場面は、どの段階にも吹き出し（say）が要ります（切り口が見えるため）")
+            inner = max(b[0] for b in boxes) + 46, min(b[2] for b in boxes) - 46
+            maxw = min(maxw, inner[1] - inner[0])
+        sc = min(a.get("h", 1000) / bh, maxw / bw)
         w, h = int(bw * sc) // 2 * 2, int(bh * sc) // 2 * 2
         cx = a.get("cx", W // 2); bottom = a.get("bottom", H if info["touch_bottom"] else H - 60)
         y = bottom - h
         top_limit = max(ui_image(beat, ph, [])[1] for ph in beat["phases"] if ph["t"] < dur) + 14
-        if y < top_limit and not a.get("overlap_ok"):
+        if y < top_limit and not a.get("overlap_ok") and not a.get("behind_bubble"):
             cut = 0.18 if info["touch_bottom"] else 0.10  # 下にはみ出してよい割合（ショートの下は文字が重なる所）
             if (top_limit + h) - H <= cut * h: y = top_limit
             else:
                 h2 = int((H - top_limit) / (1 - cut)) // 2 * 2; w = int(w * h2 / h) // 2 * 2; sc = sc * h2 / h; h = h2; y = top_limit
+        if a.get("behind_bubble"):
+            y = min(b[3] for b in boxes) - a.get("behind_px", 44); cx = a.get("cx", (inner[0] + inner[1]) // 2)
         x = cx - w / 2
         if a.get("align") == "right": x = W - w + 24 * sc   # 素材の切り口（まっすぐな辺）を画面の端にそろえて隠す
         if a.get("align") == "left": x = -24 * sc
@@ -208,7 +220,7 @@ for bi, beat in enumerate(story["beats"], 1):
         er = a.get("erode", 1)  # 透明のふちを削る回数（緑のふち残りを消す）
         fc.append(f"[q{i}]alphaextract" + ",erosion" * er + f"[m{i}]")
         fc.append(f"[k{i}][m{i}]alphamerge,tpad=stop_mode=clone:stop_duration={dur},trim=0:{dur - at:.3f},setpts=PTS-STARTPTS+{at}/TB[a{i}]")
-        y_expr = f"{p['y']}+max(0\\,({at}+0.2-t)/0.2)*420"
+        y_expr = f"{p['y']}" if a.get("behind_bubble") else f"{p['y']}+max(0\\,({at}+0.2-t)/0.2)*420"  # behind_bubble は下から出すと切り口が見えるので、その場に出す
         fc.append(f"{cur}[a{i}]overlay=x={p['x']}:y='{y_expr}':eval=frame:eof_action=pass[v{i}]"); cur = f"[v{i}]"
     for k, (p, t0, t1) in enumerate(uis):
         idx = 1 + n_act + k
