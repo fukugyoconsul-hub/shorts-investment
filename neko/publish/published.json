@@ -154,6 +154,8 @@
       "m052"
     ],
     "uploadedAt": "2026-12-17T10:46:02.281Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true
   }
 }
