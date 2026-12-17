@@ -63,10 +63,10 @@ try {
     membersByPlaylist.set(id, members);
   }
 
-  // 新しい動画から順に、未追加のものを追加する
+  // 公開日時の古い順に、未追加のものを追加する(再生リストの末尾に足されるので、古い順に入れると公開順に並ぶ。2026-12-17 猫ミームのシリーズ追加時に変更)
   const topics = JSON.parse(fs.readFileSync(path.join(root, "content", "used-topics.json"), "utf-8"))
     .filter((t) => t.videoId && seriesByCategory.has(t.category))
-    .sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""));
+    .sort((a, b) => (a.publishedAt ?? "").localeCompare(b.publishedAt ?? ""));
 
   const unmapped = [...new Set(JSON.parse(fs.readFileSync(path.join(root, "content", "used-topics.json"), "utf-8")).filter((t) => t.videoId && !seriesByCategory.has(t.category)).map((t) => t.category))];
   if (unmapped.length) console.log(`シリーズ未割当のジャンル(scripts/series.jsonに追加が必要): ${unmapped.join(", ")}`);
