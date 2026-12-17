@@ -8,7 +8,7 @@
 
 最初に読むもの（必ず全部）: cloud/daily.md（作り方の正。今回はその手順3の a〜e だけを行う）、README.md、research/STORY_GUIDE.md、research/formats.md、research/structures.md、research/topic_bank.json、assets/bg/INDEX.md、assets/bgm/INDEX.md、publish/published.json、research/performance.md（あれば）。手本の台本は samples/redo/v2/004_isshukan.json と samples/redo/v2/003_bonus.json。
 
-作る本数: 環境変数 NEKO_TRIAL の本数（ふつう2）。型（formats.md）とジャンルは1本ずつ変える。
+作る本数: 環境変数 NEKO_TRIAL の本数（ふつう2）。型（formats.md）とジャンルは1本ずつ変える。samples/trial/README.md と run_log.md を読み、前の試し作りで問題が出た型（例: 比較で主人公のミームが単調になった）があれば、その型を優先して、直したルールで作れるか確かめる。
 
 daily.md との違い
 - 台本の置き場所は samples/trial/、台本の id とファイル名は t<月日4桁><a・b・c…>_<英小文字の短い名前>（例: samples/trial/t1218a_nenmatsu.json、id も "t1218a_nenmatsu"）。書き出しは python -X utf8 build/make_short.py samples/trial/<id>.json --snap、python -X utf8 build/make_thumb.py samples/trial/<id>.json、python -X utf8 build/scene_sheet.py samples/trial/<id>.json
