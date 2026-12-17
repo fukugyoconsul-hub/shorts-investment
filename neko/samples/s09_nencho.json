@@ -1,0 +1,177 @@
+{
+ "id": "s09_nencho",
+ "format": "段階・時系列",
+ "genre": "会社員の日常",
+ "ending": "ループ",
+ "title": [
+  "年末調整の書類",
+  "締切の日の会社員"
+ ],
+ "bgm": {
+  "file": "assets/bgm/monkeys-spinning-monkeys.mp3",
+  "credit": "Music: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "締切の朝 9:00",
+   "bg": "office_day",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m044",
+     "ss": 1.0,
+     "h": 720,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今日が提出日…\n書類は白紙"
+    }
+   ]
+  },
+  {
+   "tag": "11:00",
+   "bg": "office_day",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 0,
+     "h": 820,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "控除証明書\nどこいった…"
+    }
+   ]
+  },
+  {
+   "tag": "13:00",
+   "bg": "home_desk_day",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m031",
+     "ss": 0,
+     "h": 800,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "調べても\nよく分からん…"
+    }
+   ]
+  },
+  {
+   "tag": "17:00",
+   "bg": "office_day",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m001",
+     "ss": 0,
+     "h": 800,
+     "label": "経理",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "まだですか？"
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.22
+   ]
+  },
+  {
+   "tag": "17:55",
+   "bg": "office_day",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 1.0,
+     "h": 900,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "出しました！\n（たぶん）"
+    }
+   ]
+  },
+  {
+   "tag": "来年の12月",
+   "bg": "office_day",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0.5,
+     "h": 800,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今年こそ\n早めに出す！"
+    }
+   ]
+  }
+ ],
+ "loop": "最後は「来年の12月 今年こそ早めに」→ 冒頭の「締切の朝 書類は白紙」へ続く",
+ "thumb": {
+  "bg": "office_day",
+  "actor": {
+   "id": "m044",
+   "ss": 1.0,
+   "h": 900
+  },
+  "top": [
+   "年末調整の書類",
+   "締切の日の会社員"
+  ],
+  "big": [
+   "9:00",
+   "書類は白紙…"
+  ],
+  "bottom": "締切は今日だった"
+ },
+ "upload": {
+  "title": "年末調整の書類、締切の日の会社員 #猫ミーム",
+  "hook": "白紙の書類を前に、締切の日を迎えた会社員のあるあるを猫ミームで。",
+  "tags": [
+   "年末調整",
+   "会社員",
+   "書類",
+   "あるある",
+   "締切"
+  ],
+  "hashtags": [
+   "#年末調整",
+   "#会社員",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-17 コマ一覧とサムネイルを確認。2場面目の猫（m072）は下と左が素材の切り口で平らに切れていたので泣くバナナ猫に替え、経理の名札が吹き出しに重なったのでセリフの名札を外した。文字の重なり・緑のふち・黒いコマなし。来年の12月「今年こそ早めに」から冒頭の締切の朝へ続くループ。サムネイルはオチを出していない。制度の数字は書いていない"
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "id": "s05_norikae",
+ "format": "あるある",
+ "genre": "FX",
+ "ending": "オチ",
+ "title": [
+  "手法を乗り換え続ける",
+  "トレーダーの1週間"
+ ],
+ "bgm": {
+  "file": "assets/bgm/monkeys-spinning-monkeys.mp3",
+  "credit": "Music: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "月曜",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 1.0,
+     "h": 900,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "この手法で\n勝てる気がする"
+    }
+   ]
+  },
+  {
+   "tag": "火曜",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.6,
+     "h": 860,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "負けた…\n手法が悪いんだ"
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.22
+   ]
+  },
+  {
+   "tag": "水曜",
+   "bg": "home_desk_night",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0,
+     "h": 800,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "新しい手法\n見つけた！！"
+    }
+   ]
+  },
+  {
+   "tag": "木曜",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m001",
+     "ss": 0,
+     "h": 800,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "また負けた…\nこれも違う！"
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.22
+   ]
+  },
+  {
+   "tag": "金曜",
+   "bg": "home_desk_night",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m031",
+     "ss": 0,
+     "h": 800,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "手法を調べてたら\n夜が明けた"
+    }
+   ]
+  },
+  {
+   "tag": "日曜",
+   "bg": "dark_room",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m044",
+     "ss": 1.0,
+     "h": 720,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "…最初の手法に\n戻ろうかな"
+    }
+   ],
+   "tint": [
+    0,
+    30,
+    90,
+    0.28
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "home_desk_night",
+  "actor": {
+   "id": "m050",
+   "ss": 4.0,
+   "h": 980
+  },
+  "top": [
+   "手法を乗り換え続ける",
+   "トレーダーの1週間"
+  ],
+  "big": [
+   "月曜〜日曜",
+   "手法が変わる…"
+  ],
+  "bottom": "今週は何回変えた？"
+ },
+ "upload": {
+  "title": "手法を乗り換え続けるトレーダーの1週間 #猫ミーム",
+  "hook": "勝てない→新しい手法→また負ける。手法ジプシーのあるあるを猫ミームで。",
+  "tags": [
+   "FX",
+   "株",
+   "手法",
+   "トレーダー",
+   "あるある"
+  ],
+  "hashtags": [
+   "#FX",
+   "#株",
+   "#トレーダー",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-17 コマ一覧とサムネイルを確認。サムネイルの下の帯が「最後はどこに戻る？」でオチを匂わせたので「今週は何回変えた？」に直した。文字の重なり・黒いコマなし・緑のふちはほぼなし（サムネイルのポップキャットの縁にごくわずかな黄緑）。「最初の手法に戻ろうかな」のオチで終わる"
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "id": "s02_rikaku",
+ "format": "あるある",
+ "genre": "FX",
+ "ending": "オチ",
+ "title": [
+  "利確した直後の",
+  "トレーダーの心"
+ ],
+ "bgm": {
+  "file": "assets/bgm/monkeys-spinning-monkeys.mp3",
+  "credit": "Music: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "エントリー後",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.6,
+     "h": 860,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "プラスになった！\n利益を守ろう"
+    }
+   ]
+  },
+  {
+   "tag": "利確",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0,
+     "h": 800,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "チャリン！\n利確しました"
+    }
+   ]
+  },
+  {
+   "tag": "5分後",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m031",
+     "ss": 0,
+     "h": 800,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "…あれ？\nまだ伸びてる？"
+    }
+   ]
+  },
+  {
+   "tag": "30分後",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m044",
+     "ss": 1.0,
+     "h": 720,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "あの時の自分に\n言いたい…"
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.22
+   ]
+  },
+  {
+   "tag": "翌日",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 1.0,
+     "h": 900,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今日は絶対\n我慢してやる！"
+    }
+   ]
+  },
+  {
+   "tag": "1時間後",
+   "bg": "dark_room",
+   "dur": 5,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0,
+     "h": 800,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "含み損…\n昨日の利確が正解"
+    }
+   ],
+   "tint": [
+    0,
+    30,
+    90,
+    0.28
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "trading_desk",
+  "actor": {
+   "id": "m043",
+   "ss": 2.0,
+   "h": 980
+  },
+  "top": [
+   "利確した直後の",
+   "トレーダーの心"
+  ],
+  "big": [
+   "チャリン！",
+   "利確した…"
+  ],
+  "bottom": "その5分後に気づいた"
+ },
+ "upload": {
+  "title": "利確した直後のトレーダーの心 #猫ミーム",
+  "hook": "利確した直後に「あれ？」となる、トレーダーのあるあるを猫ミームで。",
+  "tags": [
+   "FX",
+   "株",
+   "利確",
+   "トレーダー",
+   "あるある"
+  ],
+  "hashtags": [
+   "#FX",
+   "#株",
+   "#利確",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-17 コマ一覧とサムネイルを確認。最後の吹き出しが3行だったので2行に直した。サムネイルの猫の頭がギザギザだったのでコマをずらした。翌日の場面は運転猫の切り口が四角く見えたのでポップキャットに替えた。文字の重なり・緑のふち・黒いコマなし。含み損のオチで終わる。サムネイルはオチを出していない"
+ }
+}

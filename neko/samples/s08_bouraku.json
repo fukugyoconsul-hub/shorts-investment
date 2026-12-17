@@ -1,0 +1,194 @@
+{
+ "id": "s08_bouraku",
+ "format": "比較",
+ "genre": "投資",
+ "ending": "オチ",
+ "title": [
+  "暴落の日の投資家",
+  "見る人 vs 見ない人"
+ ],
+ "bgm": {
+  "file": "assets/bgm/wallpaper.mp3",
+  "credit": "Music: Wallpaper by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "暴落の朝",
+   "bg": "living_room_day",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 0,
+     "h": 820,
+     "label": "毎日見る人",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "アプリを開いたら\n真っ赤…"
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.22
+   ]
+  },
+  {
+   "tag": "暴落の朝",
+   "bg": "living_room_day",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0,
+     "h": 800,
+     "label": "放置の人",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今日は天気いいし\n散歩でも行くか"
+    }
+   ]
+  },
+  {
+   "tag": "昼",
+   "bg": "office_day",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.6,
+     "h": 860,
+     "label": "毎日見る人",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "また開いちゃった…\nさらに赤い"
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.22
+   ]
+  },
+  {
+   "tag": "昼",
+   "bg": "park_bench",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0,
+     "h": 800,
+     "label": "放置の人",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "通知を切って\nのんびり"
+    }
+   ]
+  },
+  {
+   "tag": "夜",
+   "bg": "dark_room",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m044",
+     "ss": 1.0,
+     "h": 720,
+     "label": "毎日見る人",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "眠れない…\n何度も更新"
+    }
+   ],
+   "tint": [
+    0,
+    30,
+    90,
+    0.28
+   ]
+  },
+  {
+   "tag": "結論",
+   "bg": "home_desk_night",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m033",
+     "ss": 0.6,
+     "h": 800,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "見すぎは\n心に毒です…"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "living_room_day",
+  "actor": {
+   "id": "m068",
+   "ss": 0,
+   "h": 980
+  },
+  "top": [
+   "暴落の日の投資家",
+   "見る人 vs 見ない人"
+  ],
+  "big": [
+   "毎日見る人",
+   "放置の人"
+  ],
+  "bottom": "心が持つのはどっち？"
+ },
+ "upload": {
+  "title": "暴落の日の投資家、毎日見る人vs放置の人 #猫ミーム",
+  "hook": "相場が荒れた日の過ごし方の違いを猫ミームで。毎日アプリを開く人と、通知を切って放置する人。",
+  "tags": [
+   "投資",
+   "株",
+   "NISA",
+   "暴落",
+   "比較",
+   "あるある"
+  ],
+  "hashtags": [
+   "#投資",
+   "#株",
+   "#NISA",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-17 コマ一覧とサムネイルを確認。文字の重なり・緑のふち・黒いコマ・素材の切り口なし。左右（毎日見る人＝赤・放置の人＝青）の比較で、結果の損益には触れず「見すぎは心に毒」の気持ちのオチで終わる。サムネイルはオチを出していない"
+ }
+}

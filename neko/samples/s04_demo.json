@@ -1,0 +1,201 @@
+{
+ "id": "s04_demo",
+ "format": "比較",
+ "genre": "FX",
+ "ending": "オチ",
+ "title": [
+  "デモ口座 vs 本番",
+  "同じ手法のはずが…"
+ ],
+ "bgm": {
+  "file": "assets/bgm/sneaky-snitch.mp3",
+  "credit": "Music: Sneaky Snitch by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "デモ口座",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 0.6,
+     "h": 820,
+     "label": "デモの僕",
+     "label_color": "blue",
+     "bottom": 1945
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "余裕で連勝中\n天才かも"
+    }
+   ]
+  },
+  {
+   "tag": "デモ口座",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0,
+     "h": 800,
+     "label": "デモの僕",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "本番でも\nいけるっしょ"
+    }
+   ]
+  },
+  {
+   "tag": "本番口座",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.6,
+     "h": 860,
+     "label": "本番の僕",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "え、同じ手法\nなのに…"
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.22
+   ]
+  },
+  {
+   "tag": "本番口座",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0,
+     "h": 800,
+     "label": "本番の僕",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "1万円でも\n手が震える"
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.22
+   ]
+  },
+  {
+   "tag": "本番口座",
+   "bg": "dark_room",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m044",
+     "ss": 1.0,
+     "h": 720,
+     "label": "本番の僕",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "なんで今\n逆行するの！"
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.22
+   ]
+  },
+  {
+   "tag": "その夜",
+   "bg": "home_desk_night",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m001",
+     "ss": 0,
+     "h": 800,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "デモ口座に\n戻りました"
+    }
+   ],
+   "tint": [
+    0,
+    30,
+    90,
+    0.28
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "trading_desk",
+  "actor": {
+   "id": "m074",
+   "ss": 0.6,
+   "h": 980,
+   "bottom": 1945
+  },
+  "top": [
+   "デモ口座 vs 本番",
+   "同じ手法のはずが…"
+  ],
+  "big": [
+   "デモは連勝",
+   "本番は…？"
+  ],
+  "bottom": "同じ手法で試した"
+ },
+ "upload": {
+  "title": "デモ口座は勝てるのに本番だと…トレーダーあるある #猫ミーム",
+  "hook": "デモでは連勝、本番では別人。同じ手法でも心が違う、トレーダーのあるあるを猫ミームで。",
+  "tags": [
+   "FX",
+   "デモ口座",
+   "本番",
+   "トレーダー",
+   "あるある"
+  ],
+  "hashtags": [
+   "#FX",
+   "#デモ口座",
+   "#トレーダー",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-17 コマ一覧とサムネイルを確認。1場面目のロッジ猫（m027）が右の端で切れて見えたので受付の猫に替え、サムネイルも同じ猫にした。2場面目の運転猫は切り口が四角く出るので笑う犬に替えた。文字の重なり・緑のふち・黒いコマなし。「デモ口座に戻りました」のオチで終わる。サムネイルは本番の結果を伏せている"
+ }
+}

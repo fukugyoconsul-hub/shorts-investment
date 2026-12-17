@@ -195,7 +195,7 @@
    "genre": "会社員の日常",
    "format": "段階・時系列",
    "idea": "年末調整の書類を出す会社員（締切当日の夕方）",
-   "used": null
+   "used": "sample:s09_nencho"
   },
   {
    "no": 29,
@@ -237,7 +237,7 @@
    "genre": "お金",
    "format": "金額別",
    "idea": "年収別、ランチ代のリアル（300万・600万・1000万）",
-   "used": null
+   "used": "sample:s10_lunch"
   },
   {
    "no": 35,

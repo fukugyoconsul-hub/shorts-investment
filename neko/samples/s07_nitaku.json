@@ -1,0 +1,192 @@
+{
+ "id": "s07_nitaku",
+ "format": "二択の心理実験",
+ "genre": "投資",
+ "ending": "オチ",
+ "title": [
+  "損切りの心理実験",
+  "あなたならどっち？"
+ ],
+ "bgm": {
+  "file": "assets/bgm/deliberate-thought.mp3",
+  "credit": "Music: Deliberate Thought by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "問題",
+   "bg": "classroom",
+   "dur": 5,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 0.6,
+     "h": 820,
+     "label": "出題者",
+     "label_color": "red",
+     "bottom": 1945
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "A：確実に5万円の損\nB：半々で10万円の損か0円"
+    }
+   ]
+  },
+  {
+   "tag": "あなたは？",
+   "bg": "classroom",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.6,
+     "h": 860,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "え…どっちが\nマシなんだろう"
+    }
+   ]
+  },
+  {
+   "tag": "心の中",
+   "bg": "classroom",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 0,
+     "h": 820,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "損を確定\nさせたくない…"
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.22
+   ]
+  },
+  {
+   "tag": "決断",
+   "bg": "classroom",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 1.0,
+     "h": 900,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "Bでしょ！\nもしかしたら0円！"
+    }
+   ]
+  },
+  {
+   "tag": "答え",
+   "bg": "classroom",
+   "dur": 5.5,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 5.9,
+     "h": 820,
+     "label": "出題者",
+     "label_color": "red",
+     "bottom": 1945
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "どちらが正解とは\n言えません…"
+    },
+    {
+     "t": 2.2,
+     "say": "ただ多くの人は\nBを選びがちです"
+    }
+   ]
+  },
+  {
+   "tag": "人の心理",
+   "bg": "classroom",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 3.0,
+     "h": 860,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "損を確定\nさせたくない心理"
+    }
+   ],
+   "tint": [
+    0,
+    30,
+    90,
+    0.28
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "classroom",
+  "actor": {
+   "id": "m074",
+   "ss": 0.6,
+   "h": 950,
+   "bottom": 1945
+  },
+  "top": [
+   "損切りの心理実験",
+   "あなたならどっち？"
+  ],
+  "big": [
+   "A 確実に5万円の損",
+   "B 半々で10万円or0円"
+  ],
+  "bottom": "あなたはどっち？"
+ },
+ "upload": {
+  "title": "損切りの心理実験、あなたならAとBどっち？ #猫ミーム",
+  "hook": "確実に5万円の損か、半々で10万円の損か0円か。人の損失を嫌う心理を猫ミームで。",
+  "tags": [
+   "損切り",
+   "心理実験",
+   "投資",
+   "FX",
+   "株",
+   "損失回避"
+  ],
+  "hashtags": [
+   "#損切り",
+   "#心理実験",
+   "#投資",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-17 コマ一覧とサムネイルを確認。問題の吹き出しが出題者の名札に重なって見えたので名札（sayer）を外した。文字の重なり・緑のふち・黒いコマなし（問題文は幅いっぱいだが切れていない）。数字は問題の設定だけで、答えは「多くの人はBを選びがち」と心理の話にとどめ売買の推奨はしていない。サムネイルは答えを出していない"
+ }
+}
