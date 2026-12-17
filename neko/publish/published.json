@@ -190,6 +190,9 @@
       "m066"
     ],
     "uploadedAt": "2026-12-17T18:10:15.788Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "swapOf": "9KG6BLX0asI"
   }
 }
