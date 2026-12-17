@@ -1,0 +1,270 @@
+{
+ "id": "005_ichiman",
+ "format": "比較",
+ "genre": "男女・年齢別",
+ "ending": "オチ",
+ "title": [
+  "1万円もらったら",
+  "世代別のリアルな使い道"
+ ],
+ "meter_label": "残り",
+ "unit": "円",
+ "max_balance": 10000,
+ "bgm": {
+  "file": "assets/bgm/monkeys-spinning-monkeys.mp3",
+  "credit": "Music: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "20代",
+   "bg": "city_street",
+   "dur": 4,
+   "actors": [
+    {
+     "id": "m042",
+     "ss": 0,
+     "h": 1000,
+     "label": "20代"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "balance": 10000,
+     "say": "1万円ゲット！\n今夜はパーッと！"
+    }
+   ]
+  },
+  {
+   "tag": "20代",
+   "bg": "izakaya",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 2.9,
+     "h": 900,
+     "label": "20代"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "balance": 10000
+    },
+    {
+     "t": 0.5,
+     "balance": 500,
+     "delta": [
+      [
+       "飲み会・カラオケ",
+       -9500
+      ]
+     ],
+     "say": "楽しかったから\nOK！"
+    }
+   ]
+  },
+  {
+   "tag": "30代",
+   "bg": "supermarket",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m033",
+     "ss": 0.7,
+     "h": 700,
+     "label": "30代"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "balance": 10000,
+     "say": "おむつとミルク\nお願いね",
+     "sayer": "妻"
+    },
+    {
+     "t": 2.2,
+     "balance": 2200,
+     "delta": [
+      [
+       "おむつ・ミルク",
+       -7800
+      ]
+     ],
+     "say": "僕の分は…？"
+    }
+   ]
+  },
+  {
+   "tag": "30代",
+   "bg": "shopping_mall",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m044",
+     "ss": 1.0,
+     "h": 720,
+     "label": "子ども",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "balance": 2200,
+     "say": "おもちゃ\n買って〜！",
+     "sayer": "子ども"
+    },
+    {
+     "t": 2.3,
+     "balance": 0,
+     "delta": [
+      [
+       "おもちゃ",
+       -2200
+      ]
+     ],
+     "say": "1万円…\n一瞬で消えた"
+    }
+   ]
+  },
+  {
+   "tag": "50代",
+   "bg": "hospital",
+   "dur": 4,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 0.5,
+     "h": 850,
+     "label": "50代"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "balance": 10000,
+     "say": "健康診断で\n再検査…"
+    },
+    {
+     "t": 1.5,
+     "balance": 4000,
+     "delta": [
+      [
+       "再検査",
+       -6000
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "50代",
+   "bg": "home_desk_night",
+   "tint": [
+    0,
+    30,
+    90,
+    0.25
+   ],
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0,
+     "h": 800,
+     "label": "50代"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "balance": 4000
+    },
+    {
+     "t": 0.5,
+     "balance": 0,
+     "delta": [
+      [
+       "サプリ・湿布",
+       -4000
+      ]
+     ],
+     "say": "全部 体に\n消えていく…"
+    }
+   ]
+  },
+  {
+   "tag": "70代",
+   "bg": "living_room_day",
+   "dur": 5,
+   "actors": [
+    {
+     "id": "m047",
+     "ss": 0,
+     "h": 620,
+     "label": "70代"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "balance": 10000,
+     "say": "孫に全部\nあげちゃう♪"
+    },
+    {
+     "t": 2.5,
+     "balance": 0,
+     "delta": [
+      [
+       "孫のお小遣い",
+       -10000
+      ]
+     ],
+     "say": "これが一番\nしあわせ"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "city_street",
+  "actor": {
+   "id": "m050",
+   "ss": 1.0,
+   "h": 950
+  },
+  "top": [
+   "1万円もらったら",
+   "世代別の使い道"
+  ],
+  "big": [
+   "20代・30代・50代",
+   "どう使う？"
+  ],
+  "bottom": "最後の世代がいちばん幸せ？"
+ },
+ "upload": {
+  "title": "1万円もらったら？世代別のリアルな使い道 #猫ミーム",
+  "hook": "20代・30代・50代・70代。同じ1万円でも、世代でこんなに使い道が違う。",
+  "tags": [
+   "1万円",
+   "世代別",
+   "使い道",
+   "お金",
+   "あるある"
+  ],
+  "hashtags": [
+   "#世代別",
+   "#お金",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-17 コマ一覧とサムネイルを確認。1場面目のDJ猫（m018）は素材の切り口が浮いて見えたのでハッピー猫（m042）に替え、70代のマックスウェル猫は画面の端にかかるので小さくした。文字の重なり・緑のふち・止まった絵なし。70代のオチで終わる"
+ }
+}

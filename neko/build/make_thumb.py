@@ -10,7 +10,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from env impor
 W, H = 1080, 1920
 F = lambda s: ImageFont.truetype(FONT_BOLD, s)
 tw = lambda f, s: f.getbbox(s)[2] - f.getbbox(s)[0]
-story = json.load(open(sys.argv[1], encoding="utf-8")); th = story["thumb"]; SID = story["id"]; WORK = ROOT / "build" / SID; WORK.mkdir(parents=True, exist_ok=True)
+story = json.load(open(sys.argv[1], encoding="utf-8")); th = story["thumb"]; SID = story["id"]; WORK = ROOT / "build" / SID; WORK.mkdir(parents=True, exist_ok=True); (ROOT / "renders").mkdir(exist_ok=True)
 import unicodedata
 if th["actor"].get("id") and not th["actor"].get("file"):
     _c = json.load(open(ROOT / "assets/memes/catalog.json", encoding="utf-8")); _c = _c["items"] if isinstance(_c, dict) else _c
@@ -39,38 +39,48 @@ _a = np.asarray(act).astype(int); _a[:, :, 1] = np.minimum(_a[:, :, 1], np.maxim
 # 下の赤帯（y 1030〜1150）に頭がかからない位置に置く（下は切れてよい）
 img.paste(act, ((W - act.width) // 2, max(H - act.height + 40, 1170)), act)
 dr = ImageDraw.Draw(img)
+def put(text, f, cy, fill, sw=0, sf=None):
+    """文字の見た目（字形の外枠）の中心を (横の真ん中, cy) に置く。書体によって字の上下の余白が違うので、決まった y に置くとずれる
+    （cy は HG創英角ゴシックUB で作っていたときの見た目の中心に合わせてある）"""
+    l, t, r, b = f.getbbox(text, stroke_width=sw)
+    dr.text((W / 2 - (l + r) / 2, cy - (t + b) / 2), text, font=f, fill=fill, stroke_width=sw, stroke_fill=sf)
+def fit_h(f, text, maxh, sw=0):
+    """高さが maxh を超えない大きさに縮める"""
+    while (lambda bb: bb[3] - bb[1])(f.getbbox(text, stroke_width=sw)) > maxh: f = F(f.size - 4)
+    return f
 # 上の黒帯
 dr.rectangle((0, 0, W, 330), fill="black")
 for i, (line, col) in enumerate(zip(th["top"], ["white", "#ffe100"])):
     s = 120
     while tw(F(s), line) > W - 60: s -= 4
-    dr.text(((W - tw(F(s), line)) // 2, 28 + i * 150), line, font=F(s), fill=col, stroke_width=6, stroke_fill="#b00000" if i else "black")
+    put(line, fit_h(F(s), line, 140, 6), 90 + i * 150, col, 6, "#b00000" if i else "black")
 if th.get("big"):
     # 大きな文字（比較・二択など）: 白い箱に1行目、その下に赤い2行目
     l1 = th["big"][0]; f1 = F(150)
     while tw(f1, l1) > W - 140: f1 = F(f1.size - 6)
     dr.rounded_rectangle((40, 380, W - 40, 600), 36, fill="white", outline="black", width=8)
-    dr.text(((W - tw(f1, l1)) // 2, 490 - f1.size // 2 - 8), l1, font=f1, fill="black")
+    put(l1, fit_h(f1, l1, 180), 485, "black")
     if len(th["big"]) > 1:
         l2 = th["big"][1]; f2 = F(200)
         while tw(f2, l2) > W - 60: f2 = F(f2.size - 6)
-        dr.text(((W - tw(f2, l2)) // 2, 640 + (200 - f2.size) // 2), l2, font=f2, fill="#ff2020", stroke_width=12, stroke_fill="white")
+        put(l2, fit_h(f2, l2, 250, 12), 741, "#ff2020", 12, "white")
     fb = F(84); sb = th["bottom"]
     while tw(fb, sb) > W - 60: fb = F(fb.size - 4)
     dr.rectangle((0, 1030, W, 1150), fill="#e01e1e")
-    dr.text(((W - tw(fb, sb)) // 2, 1046 + (84 - fb.size) // 2), sb, font=fb, fill="white", stroke_width=4, stroke_fill="#600000")
+    put(sb, fit_h(fb, sb, 96, 4), 1089, "white", 4, "#600000")
     out = ROOT / "renders" / f"{SID}_thumbnail.png"; img.save(out); print(out); raise SystemExit
 # 数字: 始まり → 伏せた数字
 f1 = F(150); s1 = th["from"]
 dr.rounded_rectangle((40, 380, W - 40, 600), 36, fill="white", outline="black", width=8)
-dr.text(((W - tw(f1, s1)) // 2, 405), s1, font=f1, fill="#18a34a", stroke_width=4, stroke_fill="black")
+while tw(f1, s1) > W - 140: f1 = F(f1.size - 6)
+put(s1, fit_h(f1, s1, 180, 4), 485, "#18a34a", 4, "black")
 dr.polygon([(W // 2 - 90, 630), (W // 2 + 90, 630), (W // 2, 740)], fill="#ffe100", outline="black")
 f2 = F(210); s2 = th["to"]
 while tw(f2, s2) > W - 60: f2 = F(f2.size - 6)
-dr.text(((W - tw(f2, s2)) // 2, 760), s2, font=f2, fill="#ff2020", stroke_width=12, stroke_fill="white")
+put(s2, fit_h(f2, s2, 250, 12), 866, "#ff2020", 12, "white")
 # 下の帯
 fb = F(84); sb = th["bottom"]
 while tw(fb, sb) > W - 60: fb = F(fb.size - 4)
 dr.rectangle((0, 1030, W, 1150), fill="#e01e1e")
-dr.text(((W - tw(fb, sb)) // 2, 1046), sb, font=fb, fill="white", stroke_width=4, stroke_fill="#600000")
+put(sb, fit_h(fb, sb, 96, 4), 1089, "white", 4, "#600000")
 out = ROOT / "renders" / f"{SID}_thumbnail.png"; img.save(out); print(out)

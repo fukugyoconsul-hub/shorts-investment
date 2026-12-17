@@ -21,7 +21,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # 作り方の切り替え(content/production-mode.json)。neko-cloud = 猫ミームをクラウドで作る(2026-12-17〜)、neko-local = 猫ミームを手元のPCで作る、それ以外 = 旧形式
+  mode:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.m.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: content/production-mode.json
+          sparse-checkout-cone-mode: false
+      - id: m
+        run: |
+          MODE=$(node -e "const fs=require('fs');const p='content/production-mode.json';console.log(fs.existsSync(p)?JSON.parse(fs.readFileSync(p,'utf8')).mode:'cloud')")
+          echo "mode=$MODE"
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+
+  neko:
+    needs: mode
+    if: needs.mode.outputs.mode == 'neko-cloud'
+    permissions:
+      contents: write
+    uses: ./.github/workflows/neko.yml
+    with:
+      task: daily
+      extra_videos: ${{ inputs.extra_videos || '0' }}
+    secrets: inherit
+
   run-pipeline:
+    needs: mode
+    if: ${{ !startsWith(needs.mode.outputs.mode, 'neko') }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:

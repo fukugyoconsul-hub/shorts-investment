@@ -116,8 +116,8 @@ log("========== パイプライン開始(バッファチェック) ==========");
 {
   const modePath = path.join(root, "content", "production-mode.json");
   const mode = fs.existsSync(modePath) ? JSON.parse(fs.readFileSync(modePath, "utf-8")).mode : "cloud";
-  if (mode === "neko-local") {
-    log("猫ミームショート(ローカル作成)に切り替え済みのため、ここでは動画を作りません(content/production-mode.json)");
+  if (String(mode).startsWith("neko")) {
+    log(`猫ミームショートに切り替え済み(${mode})のため、ここでは旧形式の動画を作りません(content/production-mode.json)`);
     process.exit(0);
   }
 }

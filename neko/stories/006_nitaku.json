@@ -1,0 +1,213 @@
+{
+ "id": "006_nitaku",
+ "format": "二択の心理実験",
+ "genre": "お金",
+ "ending": "オチ",
+ "title": [
+  "お金の心理実験",
+  "あなたならどっち？"
+ ],
+ "bgm": {
+  "file": "assets/bgm/deliberate-thought.mp3",
+  "credit": "Music: Deliberate Thought by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "問題",
+   "bg": "classroom",
+   "dur": 5,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 0.6,
+     "h": 820,
+     "bottom": 1945,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "A：今すぐ1万円\nB：1年後に1.2万円",
+     "sayer": "出題者"
+    }
+   ]
+  },
+  {
+   "tag": "あなたは？",
+   "bg": "classroom",
+   "dur": 4,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.6,
+     "h": 900,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "え、どっちが\n得なの…？"
+    }
+   ]
+  },
+  {
+   "tag": "心の中",
+   "bg": "classroom",
+   "tint": [
+    120,
+    0,
+    0,
+    0.2
+   ],
+   "dur": 4,
+   "actors": [
+    {
+     "id": "m025",
+     "ss": 0,
+     "h": 600,
+     "align": "right"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今の僕 vs\n1年後の僕"
+    }
+   ]
+  },
+  {
+   "tag": "決断",
+   "bg": "classroom",
+   "dur": 4,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 0.5,
+     "h": 850,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "Aでしょ！\n今すぐ欲しい！"
+    }
+   ]
+  },
+  {
+   "tag": "答え",
+   "bg": "classroom",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 5.9,
+     "h": 820,
+     "bottom": 1945,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "1年待つだけで\n2千円増えるのに？",
+     "sayer": "出題者"
+    }
+   ]
+  },
+  {
+   "tag": "人の心理",
+   "bg": "classroom",
+   "dur": 4,
+   "actors": [
+    {
+     "id": "m027",
+     "ss": 3.2,
+     "h": 820,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "人は目の前の\nお金を選びがち",
+     "sayer": "出題者"
+    }
+   ]
+  },
+  {
+   "tag": "1年後",
+   "bg": "tiny_room",
+   "tint": [
+    0,
+    30,
+    90,
+    0.25
+   ],
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m053",
+     "ss": 0.3,
+     "h": 1000,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "あの1万円…\n何に使ったっけ？"
+    }
+   ],
+   "stamp": {
+    "text": "記憶にない",
+    "t": 2.0,
+    "y": 820
+   }
+  }
+ ],
+ "thumb": {
+  "bg": "classroom",
+  "actor": {
+   "id": "m043",
+   "ss": 2.0,
+   "h": 950
+  },
+  "top": [
+   "お金の心理実験",
+   "あなたならどっち？"
+  ],
+  "big": [
+   "今すぐ1万円",
+   "1年後に1万2千円"
+  ],
+  "bottom": "多くの人が選ぶのは…？"
+ },
+ "upload": {
+  "title": "今すぐ1万円か、1年後に1万2千円か。あなたならどっち？ #猫ミーム",
+  "hook": "今すぐ1万円と、1年後の1万2千円。あなたならどっちを選ぶ？お金の心理実験を猫ミームで。",
+  "tags": [
+   "心理実験",
+   "お金",
+   "二択",
+   "あなたならどっち",
+   "あるある"
+  ],
+  "hashtags": [
+   "#心理実験",
+   "#お金",
+   "#あなたならどっち"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-17 コマ一覧とサムネイルを確認。受付猫（m074）の下の切り口が宙に浮いていたので bottom=1945 で画面の下の端に付けた。サムネイルの「1.2万円」の点の間が空くので「1万2千円」に。指さし猫（m075）は黒い帯があるので使わず。文字の重なり・緑のふち・止まった絵なし。1年後のオチで終わる"
+ }
+}

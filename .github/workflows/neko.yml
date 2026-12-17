@@ -82,9 +82,9 @@ jobs:
         run: |
           cd neko
           python -X utf8 build/make_short.py stories/001_kyuryobi.json --snap
-          python -X utf8 build/make_thumb.py stories/001_kyuryobi.json
+          for s in stories/*.json; do python -X utf8 build/make_thumb.py "$s"; done
           ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of compact renders/001_kyuryobi.mp4
-          mkdir -p /tmp/out && cp build/001_kyuryobi/snap.jpg renders/001_kyuryobi_thumbnail.png /tmp/out/
+          mkdir -p /tmp/out && cp build/001_kyuryobi/snap.jpg renders/*_thumbnail.png /tmp/out/
 
       - uses: actions/upload-artifact@v4
         if: inputs.task == 'render-test'

@@ -1,0 +1,114 @@
+{
+ "id": "004_isshukan",
+ "format": "段階・時系列",
+ "genre": "会社員の日常",
+ "ending": "ループ",
+ "title": [
+  "会社員の1週間",
+  "曜日別の気持ち"
+ ],
+ "bgm": {
+  "file": "assets/bgm/wallpaper.mp3",
+  "credit": "Music: Wallpaper by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "月曜 7:00",
+   "bg": "station_platform",
+   "dur": 4.5,
+   "actors": [
+    {"id": "m077", "ss": 1.2, "h": 1000, "label": "僕"}
+   ],
+   "phases": [
+    {"t": 0, "say": "また1週間が\n始まる…"}
+   ]
+  },
+  {
+   "tag": "火曜 10:00",
+   "bg": "office_day",
+   "dur": 4.5,
+   "actors": [
+    {"id": "m014", "ss": 0, "h": 700, "label": "僕", "sim": 0.06}
+   ],
+   "phases": [
+    {"t": 0, "say": "仕事が\n終わらない…"},
+    {"t": 2.2, "say": "まだ火曜…？"}
+   ]
+  },
+  {
+   "tag": "水曜 17:55",
+   "bg": "office_day",
+   "dur": 4,
+   "actors": [
+    {"id": "m043", "ss": 0.6, "h": 900, "label": "僕"}
+   ],
+   "phases": [
+    {"t": 0, "say": "これ今日中で\nよろしく", "sayer": "上司"},
+    {"t": 1.6, "say": "は？"}
+   ]
+  },
+  {
+   "tag": "木曜 22:00",
+   "bg": "office_night",
+   "tint": [0, 30, 90, 0.25],
+   "dur": 4.5,
+   "actors": [
+    {"id": "m036", "ss": 0, "h": 800, "label": "僕"}
+   ],
+   "phases": [
+    {"t": 0, "say": "あと1日…\nあと1日…"}
+   ]
+  },
+  {
+   "tag": "金曜 18:00",
+   "bg": "city_street",
+   "dur": 5,
+   "actors": [
+    {"id": "m070", "ss": 0, "h": 1000, "label": "僕"}
+   ],
+   "phases": [
+    {"t": 0, "say": "華金だーー！！\n飲みに行くぞ！"}
+   ]
+  },
+  {
+   "tag": "土曜 14:00",
+   "bg": "living_room_day",
+   "dur": 4.5,
+   "actors": [
+    {"id": "m030", "ss": 0, "h": 760, "label": "僕"}
+   ],
+   "phases": [
+    {"t": 0, "say": "休みサイコー！\n何もしない！"}
+   ]
+  },
+  {
+   "tag": "日曜 21:00",
+   "bg": "bed_night",
+   "tint": [0, 30, 90, 0.25],
+   "dur": 4.35,
+   "actors": [
+    {"id": "m068", "ss": 0, "h": 1000, "label": "僕", "despill": 0, "erode": 2, "sim": 0.24}
+   ],
+   "phases": [
+    {"t": 0, "say": "明日から\nまた月曜…"}
+   ]
+  }
+ ],
+ "loop": "最後は日曜の夜（明日から月曜…）で切る → 冒頭の月曜の朝へ続く。バナナ猫の歌の切れ目（4.30〜4.40秒）で切る（001と同じ）",
+ "thumb": {
+  "bg": "station_platform",
+  "actor": {"id": "m077", "ss": 2.4, "h": 980},
+  "top": ["会社員の1週間", "曜日別の気持ち"],
+  "big": ["月曜→日曜", "心の温度差"],
+  "bottom": "金曜だけ別人になる"
+ },
+ "upload": {
+  "title": "会社員の1週間、曜日別の気持ちの変化 #猫ミーム",
+  "hook": "月曜の絶望から金曜の夜、そして日曜の夕方まで。会社員の1週間の気持ちを猫ミームで。",
+  "tags": ["会社員", "1週間", "月曜日", "華金", "あるある"],
+  "hashtags": ["#会社員", "#月曜日", "#あるある"]
+ },
+ "qa": {"ok": true, "note": "2026-12-17 コマ一覧とサムネイルを確認。火曜のパソコン猫（m014・暗い緑）が丸ごと抜けて消えていたので sim=0.06 にして直した。文字の重なり・緑のふち・止まった絵なし。日曜の夜→月曜の朝でループ"}
+}

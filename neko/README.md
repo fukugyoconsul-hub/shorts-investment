@@ -39,7 +39,20 @@
 - ループ（ユーザー指示 2026-12-17「最後はループするようにいい感じのところで切ったら再生数稼げそう」）: 最後に最初の場面を繰り返さない。最後は「冒頭の直前の状態」で切る（例: 24日・残高320円で終わり → 冒頭が25日・残高320円 → 給料）。切る位置はミームの音の切れ目（無音）を測って選ぶ
   - ただしオチのある話はループ型でなくてよい（ユーザー 2026-12-17）。オチで終える
 
-## 自動運用（2026-12-17〜、ユーザー指示「猫ミーム統一で自動運用し始めてください」）
+## クラウドでの自動運用（2026-12-17 夜〜、ユーザー指示「クラウド上で全て自動化させてください」）
+- 置き場所: リポジトリ fukugyoconsul-hub/shorts-investment の neko/（このフォルダ）。手元の C:\video-projects\neko-meme-shorts は旧い作業場所（手元の定期実行は止めた）
+- ワークフロー: .github/workflows/neko.yml（Neko Meme Shorts）。content/production-mode.json が neko-cloud のとき
+  - 毎日: daily-pipeline.yml（GitHub の定時＋外部の定時トリガー。1日4回）から task=daily で呼ばれ、在庫が6本を切った分だけ Claude Code が cloud/daily.md の手順で作って予約投稿（1回最大3本）
+  - 毎週月曜 9:00: weekly-research.yml から task=weekly（cloud/weekly.md。WEEKLY.md の手順）
+  - 手動: Actions タブの Neko Meme Shorts → Run workflow（task=daily／weekly／render-test、extra_videos で上乗せ）
+- 実行の記録: research/run_log.md（新しい順）。動画ごとの記録は publish/published.json、数字は research/performance.md
+- ミーム素材: 第三者の動画・曲入りなので、公開リポジトリには assets/memes/enc/ に1本ずつ暗号化して置く（build/memes_crypt.py。鍵は GitHub Secrets の GOOGLE_CLIENT_SECRET_JSON から作るので新しい秘密情報は要らない）。実行時に raw/ へ戻し、新しく集めた素材は実行の最後に自動で暗号化して残す。手元で素材を足したら `python -X utf8 build/memes_crypt.py encrypt` してからコミット
+- フォント: クラウドは Noto Sans CJK JP Black（HG創英角ゴシックUB は Windows 付属で再配布できないため）。場所の違いは build/env.py にまとめた
+- 背景: クラウドでは新しい背景を作れない（ComfyUI は手元の GPU）。足りない背景は run_log.md に「欲しい背景」として残る
+- 認証: ワークフローが GitHub Secrets（GOOGLE_CLIENT_SECRET_JSON・YOUTUBE_TOKEN_JSON・GOOGLE_SERVICE_ACCOUNT_JSON・CLAUDE_CODE_OAUTH_TOKEN）からリポジトリ直下に書き出す。旧形式の自動運用と同じもの
+- 公開リポジトリなので、実行のログも誰でも見られる。秘密の中身は表示しない
+
+## 自動運用（手元のPCで作っていた頃の記録）（2026-12-17〜、ユーザー指示「猫ミーム統一で自動運用し始めてください」）
 - チャンネル: TACグループ（@tac_group・UC9nkp9qN8BBGejL-TppCy5w）。投稿枠は毎日 8:00・16:00（JST）、常に3日分（6本）を予約
 - 定期実行「【毎日】猫ミームショートを作ってTACグループに予約投稿」（neko-meme-daily-production、毎日10:30・21:30）: 在庫が6本を切った分だけ、ネタ帳 → 台本 → 書き出し → コマとサムネイルを目で確認 → 予約投稿。手順と禁止事項は research/STORY_GUIDE.md
 - ネタ帳: research/topic_bank.json（使ったら used に台本の id。10本を切ったら足す）
