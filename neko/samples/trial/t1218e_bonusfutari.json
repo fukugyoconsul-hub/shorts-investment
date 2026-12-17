@@ -1,0 +1,517 @@
+{
+ "id": "t1218e_bonusfutari",
+ "layout": "simple",
+ "format": "比較",
+ "genre": "男女・年齢別",
+ "ending": "ループ",
+ "title": [
+  "ボーナス日の",
+  "彼と彼女の使い道"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/monkeys-spinning-monkeys.mp3",
+  "credit": "Music: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "支給日 12:00",
+   "bg": "office_day",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m042",
+     "ss": 1.0,
+     "h": 1400,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ボーナス\n入ってる！！",
+     "pop": {
+      "text": "+40万円",
+      "color": "green"
+     }
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "支給日 12:00",
+   "bg": "office_day",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "通帳を3回\n見直した"
+    }
+   ]
+  },
+  {
+   "tag": "使い道を妄想",
+   "bg": "home_desk_night",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m005",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ゲーミング\nチェア欲しい"
+    }
+   ]
+  },
+  {
+   "tag": "使い道を妄想",
+   "bg": "home_desk_night",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m002",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "冬のコート\nずっと迷ってた"
+    }
+   ]
+  },
+  {
+   "tag": "使い道を妄想",
+   "bg": "home_desk_night",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m030",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "残りは全部\n貯金します！"
+    }
+   ]
+  },
+  {
+   "tag": "使い道を妄想",
+   "bg": "home_desk_night",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m070",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "私も半分は\n貯金する！"
+    }
+   ]
+  },
+  {
+   "tag": "土曜 11:00",
+   "bg": "shopping_mall",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.7,
+     "h": 1050,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ポイント10倍\n今日までだって"
+    }
+   ]
+  },
+  {
+   "tag": "土曜 11:00",
+   "bg": "shopping_mall",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "全品30%OFFの\n文字を見た"
+    }
+   ]
+  },
+  {
+   "tag": "土曜 13:00",
+   "bg": "shopping_mall",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m070",
+     "ss": 5.0,
+     "h": 1050,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "椅子は\n仕事道具だし",
+     "pop": {
+      "text": "−12万円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "土曜 13:00",
+   "bg": "shopping_mall",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "セールなら\n実質得だよね"
+    }
+   ]
+  },
+  {
+   "tag": "土曜 15:00",
+   "bg": "shopping_mall",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m030",
+     "ss": 4.0,
+     "h": 1050,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ついでに\n家電も見た"
+    }
+   ]
+  },
+  {
+   "tag": "土曜 15:00",
+   "bg": "shopping_mall",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m002",
+     "ss": 5.0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "コートと\nバッグも！",
+     "pop": {
+      "text": "−15万円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "日曜 19:00",
+   "bg": "izakaya",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m042",
+     "ss": 6.0,
+     "h": 1400,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ボーナスだから\n焼肉！！"
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "日曜 19:00",
+   "bg": "izakaya",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m070",
+     "ss": 8.0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "デザートも\n頼んじゃお"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 7:30",
+   "bg": "train_crowded",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "財布が\n軽い気がする"
+    }
+   ]
+  },
+  {
+   "tag": "月曜 7:30",
+   "bg": "train_crowded",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m053",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "アプリの残高\n見るのが怖い"
+    }
+   ]
+  },
+  {
+   "tag": "25日 カード明細",
+   "bg": "home_desk_night",
+   "dur": 2.4,
+   "actors": [
+    {
+     "id": "m066",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "請求額が\n見たことない！"
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "tag": "25日 カード明細",
+   "bg": "home_desk_night",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 3.0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "貯金するって\n言ったのに…",
+     "pop": {
+      "text": "残り3万円",
+      "color": "red"
+     }
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "tag": "25日 カード明細",
+   "bg": "home_desk_night",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 3.0,
+     "h": 1050,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "残り4万円で\n年末を越す",
+     "pop": {
+      "text": "残り4万円",
+      "color": "red"
+     }
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "tag": "半年後 ボーナス日",
+   "bg": "office_day",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 3.0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "次こそ本当に\n貯金する"
+    }
+   ]
+  },
+  {
+   "tag": "半年後 ボーナス日",
+   "bg": "office_day",
+   "dur": 3.8,
+   "actors": [
+    {
+     "id": "m042",
+     "ss": 3.0,
+     "h": 1400,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "夏のボーナス\n入ってる！！"
+    }
+   ],
+   "burst": "yellow"
+  }
+ ],
+ "thumb": {
+  "bg": "shopping_mall",
+  "actor": {
+   "id": "m050",
+   "ss": 1.0,
+   "h": 980
+  },
+  "top": [
+   "ボーナス日の",
+   "彼と彼女の使い道"
+  ],
+  "big": [
+   "同じ40万円",
+   "行き先は…？"
+  ],
+  "bottom": "2人の財布の中身は？"
+ },
+ "upload": {
+  "title": "ボーナス日の彼と彼女、同じ40万円の行き先 #猫ミーム",
+  "hook": "同じ40万円をもらった2人。貯金すると言ったのに、土日が過ぎると…？",
+  "tags": [
+   "ボーナス",
+   "カップル",
+   "お金",
+   "あるある"
+  ],
+  "hashtags": [
+   "#ボーナス",
+   "#お金",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-18 試し作り（投稿しない）採点8/10（21場面・61.2秒。朝の喜び→土曜の散財→日曜の焼肉が山、25日のカード明細で2人が落ち込み、半年後の「入ってる！！」で冒頭へループ。彼・彼女を1場面1匹で交互に、気持ちでミームを替えた）。snap・scenes・サムネ確認: 重なり・はみ出しなし、サムネは答えを見せていない。弱い点: 喜びの踊る猫（m042）が小さい（h1400でも1場面目は小さい）"
+ }
+}

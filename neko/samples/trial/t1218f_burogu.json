@@ -1,0 +1,459 @@
+{
+ "id": "t1218f_burogu",
+ "layout": "simple",
+ "format": "段階・時系列",
+ "genre": "副業",
+ "ending": "オチ",
+ "title": [
+  "副業ブログ1年目",
+  "収益のリアル"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/monkeys-spinning-monkeys.mp3",
+  "credit": "Music: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "1か月目",
+   "bg": "home_desk_night",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m070",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "副業ブログ\n始めました！！"
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "1か月目",
+   "bg": "home_desk_night",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m014",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "記事3本\n書いたぞ"
+    }
+   ]
+  },
+  {
+   "tag": "1か月目",
+   "bg": "home_desk_night",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.7,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "アクセス\n1日3人"
+    }
+   ]
+  },
+  {
+   "tag": "2か月目",
+   "bg": "cafe",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "3人のうち\n2人は自分"
+    }
+   ]
+  },
+  {
+   "tag": "2か月目",
+   "bg": "cafe",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m042",
+     "ss": 1.0,
+     "h": 1400
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "初収益\n37円！！",
+     "pop": {
+      "text": "+37円",
+      "color": "green"
+     }
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "3か月目",
+   "bg": "office_day",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m005",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "もう\nブロガー気分"
+    }
+   ]
+  },
+  {
+   "tag": "3か月目",
+   "bg": "office_day",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m053",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "検索順位\n100位以下"
+    }
+   ]
+  },
+  {
+   "tag": "4か月目",
+   "bg": "home_desk_night",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m014",
+     "ss": 1.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "毎晩2時間\n書き続ける"
+    }
+   ]
+  },
+  {
+   "tag": "5か月目",
+   "bg": "cafe",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "急にアクセス\n10倍！？"
+    }
+   ],
+   "burst": "white"
+  },
+  {
+   "tag": "5か月目",
+   "bg": "cafe",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "広告収益\n月8,000円！",
+     "pop": {
+      "text": "+8,000円",
+      "color": "green"
+     }
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "5か月目",
+   "bg": "cafe",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m030",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "もう会社\n辞めよっかな"
+    }
+   ]
+  },
+  {
+   "tag": "6か月目",
+   "bg": "home_desk_night",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.7,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "アクセスが\n急に半分に…"
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "tag": "6か月目",
+   "bg": "home_desk_night",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 3.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "月800円に\n戻った",
+     "pop": {
+      "text": "−7,200円",
+      "color": "red"
+     }
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "tag": "6か月目",
+   "bg": "home_desk_night",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m053",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "辞表を出す前で\nよかった"
+    }
+   ],
+   "tint": [
+    120,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "tag": "9か月目",
+   "bg": "home_desk_night",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m014",
+     "ss": 2.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "古い記事を\n全部直した夜"
+    }
+   ]
+  },
+  {
+   "tag": "11か月目",
+   "bg": "cafe",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m002",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "少しずつ\n検索に戻ってきた"
+    }
+   ]
+  },
+  {
+   "tag": "12か月目",
+   "bg": "office_day",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m042",
+     "ss": 4.0,
+     "h": 1400
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "月12,000円\n達成！！",
+     "pop": {
+      "text": "+12,000円",
+      "color": "green"
+     }
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "12か月目",
+   "bg": "office_day",
+   "dur": 2.9,
+   "actors": [
+    {
+     "id": "m005",
+     "ss": 2.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "月100時間\n書いて12,000円"
+    }
+   ]
+  },
+  {
+   "tag": "12か月目",
+   "bg": "office_day",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 3.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "時給に直すと…",
+     "pop": {
+      "text": "時給120円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "12か月目",
+   "bg": "home_desk_night",
+   "dur": 3.6,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 2.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "それでも\nまた1記事書く"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "home_desk_night",
+  "actor": {
+   "id": "m034",
+   "ss": 0.5,
+   "h": 980
+  },
+  "top": [
+   "副業ブログ1年目",
+   "収益のリアル"
+  ],
+  "big": [
+   "初収益37円",
+   "1年後は…？"
+  ],
+  "bottom": "会社は辞められる？"
+ },
+ "upload": {
+  "title": "副業ブログを1年続けた会社員の収益のリアル #猫ミーム",
+  "hook": "初収益37円から1年。山あり谷ありの副業ブログの話",
+  "tags": [
+   "副業",
+   "ブログ",
+   "会社員",
+   "あるある"
+  ],
+  "hashtags": [
+   "#副業",
+   "#ブログ",
+   "#会社員"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-18 試し作り（投稿しない）採点8/10（20場面・58.9秒。初収益37円と月8,000円が山、6か月目に月800円へ急落が谷、12か月目に月12,000円→時給120円（月100時間で計算済み）のオチ）。snap・scenes・サムネ確認: 重なり・はみ出しなし、サムネは1年後の結果を見せていない。弱い点: 山の場面の踊る猫（m042）が小さい／月100時間の場面の運転猫は表情が合いにくい"
+ }
+}
