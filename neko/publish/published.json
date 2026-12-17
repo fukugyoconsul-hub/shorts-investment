@@ -43,25 +43,6 @@
     "repo": true,
     "sheet": true
   },
-  "003_bonus": {
-    "videoId": "9KG6BLX0asI",
-    "publishAt": "2026-12-17T23:00:00.000Z",
-    "title": "冬のボーナス別、リアルな使い道 #猫ミーム",
-    "format": "金額別",
-    "genre": "お金",
-    "memes": [
-      "m053",
-      "m025",
-      "m044",
-      "m002",
-      "m030",
-      "m027"
-    ],
-    "uploadedAt": "2026-12-16T17:38:23.610Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true
-  },
   "004_isshukan": {
     "videoId": "JJIX_JzuxpU",
     "publishAt": "2026-12-18T07:00:00.000Z",
@@ -157,5 +138,27 @@
     "thumb": true,
     "repo": true,
     "sheet": true
+  },
+  "003_bonus@9KG6BLX0asI": {
+    "videoId": "9KG6BLX0asI",
+    "publishAt": "2026-12-17T23:00:00.000Z",
+    "title": "冬のボーナス別、リアルな使い道 #猫ミーム",
+    "format": "金額別",
+    "genre": "お金",
+    "memes": [
+      "m053",
+      "m025",
+      "m044",
+      "m002",
+      "m030",
+      "m027"
+    ],
+    "uploadedAt": "2026-12-16T17:38:23.610Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "replaced": true,
+    "replacedAt": "2026-12-17T18:10:12.117Z",
+    "slot": "2026-12-17T23:00:00.000Z"
   }
 }
