@@ -1,0 +1,178 @@
+{
+ "id": "008_yukyu",
+ "format": "あるある",
+ "genre": "会社員の日常",
+ "ending": "オチ",
+ "title": [
+  "有給休暇を申請する",
+  "会社員のリアル"
+ ],
+ "bgm": {
+  "file": "assets/bgm/monkeys-spinning-monkeys.mp3",
+  "credit": "Music: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "申請の前日",
+   "bg": "home_desk_night",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m014",
+     "ss": 0,
+     "h": 700,
+     "label": "僕",
+     "sim": 0.06
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "明日こそ有給\n申請するぞ…"
+    }
+   ]
+  },
+  {
+   "tag": "当日 9:00",
+   "bg": "office_day",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 1.0,
+     "h": 900,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "あの…来週\nお休みを…"
+    }
+   ]
+  },
+  {
+   "tag": "9:05",
+   "bg": "meeting_room",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m033",
+     "ss": 0.6,
+     "h": 800,
+     "label": "上司"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "理由は？",
+     "sayer": "上司"
+    },
+    {
+     "t": 2.0,
+     "say": "えっ理由…？"
+    }
+   ]
+  },
+  {
+   "tag": "9:10",
+   "bg": "office_day",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m072",
+     "ss": 0,
+     "h": 800,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "えっと…\n私用で…"
+    }
+   ]
+  },
+  {
+   "tag": "9:30",
+   "bg": "office_day",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m070",
+     "ss": 0,
+     "h": 900,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "承認された！！\n休みだーー！"
+    }
+   ]
+  },
+  {
+   "tag": "休みの日 11:00",
+   "bg": "bed_night",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m052",
+     "ss": 0,
+     "h": 950,
+     "label": "僕"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "上司から\n着信…"
+    },
+    {
+     "t": 2.2,
+     "say": "そっと\n伏せた…"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "office_day",
+  "actor": {
+   "id": "m050",
+   "ss": 1.0,
+   "h": 900
+  },
+  "top": [
+   "有給休暇を申請する",
+   "会社員のリアル"
+  ],
+  "big": [
+   "有給、",
+   "申請したら…"
+  ],
+  "bottom": "理由は？と聞かれた"
+ },
+ "upload": {
+  "title": "有給休暇を申請するときの会社員のリアル #猫ミーム",
+  "hook": "有給を申請する瞬間から休みの日まで。会社員のあるあるを猫ミームで。",
+  "tags": [
+   "有給休暇",
+   "会社員",
+   "上司",
+   "あるある"
+  ],
+  "hashtags": [
+   "#会社員",
+   "#有給休暇",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-18 コマ一覧とサムネイルを確認。サムネイルのヤギが端で切れていたのでポップキャットに替えた。文字の重なり・緑のふち・黒いコマなし。オチ（上司から着信→伏せる）で終わる。サムネイルはオチを出していない"
+ }
+}
