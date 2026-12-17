@@ -6,7 +6,11 @@ import { google } from "googleapis";
 import { ROOT, PUBLISHED, readJson, youtubeClient, jstLabel } from "./common.mjs";
 
 const pub = readJson(PUBLISHED, {});
-const live = Object.entries(pub).filter(([, p]) => p.videoId && new Date(p.publishAt).getTime() < Date.now());
+const live = Object.entries(pub).filter(([, p]) => p.videoId && !p.replaced && new Date(p.publishAt).getTime() < Date.now());  // replaced＝差し替えた旧版（非公開）
+// 台本の長さ（秒）と採点（qa.note の「採点9/10」）。長さ・採点と伸び方の関係を週次リサーチで見る（2026-12-18 追加）
+const storyInfo = (sid) => { try { const s = readJson(path.join(ROOT, "stories", `${sid}.json`)); const m = /採点\s*(\d+)\s*\/\s*10/.exec(s.qa?.note ?? "");
+  return { sec: Math.round(s.beats.reduce((t, b) => t + b.dur, 0)), score: m ? Number(m[1]) : null }; } catch { return { sec: null, score: null }; } };
+const band = (sec) => sec == null ? "不明" : sec < 40 ? "40秒未満" : sec < 55 ? "40〜55秒" : sec <= 65 ? "55〜65秒" : "65秒超";
 const { youtube, auth } = await youtubeClient();
 const stats = new Map();
 for (let i = 0; i < live.length; i += 50) {
@@ -43,7 +47,7 @@ const rows = live.map(([sid, p]) => {
   const s = stats.get(p.videoId) ?? {}; const a = avp.get(p.videoId) ?? {};
   const days = Math.max((Date.now() - new Date(p.publishAt).getTime()) / 864e5, 0.5);
   return { sid, ...p, views: Number(s.viewCount ?? 0), likes: Number(s.likeCount ?? 0), comments: Number(s.commentCount ?? 0),
-           perDay: Number(s.viewCount ?? 0) / days, pct: a.pct, subs: a.subs, days };
+           perDay: Number(s.viewCount ?? 0) / days, pct: a.pct, subs: a.subs, days, ...storyInfo(sid), get band() { return band(this.sec); } };
 }).sort((a, b) => b.perDay - a.perDay);
 
 const group = (key) => {
@@ -63,15 +67,18 @@ const md = [
   ...reach.map((d) => `| ${d.day} | ${d.all} | ${d.SHORTS} | ${d.YT_SEARCH} |`),
   "",
   "## 動画ごと（1日あたり再生の多い順）",
-  "| 台本 | 公開 | 型 | ジャンル | 再生 | 1日あたり | 平均視聴率 | 高評価 | 登録 |",
-  "|---|---|---|---|---|---|---|---|---|",
-  ...rows.map((r) => `| ${r.sid} | ${jstLabel(r.publishAt)} | ${r.format ?? ""} | ${r.genre ?? ""} | ${r.views} | ${Math.round(r.perDay)} | ${r.pct != null ? r.pct.toFixed(1) + "%" : ""} | ${r.likes} | ${r.subs ?? ""} |`),
+  "| 台本 | 公開 | 型 | ジャンル | 長さ | 採点 | 再生 | 1日あたり | 平均視聴率 | 高評価 | 登録 |",
+  "|---|---|---|---|---|---|---|---|---|---|---|",
+  ...rows.map((r) => `| ${r.sid} | ${jstLabel(r.publishAt)} | ${r.format ?? ""} | ${r.genre ?? ""} | ${r.sec ?? ""}秒 | ${r.score ?? ""} | ${r.views} | ${Math.round(r.perDay)} | ${r.pct != null ? r.pct.toFixed(1) + "%" : ""} | ${r.likes} | ${r.subs ?? ""} |`),
   "",
   "## 型ごと（平均の1日あたり再生）",
   "| 型 | 本数 | 1日あたり |", "|---|---|---|", group("format"),
   "",
   "## ジャンルごと",
   "| ジャンル | 本数 | 1日あたり |", "|---|---|---|", group("genre"),
+  "",
+  "## 長さごと（2026-12-18 から約60秒に変更。それまでは20〜31秒）",
+  "| 長さ | 本数 | 1日あたり |", "|---|---|---|", group("band"),
   "",
 ].join("\n");
 fs.writeFileSync(path.join(ROOT, "research", "performance.md"), md);

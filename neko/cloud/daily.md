@@ -5,7 +5,7 @@
 時刻: この環境の時計はすでに日本時間（TZ=Asia/Tokyo）。date の結果に9時間を足さない。
 作業フォルダ: リポジトリ直下の neko/（Bash の先頭で毎回 cd neko）。ffmpeg・日本語フォント・Python（Pillow・numpy）・Node はワークフローが用意済み。ミーム素材は assets/memes/raw/ に、BGM は assets/bgm/ に戻してある。
 
-最初に読むもの（必ず全部）: README.md、research/STORY_GUIDE.md（台本の書き方・禁止事項・確認の手順。これが正）、research/formats.md、research/topic_bank.json、assets/bg/INDEX.md、assets/bgm/INDEX.md、publish/published.json、research/performance.md（あれば）、research/ の日付フォルダのうちいちばん新しい report.md（あれば）。手本の台本は samples/redo/003_bonus.json（新しい型）。stories/001〜008 は古い型（layout: classic）なので形を真似しない（残高の数字・吹き出し・増減の箱は使わない）。
+最初に読むもの（必ず全部）: README.md、research/STORY_GUIDE.md（台本の書き方・禁止事項・確認の手順。これが正）、research/formats.md、research/topic_bank.json、assets/bg/INDEX.md、assets/bgm/INDEX.md、publish/published.json、research/performance.md（あれば）、research/ の日付フォルダのうちいちばん新しい report.md（あれば）。手本の台本は samples/redo/v2/004_isshukan.json（時系列）と samples/redo/v2/003_bonus.json（金額別）（新しい型・約60秒）。stories/001〜008 は古い型（layout: classic）なので形を真似しない（残高の数字・吹き出し・増減の箱は使わない）。
 
 手順
 1. 数字の更新: その日（日本時間）まだ research/performance.md が更新されていなければ node publish/stats.mjs を実行する（失敗しても続ける）
@@ -15,9 +15,9 @@
 3. 1本ずつ作る（slots の古い順。1回の実行で最大3本）:
    a. 話を選ぶ: topic_bank.json の used が null のものから。直前2本（published.json の新しい順）とジャンルも型も同じにならないものを選ぶ。performance.md で伸びている型・ジャンルを少し多めにする（公開2日未満の数字では判断しない）
    b. ミームを選ぶ: assets/memes/catalog.json の freshness が「現役」を主役に（下火は脇役・一瞬、未確認は背景の脇役だけ、少ないは使わない）。候補は python -X utf8 build/meme_sheet.py <id> <id> ... で中身と音を見てから ss・dur を決める（build/_memes/sheet.jpg を Read。黒いコマ・素材の外側の白い余白・不自然な切り口があるものは避ける）。直前2本の主役（最初と最後の場面）と同じミームにしない
-   c. 台本を書く: stories/<次の番号3桁>_<英小文字の短い名前>.json（番号は stories/ と published.json のいちばん大きい番号の次）。STORY_GUIDE.md の画面の型・長さ（25〜40秒、場面は2.5〜3.2秒ずつ）・終わり方（ループかオチ）・文字数・禁止事項を守る。bgm は assets/bgm/INDEX.md から話に合う曲を選び beats は "auto"。upload（title・hook・tags・hashtags）も書く。qa.ok は false
+   c. 台本を書く: stories/<次の番号3桁>_<英小文字の短い名前>.json（番号は stories/ と published.json のいちばん大きい番号の次）。STORY_GUIDE.md の画面の型・長さ（55〜65秒、場面18〜24個）・ストーリーの作り方（山と谷・具体的なあるある・ループかオチ）・終わり方（ループかオチ）・文字数・禁止事項を守る。bgm は assets/bgm/INDEX.md から話に合う曲を選び beats は "auto"。upload（title・hook・tags・hashtags）も書く。qa.ok は false。書いたら STORY_GUIDE.md の「台本の採点」で10項目を採点し、8点未満なら書き直す（点は qa.note に書く）
    d. 書き出す: python -X utf8 build/make_short.py stories/<id>.json --snap → python -X utf8 build/make_thumb.py stories/<id>.json
-   e. 目で確かめる: build/<id>/snap.jpg と renders/<id>_thumbnail.png を Read で見て、STORY_GUIDE.md の「作って確かめる」の項目をすべて確認する（文字のはみ出し・重なり・2行に収まっているか・黒いコマ・素材の切り口・緑の残り・オチや答えがサムネイルに出ていないか）。問題があれば台本を直して d からやり直す（2回まで）。直らなければその話はやめて別の話で a から（壊れた動画は上げない）
+   e. 目で確かめる: python -X utf8 build/scene_sheet.py stories/<id>.json で全場面のコマ一覧 build/<id>/scenes.jpg を作り、snap.jpg・scenes.jpg・renders/<id>_thumbnail.png を Read で見る。scenes.jpg では1場面ずつ「セリフの気持ちとミームの表情が合っているか（止まったコマで見て、喜びの場面に叫んで見える・音でしか伝わらない素材は差し替え）」「同じ役は同じミームか」「ミームが画面の外に出ていないか」を見る。そのうえで、STORY_GUIDE.md の「作って確かめる」の項目をすべて確認する（文字のはみ出し・重なり・2行に収まっているか・黒いコマ・素材の切り口・緑の残り・オチや答えがサムネイルに出ていないか）。問題があれば台本を直して d からやり直す（2回まで）。直らなければその話はやめて別の話で a から（壊れた動画は上げない）
    f. 問題がなければ qa を {"ok": true, "note": "<日付> 確認した内容"} にして保存し、node publish/publish.mjs stories/<id>.json --slot <その枠のISO> を実行。「完了」と出たら topic_bank.json のその話の used に台本の id を書く。「一部未完了」なら同じコマンドをもう一度（--slot なし）
 4. ネタ帳の補充: topic_bank.json の未使用が10本を切ったら、ユーザー指定のジャンル（お金／副業／投資／FX／詐欺・マルチ／税金・政策への不満や悲しみ／男女・年齢別のお金／ビジネス／会社員の日常）と formats.md の型を組み合わせ、performance.md・最新の report.md も参考に、新しい話を10本足す（idea は具体的に。no は続き番号）
 5. 背景: 合う背景が assets/bg/INDEX.md に無い話は、いちばん近い背景で作る（クラウドでは新しい背景を作れない）。どうしても足りない背景は research/run_log.md に「欲しい背景」として書く

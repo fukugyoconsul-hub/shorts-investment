@@ -23,7 +23,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "daily（作って予約）/ weekly（週次リサーチ）/ render-test（書き出しだけ試す）/ samples（試作を作るだけ・投稿しない）/ rerender（指定の台本を書き出し直す）"
+        description: "daily（作って予約）/ weekly（週次リサーチ）/ render-test（書き出しだけ試す）/ samples（試作を作るだけ・投稿しない）/ rerender（指定の台本を書き出し直す）/ swap（予約中の動画を作り直した版に差し替える）"
         default: daily
       extra_videos:
         description: "目標在庫(6本)にさらに上乗せして作る本数(通常は0)"
@@ -32,7 +32,7 @@ on:
         description: "samples のときに作る試作の本数"
         default: "10"
       stories:
-        description: "rerender のときに書き出し直す台本（neko/ から見た場所を空白区切り。例: samples/s01_kirenai.json）"
+        description: "rerender・swap のときの台本（neko/ から見た場所を空白区切り。例: stories/004_isshukan.json）"
         default: ""
 
 permissions:
@@ -115,6 +115,7 @@ jobs:
             id=$(python -c "import json,sys; print(json.load(open(sys.argv[1], encoding='utf-8'))['id'])" "$s")
             cp "renders/$id.mp4" "renders/${id}_thumbnail.png" /tmp/out/
             cp "build/$id/snap.jpg" "/tmp/out/${id}_snap.jpg"
+            python -X utf8 build/scene_sheet.py "$s" && cp "build/$id/scenes.jpg" "/tmp/out/${id}_scenes.jpg"
           done
 
       - uses: actions/upload-artifact@v4
@@ -123,6 +124,19 @@ jobs:
           name: rerender
           path: /tmp/out
           retention-days: 7
+
+      - name: Swap scheduled videos for remade versions (same publish time)
+        if: inputs.task == 'swap'
+        env:
+          STORIES: ${{ inputs.stories }}
+        run: |
+          set -e
+          cd neko
+          for s in $STORIES; do
+            python -X utf8 build/make_short.py "$s" --snap
+            python -X utf8 build/make_thumb.py "$s"
+            node publish/swap.mjs "$s"
+          done
 
       - name: Make and schedule shorts (Claude Code)
         if: inputs.task == 'daily'

@@ -230,7 +230,7 @@
    "smug",
    "joy"
   ],
-  "note": "曲入りの可能性",
+  "note": "曲入りの可能性／新しい型で大きく置くと体の切れ端が残って形がくずれる。使わない（2026-12-18）",
   "meme": "dj-cat",
   "q": "dj cat meme",
   "must": [
@@ -354,7 +354,7 @@
    "misc",
    "joy"
   ],
-  "note": "",
+  "note": "口を大きく開けて食べるので、コマで止まると叫んでいるように見える。食べる場面だけに使う（2026-12-18）",
   "meme": "generic-m33"
  },
  "memesstyle/Green Screen Dancing Dog Meme 猫ミーム素材.mp4": {
@@ -480,8 +480,11 @@
   "emotions": [
    "talk"
   ],
-  "note": "",
-  "meme": "generic-m43"
+  "note": "左がまっすぐ切れている（画面の左端に付ける）。「語り出す」「話しかける」場面に（2026-12-18）",
+  "meme": "generic-m43",
+  "place": {
+   "align": "left"
+  }
  },
  "memesstyle/Green Screen Talking Cats Meme _ 猫ミーム素材 cat meme I.mp4": {
   "name": "しゃべる2匹の猫",
@@ -867,7 +870,7 @@
   "emotions": [
    "smug"
   ],
-  "note": "あざ笑う",
+  "note": "あざ笑う／素材の左右に黒い帯があり、大きく置くと帯が見える。新しい型では小さめか別のミームで（2026-12-18）",
   "meme": "pointing-laughing-cat",
   "q": "cat pointing and laughing meme",
   "must": [
@@ -892,7 +895,7 @@
    "anger",
    "shock"
   ],
-  "note": "参考チャンネルで多用",
+  "note": "参考チャンネルで多用／画面では小さく立っているだけで、叫びは音で伝わる。見た目で叫びを見せたい場面（山場・オチ）は叫ぶ猫 m006・m066 を使う（2026-12-18）",
   "meme": "screaming-marmot",
   "q": "screaming marmot meme",
   "must": [

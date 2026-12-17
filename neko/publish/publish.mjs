@@ -33,7 +33,7 @@ if (!rec) {
   if (!up.title || !up.hook) fail("台本の upload.title / upload.hook がありません");
   if ([...up.title].length > 100) fail(`タイトルが100字を超えています（${[...up.title].length}字）`);
   if (/https?:\/\//.test(up.title + up.hook)) fail("タイトル・説明の一言にURLを入れない");
-  for (const [k, p] of Object.entries(pub)) if (p.title === up.title) fail(`同じタイトルが投稿済みです（${k}）`);
+  for (const [k, p] of Object.entries(pub)) if (p.title === up.title && !p.replaced) fail(`同じタイトルが投稿済みです（${k}）`);  // replaced＝swap.mjs で差し替えた旧版（非公開）
 }
 
 // ---- 概要欄 ----

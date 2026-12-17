@@ -1,0 +1,438 @@
+{
+ "id": "006_nitaku",
+ "layout": "simple",
+ "format": "二択の心理実験",
+ "genre": "お金",
+ "ending": "オチ",
+ "title": [
+  "お金の心理実験",
+  "あなたならどっち？"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/deliberate-thought.mp3",
+  "credit": "Music: Deliberate Thought by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "第1問",
+   "bg": "classroom",
+   "dur": 3.4,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 0,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "A：今すぐ1万円\nB：1年後に1.2万円"
+    }
+   ]
+  },
+  {
+   "tag": "第1問",
+   "bg": "classroom",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.6,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "え、どっちが\n得なの…？"
+    }
+   ]
+  },
+  {
+   "tag": "第1問",
+   "bg": "classroom",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m031",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "1年で2割増し…\nでも1年は長い"
+    }
+   ]
+  },
+  {
+   "tag": "第1問",
+   "bg": "classroom",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m044",
+     "ss": 1.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "Aでしょ！\n今すぐ欲しい！"
+    }
+   ]
+  },
+  {
+   "tag": "第1問",
+   "bg": "classroom",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 2.0,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "多くの人が\nAを選びます"
+    }
+   ]
+  },
+  {
+   "tag": "第2問",
+   "bg": "classroom",
+   "dur": 3.4,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 4.0,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "A：5年後に1万円\nB：6年後に1.2万円"
+    }
+   ]
+  },
+  {
+   "tag": "第2問",
+   "bg": "classroom",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m020",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "それならBだな\n1年くらい待てる"
+    }
+   ]
+  },
+  {
+   "tag": "第2問",
+   "bg": "classroom",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 2.0,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "多くの人が\nBを選びます"
+    }
+   ]
+  },
+  {
+   "tag": "第2問",
+   "bg": "classroom",
+   "dur": 2.4,
+   "actors": [
+    {
+     "id": "m016",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "…ん？"
+    }
+   ]
+  },
+  {
+   "tag": "第2問",
+   "bg": "classroom",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m045",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "さっきと\n答えが逆…？"
+    }
+   ]
+  },
+  {
+   "tag": "種明かし",
+   "bg": "classroom",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 4.0,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "どちらも\n「1年待てば2,000円」"
+    }
+   ]
+  },
+  {
+   "tag": "種明かし",
+   "bg": "classroom",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "同じ条件なのに\n答えが逆…！？"
+    }
+   ]
+  },
+  {
+   "tag": "種明かし",
+   "bg": "classroom",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 2.0,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "人は「今すぐ」に\nとても弱いんです"
+    }
+   ]
+  },
+  {
+   "tag": "種明かし",
+   "bg": "classroom",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 3.0,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "これを\n「現在バイアス」と呼ぶ"
+    }
+   ]
+  },
+  {
+   "tag": "心の中",
+   "bg": "dark_room",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m025",
+     "ss": 0.3,
+     "h": 1050,
+     "align": "right"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今すぐ欲しい僕\nvs 待てる僕"
+    }
+   ]
+  },
+  {
+   "tag": "心の中",
+   "bg": "dark_room",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 1.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今の僕が\nいつも勝つ…"
+    }
+   ]
+  },
+  {
+   "tag": "心の中",
+   "bg": "dark_room",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "将来の僕\nごめん…"
+    }
+   ]
+  },
+  {
+   "tag": "その夜",
+   "bg": "konbini",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m002",
+     "ss": 0.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "新作スイーツ\n買っちゃお♪"
+    }
+   ]
+  },
+  {
+   "tag": "1か月後",
+   "bg": "tiny_room",
+   "dur": 3.4,
+   "actors": [
+    {
+     "id": "m053",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "あの1万円…\n何に使ったっけ？"
+    }
+   ],
+   "stamp": {
+    "text": "記憶にない",
+    "t": 1.2
+   }
+  },
+  {
+   "tag": "第3問",
+   "bg": "classroom",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 0,
+     "h": 1050,
+     "label": "出題者",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "では第3問\nA：今すぐ…"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "classroom",
+  "actor": {
+   "id": "m043",
+   "ss": 2.0,
+   "h": 950
+  },
+  "top": [
+   "お金の心理実験",
+   "あなたならどっち？"
+  ],
+  "big": [
+   "今すぐ1万円",
+   "1年後に1万2千円"
+  ],
+  "bottom": "多くの人が選ぶのは…？"
+ },
+ "upload": {
+  "title": "今すぐ1万円か、1年後に1万2千円か。あなたならどっち？ #猫ミーム",
+  "hook": "今すぐ1万円と、1年後の1万2千円。あなたならどっちを選ぶ？お金の心理実験を猫ミームで。",
+  "tags": [
+   "心理実験",
+   "お金",
+   "二択",
+   "あなたならどっち",
+   "あるある"
+  ],
+  "hashtags": [
+   "#心理実験",
+   "#お金",
+   "#あなたならどっち"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-18 v2（約60秒・20場面・55.8秒）採点8/10（二択クイズ2問→種明かし→心の中→その夜→第3問でループ。出題者の場面が多め）。手元で全場面のコマを確認し、気持ちに合わないミーム（叫んで見える食べる猫・音でしか叫ばないマーモットなど）を差し替え済み"
+ }
+}
