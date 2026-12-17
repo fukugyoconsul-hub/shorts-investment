@@ -63,12 +63,18 @@ jobs:
           python-version: "3.12"
 
       - name: Install tools (ffmpeg, Japanese fonts, Python libs, Claude Code)
+        # ふだんは30〜40秒。2026-12-18 03:26 の実行で52分止まったので、詰まったら打ち切って3回までやり直す
+        timeout-minutes: 45
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-noto-cjk fonts-noto-cjk-extra jq
-          pip install pillow numpy
-          npm ci --prefix neko/publish
-          npm install -g @anthropic-ai/claude-code
+          APT="-o Acquire::Retries=3 -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30"
+          for i in 1 2 3; do
+            timeout 300 sudo apt-get $APT update && timeout 600 sudo apt-get $APT install -y ffmpeg fonts-noto-cjk fonts-noto-cjk-extra jq && break
+            [ $i = 3 ] && { echo "::error::apt のインストールが3回とも終わりませんでした"; exit 1; }
+            echo "apt が詰まったのでやり直します（$i/3）"; sleep 15
+          done
+          timeout 300 pip install pillow numpy
+          for i in 1 2 3; do timeout 300 npm ci --prefix neko/publish && break; [ $i = 3 ] && exit 1; sleep 10; done
+          for i in 1 2 3; do timeout 300 npm install -g @anthropic-ai/claude-code && break; [ $i = 3 ] && exit 1; sleep 10; done
 
       - name: Reconstruct secret files
         run: |
