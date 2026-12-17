@@ -25,6 +25,20 @@ try {
   }
 } catch (e) { console.log("平均視聴率は取れませんでした:", e.message.slice(0, 120)); }
 
+// チャンネル全体の日別の流入（2026-12-13 からショートのフィードの流入が急に止まったため、毎日見張る。2026-12-17 追加）
+let reach = [];
+try {
+  const ya = google.youtubeAnalytics({ version: "v2", auth });
+  const start = new Date(Date.now() - 16 * 864e5).toISOString().slice(0, 10);
+  const r = await ya.reports.query({ ids: "channel==MINE", startDate: start, endDate: new Date().toISOString().slice(0, 10),
+    metrics: "views", dimensions: "day,insightTrafficSourceType", sort: "day" });
+  const by = new Map();
+  for (const [day, src, v] of r.data.rows ?? []) { const d = by.get(day) ?? { all: 0, SHORTS: 0, YT_SEARCH: 0 }; d.all += v; if (src in d) d[src] += v; by.set(day, d); }
+  reach = [...by].map(([day, d]) => ({ day, ...d }));
+} catch (e) { console.log("チャンネル全体の流入は取れませんでした:", e.message.slice(0, 120)); }
+const lastReach = reach.at(-1);
+if (lastReach) console.log(`フィード流入（分析データの最新日 ${lastReach.day}）: ショートのフィード ${lastReach.SHORTS} 回 / 検索 ${lastReach.YT_SEARCH} 回 / 全体 ${lastReach.all} 回`);
+
 const rows = live.map(([sid, p]) => {
   const s = stats.get(p.videoId) ?? {}; const a = avp.get(p.videoId) ?? {};
   const days = Math.max((Date.now() - new Date(p.publishAt).getTime()) / 864e5, 0.5);
@@ -41,6 +55,12 @@ const md = [
   `# 猫ミームショートの数字（${new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace("T", " ")} JST 更新）`,
   "",
   "公開済みの本数: " + rows.length + "（公開から2日未満の動画はまだ判断しない）",
+  "",
+  "## チャンネル全体の流入（日別。分析データは1〜2日遅れて届く）",
+  "2026-12-13 からショートのフィードの流入が急に止まった（12/12 1,799回 → 12/14 3回、検索からは続いていた。Studioに警告なし）。フィードの数字が戻るかを毎日見る。",
+  "",
+  "| 日 | 全体 | ショートのフィード | 検索 |", "|---|---|---|---|",
+  ...reach.map((d) => `| ${d.day} | ${d.all} | ${d.SHORTS} | ${d.YT_SEARCH} |`),
   "",
   "## 動画ごと（1日あたり再生の多い順）",
   "| 台本 | 公開 | 型 | ジャンル | 再生 | 1日あたり | 平均視聴率 | 高評価 | 登録 |",

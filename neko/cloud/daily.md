@@ -9,6 +9,8 @@
 
 手順
 1. 数字の更新: その日（日本時間）まだ research/performance.md が更新されていなければ node publish/stats.mjs を実行する（失敗しても続ける）
+   - stats.mjs が出す「フィード流入（分析データの最新日 …）」の行は、毎回の run_log の箇条にそのまま書き写す（12/13 からフィードの流入が止まっているため。performance.md を更新しない回は、その表の最後の行を書き写す）
+   - 2026-12-22 以降も、猫ミームのフィードの流入がほぼ0（1日10回未満）のままなら、run_log の箇条に「フィードの流入が戻らない。新しいチャンネルで猫ミームを始めることの検討が必要（ユーザーに相談）」と書く。投稿の予定や台本の作り方は、自分の判断で変えない
 2. 在庫を見る: node publish/slots.mjs --target ${NEKO_TARGET:-6} を実行（Bash で環境変数 NEKO_TARGET をそのまま使う）。1行目の JSON の need が今回作る本数、slots が使う投稿枠（ISO）。「途中で止まった投稿あり」と出たら、先にその台本で node publish/publish.mjs stories/<id>.json を実行して残りを終わらせる。need が 0 なら手順6へ
 3. 1本ずつ作る（slots の古い順。1回の実行で最大3本）:
    a. 話を選ぶ: topic_bank.json の used が null のものから。直前2本（published.json の新しい順）とジャンルも型も同じにならないものを選ぶ。performance.md で伸びている型・ジャンルを少し多めにする（公開2日未満の数字では判断しない）
