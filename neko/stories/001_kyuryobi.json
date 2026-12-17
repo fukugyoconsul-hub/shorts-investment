@@ -1,5 +1,6 @@
 {
  "id": "001_kyuryobi",
+ "layout": "classic",
  "type": "段階・時系列（日付）＋残高メーター",
  "title": [
   "給料日から次の給料日まで",

@@ -1,0 +1,268 @@
+{
+ "id": "003_bonus",
+ "layout": "simple",
+ "format": "金額別",
+ "genre": "お金",
+ "ending": "オチ",
+ "title": [
+  "冬のボーナス別",
+  "リアルな使い道"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/level-up.mp3",
+  "credit": "Music: Level Up by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "ボーナス0円",
+   "bg": "office_day",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m053",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ボーナス…\n0円…？"
+    }
+   ]
+  },
+  {
+   "tag": "ボーナス0円",
+   "bg": "office_day",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 1.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "去年も\nゼロだった…"
+    }
+   ]
+  },
+  {
+   "tag": "ボーナス5万円",
+   "bg": "office_day",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 0.6,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "「寸志」って\nこういうこと？"
+    }
+   ]
+  },
+  {
+   "tag": "ボーナス10万円",
+   "bg": "izakaya",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m044",
+     "ss": 1.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "よっしゃ！\n今夜は焼肉だ！"
+    }
+   ]
+  },
+  {
+   "tag": "ボーナス10万円",
+   "bg": "izakaya",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m052",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "1晩で\n消えた…",
+     "pop": {
+      "text": "−88,000円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "ボーナス30万円",
+   "bg": "shopping_mall",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m002",
+     "ss": 0.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "欲しかったもの\n全部買う！"
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "ボーナス30万円",
+   "bg": "shopping_mall",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m067",
+     "ss": 0.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "気づいたら\nほぼゼロ…",
+     "pop": {
+      "text": "−28万円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "ボーナス50万円",
+   "bg": "airport",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m030",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "海外旅行\n行くぞ〜！"
+    }
+   ]
+  },
+  {
+   "tag": "ボーナス50万円",
+   "bg": "airport",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "最高の\n思い出！",
+     "pop": {
+      "text": "−45万円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "ボーナス100万円",
+   "bg": "luxury_room",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m020",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ふっ…\n全部貯金だな"
+    }
+   ]
+  },
+  {
+   "tag": "ボーナス100万円",
+   "bg": "luxury_room",
+   "dur": 3.2,
+   "actors": [
+    {
+     "id": "m045",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "（使い道が\n思いつかない）"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "shopping_mall",
+  "actor": {
+   "id": "m053",
+   "ss": 0.5,
+   "h": 900
+  },
+  "top": [
+   "冬のボーナス別",
+   "リアルな使い道"
+  ],
+  "big": [
+   "0円・10万・100万",
+   "どう使う？"
+  ],
+  "bottom": "100万円の人が意外すぎた"
+ },
+ "upload": {
+  "title": "冬のボーナス別、リアルな使い道 #猫ミーム",
+  "hook": "ボーナス0円・5万・10万・30万・50万・100万。それぞれのリアルな使い道を猫ミームで。",
+  "tags": [
+   "ボーナス",
+   "冬のボーナス",
+   "使い道",
+   "会社員",
+   "あるある"
+  ],
+  "hashtags": [
+   "#ボーナス",
+   "#会社員",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": false,
+  "note": "2026-12-18 新しい型（simple）で作り直した案。予約済みの旧版との差し替えはユーザーの了承待ち"
+ }
+}

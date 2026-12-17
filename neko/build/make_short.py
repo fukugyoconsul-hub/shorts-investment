@@ -1,4 +1,4 @@
-# 動物ミームのショートを台本（stories/<id>.json）から作る。ナレーションなし：ミームの映像と音＋見出し・段階タグ・残高メーター・吹き出し＋BGM
+# 動物ミームのショートを台本（stories/<id>.json）から作る。ナレーションなし：ミームの映像と音＋文字＋BGM。画面の型は layout（simple＝上位の猫ミームの型・既定／classic＝12/17までの型）
 # 使い方: python -X utf8 build/make_short.py stories/001_kyuryobi.json [--snap]
 #   → renders/<id>.mp4（1080x1920・30fps）、--snap で build/<id>/snap.jpg（確認用のコマ一覧）
 # 仕組み: 場面（beat）ごとに ffmpeg で1本ずつ作り（背景の写真 → 緑を抜いたミーム → 文字の画像）、つないでから BGM を足す
@@ -19,6 +19,12 @@ story_path = pathlib.Path(sys.argv[1]); story = json.load(open(story_path, encod
 SID = story["id"]; WORK = ROOT / "build" / SID; WORK.mkdir(parents=True, exist_ok=True); (ROOT / "renders").mkdir(exist_ok=True)
 MAXB = story.get("max_balance", 1)
 METER = story.get("meter_label", "残高"); UNIT = story.get("unit", "円")
+# 画面の型。simple＝再生数上位の猫ミーム（ほのぼの猫ミームなど）の型：全面の写真＋黒帯の題名＋赤い小箱＋縁取りの文字＋白いふちのミーム（2026-12-18、ユーザー「枠が多すぎて観づらい」）
+#           classic＝12/17までの型（上の黒い見出し・残高メーター・増減の箱・緑の吹き出し）。投稿済み・予約済みの台本だけに使う
+LAYOUT = story.get("layout", "simple")
+BAND = (190, 430)   # simple: 題名の黒帯の上と下（上位の動画を測った位置。上の190pxは写真が見える）
+CHIP_Y = 470        # simple: 赤い小箱（段階・金額・時刻）の上
+OUTLINE = 9         # simple: ミームの白いふち（px）
 import unicodedata
 _CAT = json.load(open(ROOT / "assets/memes/catalog.json", encoding="utf-8"))
 _CAT = _CAT["items"] if isinstance(_CAT, dict) else _CAT
@@ -86,7 +92,82 @@ def rounded(d, box, r, fill, outline=None, width=0): d.rounded_rectangle(box, r,
 
 def text_w(f, s): return f.getbbox(s)[2] - f.getbbox(s)[0]
 
+def money(v):
+    """450000 → 45万円、88000 → 88,000円（小数の「8.8万」は字の間が空いて読みにくいので使わない）"""
+    a = abs(v)
+    return (f"{a // 10000:,}万" if a >= 10000 and a % 10000 == 0 else f"{a:,}") + UNIT
+
+def draw_center(d, cx, cy, s, f, **kw):
+    """文字の見た目の箱（getbbox）の中心を (cx, cy) にそろえて描く"""
+    bb = f.getbbox(s); d.text((cx - (bb[0] + bb[2]) / 2, cy - (bb[1] + bb[3]) / 2), s, font=f, **kw)
+
+def base_image_simple(beat):
+    bg = Image.open(ROOT / "assets/bg" / (beat["bg"] + ".png")).convert("RGB")
+    sc = max(W / bg.width, H / bg.height); bg = bg.resize((round(bg.width * sc), round(bg.height * sc)), Image.LANCZOS)
+    x, y = (bg.width - W) // 2, (bg.height - H) // 2; img = bg.crop((x, y, x + W, y + H))
+    if beat.get("tint"):
+        r, g, b, a = beat["tint"]; img = Image.blend(img, Image.new("RGB", img.size, (r, g, b)), a)
+    if beat.get("burst"):  # 集中線（驚き・山場の場面だけ）。上位の動画の「0円」「喜びの舞」などの場面と同じ使い方
+        col = {"yellow": (255, 214, 0, 150), "red": (255, 40, 40, 120)}.get(beat["burst"], (255, 255, 255, 150))
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov); cx, cy, n = W / 2, 1150, 40
+        for k in range(n):
+            a0, a1 = 2 * math.pi * k / n, 2 * math.pi * (k + 0.45) / n
+            od.polygon([(cx, cy), (cx + 3000 * math.cos(a0), cy + 3000 * math.sin(a0)), (cx + 3000 * math.cos(a1), cy + 3000 * math.sin(a1))], fill=col)
+        img = Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB")
+    d = ImageDraw.Draw(img)
+    d.rectangle((0, BAND[0], W, BAND[1]), fill="black")
+    lines = story["title"]; cols = story.get("title_colors", ["#ff2a2a", "#ffe600"]); pitch = (BAND[1] - BAND[0]) / len(lines)
+    size = 104 if len(lines) > 1 else 124
+    while max(text_w(font(size), l) for l in lines) > W - 70: size -= 2   # 2行とも同じ大きさ（長いほうに合わせる）
+    for i, l in enumerate(lines):
+        draw_center(d, W / 2, BAND[0] + pitch * (i + 0.5), l, font(size), fill=cols[i % len(cols)])
+    return img
+
+def pop_image(text, color="red"):
+    """大きな縁取り文字（驚き・金額の増減）。箱は付けない"""
+    fill = {"red": "#ff2020", "green": "#19d35a", "yellow": "#ffe600", "blue": "#2b6fff"}.get(color, color)
+    fs = font(132); lines = text.split("\n")
+    while max(text_w(fs, l) for l in lines) > W - 140: fs = font(fs.size - 4)
+    pitch = int(fs.size * 1.1); im = Image.new("RGBA", (W, pitch * len(lines) + 80), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    for k, l in enumerate(lines):
+        for sw, sf in ((22, "black"), (12, "white")):
+            draw_center(d, W / 2, 40 + pitch * (k + 0.5), l, fs, fill=fill, stroke_width=sw, stroke_fill=sf)
+    return im.rotate(6, expand=True, resample=Image.BICUBIC)
+
+def ui_image_simple(beat, ph, placed):
+    """simple の文字の画像と、文字のいちばん下の y を返す（ミームはこの下から置く）"""
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(img); bottom = BAND[1] + 20
+    tag = ph.get("tag", beat.get("tag"))
+    if tag:  # 赤い小箱（段階・金額・時刻）。黒い字に白いふち
+        f = font(90); bb = f.getbbox(tag); bw, bh = bb[2] - bb[0] + 64, 124; x0 = (W - bw) // 2
+        d.rectangle((x0, CHIP_Y, x0 + bw, CHIP_Y + bh), fill="#e8141c")
+        draw_center(d, W / 2, CHIP_Y + bh / 2, tag, f, fill="black", stroke_width=6, stroke_fill="white")
+        bottom = CHIP_Y + bh
+    if ph.get("say"):  # セリフ：白い字に黒いふち。箱は付けない
+        lines = ph["say"].split("\n"); fs = font(88)
+        while max(text_w(fs, l) for l in lines) > W - 110: fs = font(fs.size - 3)
+        pitch = int(fs.size * 1.17); top = bottom + 22; al = ph.get("say_align", "center")
+        for k, l in enumerate(lines):
+            bb = fs.getbbox(l); tw = bb[2] - bb[0]
+            x = {"left": 50, "right": W - 50 - tw}.get(al, (W - tw) / 2) - bb[0]
+            d.text((x, top + pitch * k - bb[1] + 11), l, font=fs, fill="white", stroke_width=11, stroke_fill="black")
+        bottom = top + pitch * (len(lines) - 1) + fs.size + 22
+    pop = ph.get("pop")
+    if not pop and ph.get("delta"):  # 12/17までの台本の「増えた・減ったお金」は大きな縁取り文字にする
+        pop = {"text": "\n".join(f"{n} {'+' if v > 0 else '−'}{money(v)}" for n, v in ph["delta"]), "color": "green" if ph["delta"][-1][1] > 0 else "red"}
+    if pop:  # セリフのすぐ下に置き、ミームはその下から（ミームの顔に文字をかぶせない）
+        pi = pop_image(pop["text"], pop.get("color", "red")); pi = pi.crop(pi.getbbox())
+        py = int(pop.get("y", bottom + 6)); img.alpha_composite(pi, ((W - pi.width) // 2, py)); bottom = max(bottom, py + pi.height - 20)
+    for a, p in placed:  # 名前：縁取りの文字だけ（ミームの下のほう。ショートの下の文字にかからない高さまで）
+        if not a.get("label") or a.get("at", 0) > ph["t"] + 1e-6: continue
+        fl = font(76); t = a["label"]; tw = text_w(fl, t)
+        col = {"red": "#e8141c", "blue": "#1f5fd6"}.get(a.get("label_color"), "black")
+        cx = min(max(p["x"] + p["w"] / 2, tw / 2 + 30), W - tw / 2 - 30); cy = max(min(p["y"] + p["h"] - 150, H - 360), bottom + 60)
+        draw_center(d, cx, cy, t, fl, fill=col, stroke_width=10, stroke_fill="white")
+    return img, bottom
+
 def base_image(beat):
+    if LAYOUT == "simple": return base_image_simple(beat)
     img = Image.new("RGB", (W, H), "black")
     bg = Image.open(ROOT / "assets/bg" / (beat["bg"] + ".png")).convert("RGB")
     sc = max(W / bg.width, (H - HEADER) / bg.height); bg = bg.resize((round(bg.width * sc), round(bg.height * sc)), Image.LANCZOS)
@@ -108,6 +189,7 @@ BUBBLES = {}  # 段階ごとの吹き出しの枠（behind_bubble の置き方�
 
 def ui_image(beat, ph, placed):
     """文字の画像と、文字のいちばん下の y を返す"""
+    if LAYOUT == "simple": return ui_image_simple(beat, ph, placed)
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(img); bottom = 640
     # 段階タグ
     if beat.get("tag"):
@@ -159,6 +241,7 @@ def ui_image(beat, ph, placed):
     return img, bottom
 
 def stamp_image(text):
+    if LAYOUT == "simple": return pop_image(text, "red")
     fs = font(112); tw = text_w(fs, text)
     im = Image.new("RGBA", (tw + 120, 230), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     rounded(d, (10, 10, tw + 110, 220), 30, "#e01e1e", "white", 12)
@@ -176,6 +259,7 @@ for bi, beat in enumerate(story["beats"], 1):
         info = analyze(a["file"], a.get("ss", 0), need)
         bx, by, bw, bh = info["box"]
         maxw = a.get("maxw", 1040)
+        if LAYOUT == "simple": a.pop("behind_bubble", None)  # simple には吹き出しがない。切り口は白いふちでシールの形に見せる（上位の動画と同じ）
         if a.get("behind_bubble"):  # 吹き出しの後ろからのぞく置き方: 素材の上の切り口を吹き出しの下の辺に隠す（頭が上で切れている素材用）
             for ph in beat["phases"]: ui_image(beat, ph, [])
             boxes = [BUBBLES.get(id(ph)) for ph in beat["phases"] if ph["t"] < dur]
@@ -184,7 +268,7 @@ for bi, beat in enumerate(story["beats"], 1):
             maxw = min(maxw, inner[1] - inner[0])
         sc = min(a.get("h", 1000) / bh, maxw / bw)
         w, h = int(bw * sc) // 2 * 2, int(bh * sc) // 2 * 2
-        cx = a.get("cx", W // 2); bottom = a.get("bottom", H if info["touch_bottom"] else H - 60)
+        cx = a.get("cx", W // 2); bottom = a.get("bottom", H if info["touch_bottom"] else (H - 150 if LAYOUT == "simple" else H - 60))
         y = bottom - h
         top_limit = max(ui_image(beat, ph, [])[1] for ph in beat["phases"] if ph["t"] < dur) + 14
         if y < top_limit and not a.get("overlap_ok") and not a.get("behind_bubble"):
@@ -215,13 +299,26 @@ for bi, beat in enumerate(story["beats"], 1):
     fc = []; cur = "[0:v]"; n_act = len(placed)
     for i, (a, p) in enumerate(placed, 1):
         at = a.get("at", 0.0); bx, by, bw, bh = p["box"]
+        R = OUTLINE if LAYOUT == "simple" and not a.get("no_outline") else 0  # 白いふち（シールの形）の太さ
+        pad = f",pad={p['w'] + 2 * R}:{p['h'] + 2 * R}:{R}:{R}:color=black@0" if R else ""  # ふちの分だけ周りを空ける
         fc.append(f"[{i}:v]fps={FPS},crop={bw}:{bh}:{bx}:{by},chromakey=color={p['key']}:similarity={a.get('sim', 0.16)}:blend=0.08,{'despill=type=green:mix=%s:expand=0,' % a.get('despill', 0.35) if a.get('despill', 0.35) else ''}"
-                  f"scale={p['w']}:{p['h']}:flags=lanczos,format=yuva420p,split[k{i}][q{i}]")
+                  f"scale={p['w']}:{p['h']}:flags=lanczos,format=yuva420p{pad},split[k{i}][q{i}]")
         er = a.get("erode", 1)  # 透明のふちを削る回数（緑のふち残りを消す）
         fc.append(f"[q{i}]alphaextract" + ",erosion" * er + f"[m{i}]")
-        fc.append(f"[k{i}][m{i}]alphamerge,tpad=stop_mode=clone:stop_duration={dur},trim=0:{dur - at:.3f},setpts=PTS-STARTPTS+{at}/TB[a{i}]")
-        y_expr = f"{p['y']}" if a.get("behind_bubble") else f"{p['y']}+max(0\\,({at}+0.2-t)/0.2)*420"  # behind_bubble は下から出すと切り口が見えるので、その場に出す
-        fc.append(f"{cur}[a{i}]overlay=x={p['x']}:y='{y_expr}':eval=frame:eof_action=pass[v{i}]"); cur = f"[v{i}]"
+        if R:  # 抜いた形をぼかして太らせ（gblur→しきい値）、白い板にして下に敷く
+            fc.append(f"[m{i}]split[ma{i}][mb{i}]")
+            # format=gray を挟む（挟まないと途中で別の形式に変わり、白い板が透明にならず四角く出た。2026-12-18）
+            fc.append(f"[mb{i}]gblur=sigma={R / 2},lut=y='clip((val-4)*32\\,0\\,255)',format=gray,split[da{i}][db{i}]")
+            fc.append(f"[da{i}]format=yuva420p,lut=y=255:u=128:v=128:a=255[wp{i}]")
+            fc.append(f"[db{i}]format=gray[dg{i}]")
+            fc.append(f"[wp{i}][dg{i}]alphamerge[pl{i}]")
+            fc.append(f"[k{i}][ma{i}]alphamerge[km{i}]")
+            fc.append(f"[pl{i}][km{i}]overlay=0:0[st{i}]")
+            fc.append(f"[st{i}]tpad=stop_mode=clone:stop_duration={dur},trim=0:{dur - at:.3f},setpts=PTS-STARTPTS+{at}/TB[a{i}]")
+        else:
+            fc.append(f"[k{i}][m{i}]alphamerge,tpad=stop_mode=clone:stop_duration={dur},trim=0:{dur - at:.3f},setpts=PTS-STARTPTS+{at}/TB[a{i}]")
+        y_expr = f"{p['y'] - R}" if a.get("behind_bubble") else f"{p['y'] - R}+max(0\\,({at}+0.2-t)/0.2)*420"  # behind_bubble は下から出すと切り口が見えるので、その場に出す
+        fc.append(f"{cur}[a{i}]overlay=x={p['x'] - R}:y='{y_expr}':eval=frame:eof_action=pass[v{i}]"); cur = f"[v{i}]"
     for k, (p, t0, t1) in enumerate(uis):
         idx = 1 + n_act + k
         fc.append(f"{cur}[{idx}:v]overlay=0:0:enable='between(t,{t0},{t1 - 0.001:.3f})'[u{k}]"); cur = f"[u{k}]"
