@@ -836,6 +836,8 @@
       "m005"
     ],
     "uploadedAt": "2026-12-18T23:26:04.942Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true
   }
 }
