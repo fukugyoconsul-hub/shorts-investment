@@ -432,6 +432,8 @@
       "m044"
     ],
     "uploadedAt": "2026-12-18T11:23:33.669Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true
   }
 }
