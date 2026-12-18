@@ -7,6 +7,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from env import FF, FONT_BOLD
+from textfx import solid_text
 W, H = 1080, 1920
 F = lambda s: ImageFont.truetype(FONT_BOLD, s)
 tw = lambda f, s: f.getbbox(s)[2] - f.getbbox(s)[0]
@@ -43,6 +44,8 @@ def put(text, f, cy, fill, sw=0, sf=None):
     """文字の見た目（字形の外枠）の中心を (横の真ん中, cy) に置く。書体によって字の上下の余白が違うので、決まった y に置くとずれる
     （cy は HG創英角ゴシックUB で作っていたときの見た目の中心に合わせてある）"""
     l, t, r, b = f.getbbox(text, stroke_width=sw)
+    if sw >= 10:  # 太いふちは閉じた穴（8・年・円の中）をふちの色で埋める（make_short と同じ）
+        solid_text(img, (W / 2 - (l + r) / 2, cy - (t + b) / 2), text, f, fill, [(sw, sf)]); return
     dr.text((W / 2 - (l + r) / 2, cy - (t + b) / 2), text, font=f, fill=fill, stroke_width=sw, stroke_fill=sf)
 def fit_h(f, text, maxh, sw=0):
     """高さが maxh を超えない大きさに縮める"""

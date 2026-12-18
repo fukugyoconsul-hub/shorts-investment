@@ -10,6 +10,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from env import FF, FFPROBE, FONT_BOLD, FONT_LABEL
+from textfx import solid_text, solid_center  # 太いふちの文字は、閉じた穴（8・年・円の中）をふちの色で埋める
 W, H, FPS = 1080, 1920, 30
 HEADER = 300
 FONT = FONT_BOLD   # クラウド: Noto Sans CJK JP Black／手元: HG創英角ゴシックUB（build/env.py）
@@ -130,8 +131,7 @@ def pop_image(text, color="red"):
     while max(text_w(fs, l) for l in lines) > W - 140: fs = font(fs.size - 4)
     pitch = int(fs.size * 1.1); im = Image.new("RGBA", (W, pitch * len(lines) + 80), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     for k, l in enumerate(lines):
-        for sw, sf in ((22, "black"), (12, "white")):
-            draw_center(d, W / 2, 40 + pitch * (k + 0.5), l, fs, fill=fill, stroke_width=sw, stroke_fill=sf)
+        solid_center(im, W / 2, 40 + pitch * (k + 0.5), l, fs, fill, [(22, "black"), (12, "white")])
     return im.rotate(6, expand=True, resample=Image.BICUBIC)
 
 def ui_image_simple(beat, ph, placed):
@@ -150,7 +150,7 @@ def ui_image_simple(beat, ph, placed):
         for k, l in enumerate(lines):
             bb = fs.getbbox(l); tw = bb[2] - bb[0]
             x = {"left": 50, "right": W - 50 - tw}.get(al, (W - tw) / 2) - bb[0]
-            d.text((x, top + pitch * k - bb[1] + 11), l, font=fs, fill="white", stroke_width=11, stroke_fill="black")
+            solid_text(img, (x, top + pitch * k - bb[1] + 11), l, fs, "white", [(11, "black")])
         bottom = top + pitch * (len(lines) - 1) + fs.size + 22
     pop = ph.get("pop")
     if not pop and ph.get("delta"):  # 12/17までの台本の「増えた・減ったお金」は大きな縁取り文字にする
@@ -163,7 +163,7 @@ def ui_image_simple(beat, ph, placed):
         fl = font(94); t = a["label"]; tw = text_w(fl, t)
         col = {"red": "#e8141c", "blue": "#1f5fd6"}.get(a.get("label_color"), "black")
         cx = min(max(p["x"] + p["w"] / 2, tw / 2 + 34), W - tw / 2 - 34); cy = max(min(p["y"] + p["h"] * 0.82, H - 340), bottom + 70)
-        draw_center(d, cx, cy, t, fl, fill=col, stroke_width=13, stroke_fill="white")
+        solid_center(img, cx, cy, t, fl, col, [(13, "white")])
     return img, bottom
 
 def base_image(beat):
