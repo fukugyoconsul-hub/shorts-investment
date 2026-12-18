@@ -63,7 +63,9 @@
     "sheet": true,
     "replaced": true,
     "replacedAt": "2026-12-17T18:10:12.117Z",
-    "slot": "2026-12-17T23:00:00.000Z"
+    "slot": "2026-12-17T23:00:00.000Z",
+    "deleted": true,
+    "deletedAt": "2026-12-18T18:48:57.493Z"
   },
   "003_bonus": {
     "videoId": "eGHbeqJS_bo",
@@ -120,7 +122,9 @@
     "sheet": true,
     "replaced": true,
     "replacedAt": "2026-12-17T18:14:44.683Z",
-    "slot": "2026-12-18T07:00:00.000Z"
+    "slot": "2026-12-18T07:00:00.000Z",
+    "deleted": true,
+    "deletedAt": "2026-12-18T18:48:57.493Z"
   },
   "004_isshukan": {
     "videoId": "qHomEgLM17M",
@@ -181,7 +185,9 @@
     "sheet": true,
     "replaced": true,
     "replacedAt": "2026-12-17T18:17:32.008Z",
-    "slot": "2026-12-18T23:00:00.000Z"
+    "slot": "2026-12-18T23:00:00.000Z",
+    "deleted": true,
+    "deletedAt": "2026-12-18T18:48:57.493Z"
   },
   "006_nitaku@gUqHhKv5DxM": {
     "videoId": "gUqHhKv5DxM",
@@ -203,7 +209,9 @@
     "sheet": true,
     "replaced": true,
     "replacedAt": "2026-12-17T18:20:03.338Z",
-    "slot": "2026-12-19T07:00:00.000Z"
+    "slot": "2026-12-19T07:00:00.000Z",
+    "deleted": true,
+    "deletedAt": "2026-12-18T18:48:57.493Z"
   },
   "007_fx@9aCwCuHDvig": {
     "videoId": "9aCwCuHDvig",
@@ -224,7 +232,9 @@
     "sheet": true,
     "replaced": true,
     "replacedAt": "2026-12-17T18:22:54.059Z",
-    "slot": "2026-12-19T23:00:00.000Z"
+    "slot": "2026-12-19T23:00:00.000Z",
+    "deleted": true,
+    "deletedAt": "2026-12-18T18:48:57.493Z"
   },
   "008_yukyu@I_rwkPiExbM": {
     "videoId": "I_rwkPiExbM",
@@ -246,7 +256,9 @@
     "sheet": true,
     "replaced": true,
     "replacedAt": "2026-12-17T18:25:49.363Z",
-    "slot": "2026-12-20T07:00:00.000Z"
+    "slot": "2026-12-20T07:00:00.000Z",
+    "deleted": true,
+    "deletedAt": "2026-12-18T18:48:57.493Z"
   },
   "009_takarakuji@_LkAIDwDEKk": {
     "videoId": "_LkAIDwDEKk",
@@ -282,7 +294,9 @@
     "sheet": true,
     "replaced": true,
     "replacedAt": "2026-12-18T17:24:26.091Z",
-    "slot": "2026-12-20T23:00:00.000Z"
+    "slot": "2026-12-20T23:00:00.000Z",
+    "deleted": true,
+    "deletedAt": "2026-12-18T18:48:57.493Z"
   },
   "009_takarakuji": {
     "videoId": "pl5l-VzTSX8",
@@ -341,7 +355,9 @@
     "sheet": true,
     "replaced": true,
     "replacedAt": "2026-12-18T17:27:22.709Z",
-    "slot": "2026-12-21T07:00:00.000Z"
+    "slot": "2026-12-21T07:00:00.000Z",
+    "deleted": true,
+    "deletedAt": "2026-12-18T18:49:35.572Z"
   },
   "010_waribkan": {
     "videoId": "JLSrNEROR_Q",
@@ -402,7 +418,9 @@
     "swapOf": "tEd__MyLfyw",
     "replaced": true,
     "replacedAt": "2026-12-18T17:32:37.267Z",
-    "slot": "2026-12-18T23:00:00.000Z"
+    "slot": "2026-12-18T23:00:00.000Z",
+    "deleted": true,
+    "deletedAt": "2026-12-18T18:48:57.493Z"
   },
   "005_ichiman": {
     "videoId": "8DYK3iq7HFY",
@@ -457,7 +475,9 @@
     "swapOf": "gUqHhKv5DxM",
     "replaced": true,
     "replacedAt": "2026-12-18T17:35:26.797Z",
-    "slot": "2026-12-19T07:00:00.000Z"
+    "slot": "2026-12-19T07:00:00.000Z",
+    "deleted": true,
+    "deletedAt": "2026-12-18T18:48:57.493Z"
   },
   "006_nitaku": {
     "videoId": "Ue2yR7jOSLM",
@@ -518,7 +538,9 @@
     "swapOf": "9aCwCuHDvig",
     "replaced": true,
     "replacedAt": "2026-12-18T17:38:31.719Z",
-    "slot": "2026-12-19T23:00:00.000Z"
+    "slot": "2026-12-19T23:00:00.000Z",
+    "deleted": true,
+    "deletedAt": "2026-12-18T18:48:57.493Z"
   },
   "007_fx": {
     "videoId": "J66eMkDVnqg",
@@ -579,7 +601,9 @@
     "swapOf": "I_rwkPiExbM",
     "replaced": true,
     "replacedAt": "2026-12-18T17:41:35.642Z",
-    "slot": "2026-12-20T07:00:00.000Z"
+    "slot": "2026-12-20T07:00:00.000Z",
+    "deleted": true,
+    "deletedAt": "2026-12-18T18:48:57.493Z"
   },
   "008_yukyu": {
     "videoId": "wiBX7rgMgHU",
