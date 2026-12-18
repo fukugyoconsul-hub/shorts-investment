@@ -26,6 +26,11 @@
   ],
   "note": "",
   "meme": "angry-cat",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "怒って鳴く（0.1〜2.6秒・3.4秒〜）"
+  },
   "freshness": "現役",
   "channels180": 33,
   "sec": 6.8,
@@ -44,6 +49,11 @@
   ],
   "note": "既存の曲入り",
   "meme": "girlfriend-cat",
+  "show": {
+   "ss": 0.3,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "現役",
   "channels180": 5,
   "sec": 12.1,
@@ -62,6 +72,11 @@
   ],
   "note": "曲入りの可能性",
   "meme": "generic-m07",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 14.0,
@@ -80,6 +95,11 @@
   ],
   "note": "曲入りの可能性",
   "meme": "wop-cat",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "下火",
   "channels180": 3,
   "sec": 10.9,
@@ -99,6 +119,11 @@
   ],
   "note": "",
   "meme": "driving-cat",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "現役",
   "channels180": 42,
   "sec": 6.3,
@@ -118,6 +143,11 @@
   ],
   "note": "元の動画が小さく画質が低い（右と下が切れている）。大きく置くとぼやけるので、1場面目・山場・サムネイルには使わない。叫ぶ場面は m066 を（2026-12-18）",
   "meme": "screaming-cat",
+  "show": {
+   "ss": 0,
+   "dur": 3.2,
+   "what": "叫ぶ（0.2〜1.7秒・2.1〜2.9秒）"
+  },
   "freshness": "現役",
   "channels180": 31,
   "sec": 7.3,
@@ -136,6 +166,11 @@
   ],
   "note": "お願い",
   "meme": "generic-m16",
+  "show": {
+   "ss": 1.0,
+   "dur": 4.0,
+   "what": "ドアの前で鳴く（1.5秒・4.4秒）"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 12.2,
@@ -155,6 +190,11 @@
   ],
   "note": "",
   "meme": "generic-m04",
+  "show": {
+   "ss": 0.2,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 7.5,
@@ -173,6 +213,11 @@
   ],
   "note": "曲入りの可能性",
   "meme": "generic-m06",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 8.5,
@@ -227,6 +272,11 @@
   ],
   "note": "退職・出発",
   "meme": "generic-m12",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 12.0,
@@ -245,6 +295,11 @@
   ],
   "note": "",
   "meme": "generic-m13",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 10.1,
@@ -265,6 +320,11 @@
   "meme": "typing-cat",
   "place": {
    "sim": 0.06
+  },
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
   },
   "freshness": "現役",
   "channels180": 22,
@@ -287,6 +347,11 @@
   "place": {
    "behind_bubble": true
   },
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "現役",
   "channels180": 26,
   "sec": 13.1,
@@ -305,6 +370,11 @@
   ],
   "note": "",
   "meme": "generic-m18",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "目を見開いて固まる（音なし）"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 11.3,
@@ -323,6 +393,11 @@
   ],
   "note": "曲入りの可能性",
   "meme": "generic-m19",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 7.5,
@@ -361,6 +436,11 @@
   ],
   "note": "",
   "meme": "generic-m21",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "サルが要求して叫ぶ"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 33.1,
@@ -379,6 +459,11 @@
   ],
   "note": "",
   "meme": "generic-m23",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 7.6,
@@ -398,6 +483,11 @@
   ],
   "note": "",
   "meme": "generic-m24",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 6.8,
@@ -416,6 +506,11 @@
   ],
   "note": "曲入りの可能性",
   "meme": "koto-nai",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  },
   "freshness": "少ない",
   "channels180": 0,
   "sec": 5.9,
@@ -434,6 +529,11 @@
   ],
   "note": "曲入りの可能性",
   "meme": "koto-nai",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  },
   "freshness": "少ない",
   "channels180": 0,
   "sec": 13.3,
@@ -453,6 +553,11 @@
   ],
   "note": "右の猫は元の映像で縦に切れている。切り口を画面の右端へ寄せる（place の align right）か、黒猫だけ見える大きさで",
   "meme": "generic-m27",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 7.0,
@@ -471,6 +576,11 @@
   ],
   "note": "",
   "meme": "cat-fight",
+  "show": {
+   "ss": 0,
+   "dur": 3.0,
+   "what": "2匹がけんか（0.1〜2.6秒）。長く見せるなら ss 4.4・dur 4.2"
+  },
   "freshness": "現役",
   "channels180": 33,
   "sec": 9.6,
@@ -489,6 +599,11 @@
   ],
   "note": "",
   "meme": "generic-m31",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 7.0,
@@ -507,6 +622,11 @@
   ],
   "note": "大きく置くと顔がぼやける（2026-12-18 試し作り t1218c）。脇役・小さめで",
   "meme": "rizz-cat",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "現役",
   "channels180": 28,
   "sec": 8.5,
@@ -525,6 +645,11 @@
   ],
   "note": "",
   "meme": "generic-m29",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 15.6,
@@ -566,6 +691,11 @@
   "place": {
    "align": "right"
   },
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  },
   "freshness": "現役",
   "channels180": 44,
   "sec": 12.7,
@@ -585,6 +715,11 @@
   ],
   "note": "チャートを見る役",
   "meme": "dog-computer",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 6.3,
@@ -604,6 +739,11 @@
   ],
   "note": "",
   "meme": "generic-m36",
+  "show": {
+   "ss": 0.5,
+   "dur": 5.4,
+   "what": "大げさに嘆く（0.9秒・2.1〜3.7秒・4.4秒〜で声）"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 6.0,
@@ -623,6 +763,11 @@
   ],
   "note": "",
   "meme": "huh-cat",
+  "show": {
+   "ss": 0.2,
+   "dur": 5.0,
+   "what": "ヤギと猫の「は？」"
+  },
   "freshness": "現役",
   "channels180": 48,
   "sec": 9.1,
@@ -642,6 +787,11 @@
   ],
   "note": "笑っている犬",
   "meme": "laughing-dog",
+  "show": {
+   "ss": 0,
+   "dur": 4.8,
+   "what": "大笑い（0〜1.5秒・3.3〜4.6秒）"
+  },
   "freshness": "現役",
   "channels180": 36,
   "sec": 9.8,
@@ -661,6 +811,11 @@
   ],
   "note": "",
   "meme": "generic-m39",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "鳴く（0.2〜1.3秒・2.1秒・4.4秒）"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 7.9,
@@ -679,6 +834,11 @@
   ],
   "note": "",
   "meme": "sad-dog",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  },
   "freshness": "現役",
   "channels180": 19,
   "sec": 7.8,
@@ -716,6 +876,11 @@
   ],
   "note": "曲入りの可能性",
   "meme": "oiiai-cat",
+  "show": {
+   "ss": 0.2,
+   "dur": 5.2,
+   "what": "回る（0.4〜2.0秒・3.2〜5.3秒）"
+  },
   "freshness": "現役",
   "channels180": 6,
   "sec": 6.1,
@@ -737,6 +902,11 @@
   "place": {
    "align": "left"
   },
+  "show": {
+   "ss": 0,
+   "dur": 3.8,
+   "what": "しゃべる（0.2〜3.4秒）。2回目は ss 5.2・dur 4.2"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 12.9,
@@ -755,6 +925,11 @@
   ],
   "note": "",
   "meme": "generic-m44",
+  "show": {
+   "ss": 4.0,
+   "dur": 4.3,
+   "what": "2匹でしゃべる（4.3〜8.0秒）"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 11.7,
@@ -774,6 +949,11 @@
   ],
   "note": "",
   "meme": "generic-m28",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 12.0,
@@ -792,6 +972,11 @@
   ],
   "note": "曲入りの可能性／元の映像で猫が小さく、上下に大きく跳ねるので、跳ねる範囲ごと切り抜くと画面では小さく映る（2026-12-18 試し作り t1218e・f）。大きく見せたい山場・1場面目には m070（ハムスター）・m034（舌を出す犬）・m002（帽子の猫）を。使うなら h 1300 以上の脇役で",
   "meme": "happy-cat",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "現役",
   "channels180": 17,
   "sec": 14.3,
@@ -810,6 +995,11 @@
   ],
   "note": "",
   "meme": "huh-cat",
+  "show": {
+   "ss": 3.0,
+   "dur": 3.8,
+   "what": "「は？」（4.1秒＝場面の1.1秒目で鳴る）"
+  },
   "freshness": "現役",
   "channels180": 48,
   "sec": 9.7,
@@ -829,6 +1019,11 @@
   ],
   "note": "",
   "meme": "hungry-cat",
+  "show": {
+   "ss": 0,
+   "dur": 4.6,
+   "what": "おなかが空いて皿をたたく"
+  },
   "freshness": "現役",
   "channels180": 44,
   "sec": 15.7,
@@ -847,6 +1042,11 @@
   ],
   "note": "とぼける",
   "meme": "generic-m48",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 7.3,
@@ -866,6 +1066,11 @@
   ],
   "note": "",
   "meme": "generic-m49",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 7.9,
@@ -884,6 +1089,11 @@
   ],
   "note": "曲入りの可能性／丸まった姿のまま回って踊る（曲入り）。止まったコマでは静かな丸まった猫に見え、表情は変わらない。のんきな楽しさ・ノリの場面に短く使う。強い喜び・興奮・1場面目・サムネイルには表情の強いミームを（2026-12-18 試し作りで単調になった）",
   "meme": "maxwell-cat",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "現役",
   "channels180": 37,
   "sec": 14.4,
@@ -903,6 +1113,11 @@
   ],
   "note": "49秒・長い",
   "meme": "generic-m51",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音あり"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 49.3,
@@ -921,6 +1136,11 @@
   ],
   "note": "演出用",
   "meme": "generic-m52",
+  "show": {
+   "ss": 0,
+   "dur": 3.0,
+   "what": "一時停止の演出"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 7.1,
@@ -940,6 +1160,11 @@
   ],
   "note": "",
   "meme": "pop-cat",
+  "show": {
+   "ss": 0.3,
+   "dur": 4.2,
+   "what": "口を開ける・ポップ音が続く"
+  },
   "freshness": "現役",
   "channels180": 35,
   "sec": 15.7,
@@ -958,6 +1183,11 @@
   ],
   "note": "",
   "meme": "generic-m54",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 12.9,
@@ -977,6 +1207,11 @@
   ],
   "note": "",
   "meme": "generic-m55",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 5.1,
@@ -996,6 +1231,11 @@
   ],
   "note": "恐怖",
   "meme": "shivering-dog",
+  "show": {
+   "ss": 0.3,
+   "dur": 4.6,
+   "what": "震える"
+  },
   "freshness": "現役",
   "channels180": 8,
   "sec": 4.9,
@@ -1053,6 +1293,11 @@
   "place": {
    "sim": 0.07
   },
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 11.2,
@@ -1071,6 +1316,11 @@
   ],
   "note": "",
   "meme": "generic-m61",
+  "show": {
+   "ss": 0.3,
+   "dur": 5.0,
+   "what": "いびき"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 8.1,
@@ -1089,6 +1339,11 @@
   ],
   "note": "曲入りの可能性",
   "meme": "generic-m62",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 13.5,
@@ -1111,6 +1366,11 @@
   "place": {
    "until": 1.95
   },
+  "show": {
+   "ss": 0,
+   "dur": 2.6,
+   "what": "しゃべる（until 1.95 で止まる。長く置かない）"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 5.0,
@@ -1130,6 +1390,11 @@
   ],
   "note": "不満・嫌悪",
   "meme": "generic-m66",
+  "show": {
+   "ss": 2.0,
+   "dur": 4.0,
+   "what": "料理を見て嫌がる（4.8秒＝場面の2.8秒目）"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 6.2,
@@ -1149,6 +1414,11 @@
   ],
   "note": "対立",
   "meme": "generic-m68",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 8.3,
@@ -1167,6 +1437,11 @@
   ],
   "note": "",
   "meme": "generic-m69",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 6.3,
@@ -1185,6 +1460,11 @@
   ],
   "note": "",
   "meme": "generic-m71",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "何が起きた？"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 5.1,
@@ -1203,6 +1483,11 @@
   ],
   "note": "曲入りの可能性",
   "meme": "generic-m20",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 12.3,
@@ -1239,6 +1524,11 @@
   ],
   "note": "",
   "meme": "thurston-waffles",
+  "show": {
+   "ss": 0,
+   "dur": 2.4,
+   "what": "叫ぶ（1.2〜2.1秒）。素材が2.4秒しかない"
+  },
   "freshness": "現役",
   "channels180": 16,
   "sec": 2.4,
@@ -1258,6 +1548,11 @@
   ],
   "note": "呆然",
   "meme": "generic-m70",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 15.0,
@@ -1281,6 +1576,11 @@
    "despill": 0,
    "erode": 2
   },
+  "show": {
+   "ss": 0,
+   "dur": 5.4,
+   "what": "泣きながら歌う（0.2〜2.6秒・3.0〜5.4秒の2フレーズ）"
+  },
   "freshness": "現役",
   "channels180": 19,
   "sec": 30.8,
@@ -1299,6 +1599,11 @@
   ],
   "note": "曲入りの可能性",
   "meme": "driftveil-cat",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "下火",
   "channels180": 3,
   "sec": 13.5,
@@ -1317,6 +1622,11 @@
   ],
   "note": "既存の曲入り",
   "meme": "dancing-hamster",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "現役",
   "channels180": 43,
   "sec": 12.1,
@@ -1336,6 +1646,11 @@
   ],
   "note": "",
   "meme": "generic-m76",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 19.6,
@@ -1373,6 +1688,11 @@
   ],
   "note": "",
   "meme": "generic-m78",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 10.3,
@@ -1391,6 +1711,11 @@
   ],
   "note": "窓口・税務署・銀行の役／声が出るのは 1.3〜3.3秒・7.0〜8.9秒・12.5〜14.1秒。ss 0 だと最初の1.2秒が無音（1場面目なら ss 1.2）（2026-12-18）",
   "meme": "customer-service-cat",
+  "show": {
+   "ss": 0.9,
+   "dur": 2.8,
+   "what": "しゃべる（1.2〜3.3秒）。2回目は ss 6.6・3回目は ss 12.1"
+  },
   "freshness": "現役",
   "channels180": 7,
   "sec": 14.1,
@@ -1428,6 +1753,11 @@
   ],
   "note": "",
   "meme": "generic-m81",
+  "show": {
+   "ss": 0,
+   "dur": 4.6,
+   "what": "鍋をたたく（0.1〜2.4秒・4.2秒〜）"
+  },
   "freshness": "未確認",
   "channels180": 0,
   "sec": 12.1,
@@ -1447,6 +1777,11 @@
   ],
   "note": "参考チャンネルで多用／画面では小さく立っているだけで、叫びは音で伝わる。見た目で叫びを見せたい場面（山場・オチ）は叫ぶ猫 m006・m066 を使う（2026-12-18）",
   "meme": "screaming-marmot",
+  "show": {
+   "ss": 2.2,
+   "dur": 3.6,
+   "what": "叫ぶ（2.8〜5.3秒。画面では小さく立っているだけ）"
+  },
   "freshness": "現役",
   "channels180": 19,
   "sec": 12.0,

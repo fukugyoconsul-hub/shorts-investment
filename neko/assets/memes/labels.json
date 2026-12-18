@@ -25,7 +25,12 @@
   "q": "angry cat meme",
   "must": [
    "angry"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "怒って鳴く（0.1〜2.6秒・3.4秒〜）"
+  }
  },
  "memesstyle/Cat and trending 猫ミーム素材 .mp4": {
   "name": "手を振る猫",
@@ -35,7 +40,12 @@
    "talk"
   ],
   "note": "",
-  "meme": "generic-m04"
+  "meme": "generic-m04",
+  "show": {
+   "ss": 0.2,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Cat Dances to Girlfriend 猫ミーム素材 .mp4": {
   "name": "Girlfriendで踊る猫",
@@ -48,7 +58,12 @@
   "q": "girlfriend cat dance meme",
   "must": [
    "girlfriend"
-  ]
+  ],
+  "show": {
+   "ss": 0.3,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Cat dancing green screen 猫ミーム素材.mp4": {
   "name": "踊る猫",
@@ -57,7 +72,12 @@
    "joy"
   ],
   "note": "曲入りの可能性",
-  "meme": "generic-m06"
+  "meme": "generic-m06",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Cat Dancing to EDM -猫ミーム素材 .mp4": {
   "name": "EDMで踊る猫",
@@ -66,7 +86,12 @@
    "joy"
   ],
   "note": "曲入りの可能性",
-  "meme": "generic-m07"
+  "meme": "generic-m07",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Cat Dancing to Wop 猫ミーム素材.mp4": {
   "name": "Wopで踊る太った猫",
@@ -79,7 +104,12 @@
   "q": "wop cat meme",
   "must": [
    "wop"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Cat Driving  Green Screen Template猫ミーム素材.mp4": {
   "name": "運転する猫",
@@ -93,7 +123,12 @@
   "q": "cat driving meme",
   "must": [
    "driv"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Cat eating chips on a green screen 猫ミーム素材.mp4": {
   "name": "ポテチを食べる猫",
@@ -120,7 +155,12 @@
    "misc"
   ],
   "note": "退職・出発",
-  "meme": "generic-m12"
+  "meme": "generic-m12",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Cat mukbang corn green screen 猫ミーム素材mp4.mp4": {
   "name": "とうもろこしを食べる猫",
@@ -129,7 +169,12 @@
    "misc"
   ],
   "note": "",
-  "meme": "generic-m13"
+  "meme": "generic-m13",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Cat Screaming 猫ミーム素材.mp4": {
   "name": "叫ぶ猫",
@@ -143,7 +188,12 @@
   "q": "screaming cat meme",
   "must": [
    "scream"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 3.2,
+   "what": "叫ぶ（0.2〜1.7秒・2.1〜2.9秒）"
+  }
  },
  "memesstyle/Cat typing green screen cat memes_kKy7VvTkTE8.mp4": {
   "name": "パソコンを打つ猫",
@@ -159,6 +209,11 @@
   ],
   "place": {
    "sim": 0.06
+  },
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
   }
  },
  "memesstyle/Cat Wants You To Open Door Meme Green Screen Template 猫ミーム素材 .mp4": {
@@ -168,7 +223,12 @@
    "talk"
   ],
   "note": "お願い",
-  "meme": "generic-m16"
+  "meme": "generic-m16",
+  "show": {
+   "ss": 1.0,
+   "dur": 4.0,
+   "what": "ドアの前で鳴く（1.5秒・4.4秒）"
+  }
  },
  "memesstyle/Chipi Chipi Chapa Chapa Cat green screen 猫ミーム素材 .mp4": {
   "name": "チピチピチャパチャパ猫",
@@ -184,6 +244,11 @@
   ],
   "place": {
    "behind_bubble": true
+  },
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
   }
  },
  "memesstyle/Cute Cat With Big Dilated Pupils Meme Green Screen Chroma Key Template 猫ミーム素材.mp4": {
@@ -193,7 +258,12 @@
    "shock"
   ],
   "note": "",
-  "meme": "generic-m18"
+  "meme": "generic-m18",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "目を見開いて固まる（音なし）"
+  }
  },
  "memesstyle/Cute dog dance green screen.mp4": {
   "name": "踊る犬（小型）",
@@ -202,7 +272,12 @@
    "joy"
   ],
   "note": "曲入りの可能性",
-  "meme": "generic-m19"
+  "meme": "generic-m19",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/dancing dog green screen 猫ミーム素材 .mp4": {
   "name": "踊る白い犬",
@@ -211,7 +286,12 @@
    "joy"
   ],
   "note": "曲入りの可能性",
-  "meme": "generic-m20"
+  "meme": "generic-m20",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Demanding Monkey Meme (HD GREEN SCREEN) 猫ミーム素材.mp4": {
   "name": "要求するサル",
@@ -221,7 +301,12 @@
    "talk"
   ],
   "note": "",
-  "meme": "generic-m21"
+  "meme": "generic-m21",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "サルが要求して叫ぶ"
+  }
  },
  "memesstyle/DJ Cat Meme Green Screen Chroma Key Template 猫ミーム素材.mp4": {
   "name": "DJの猫（サングラス）",
@@ -245,7 +330,12 @@
    "smug"
   ],
   "note": "",
-  "meme": "generic-m23"
+  "meme": "generic-m23",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Green Screen Ahmad Mohsen Meme 猫ミーム素材.mp4": {
   "name": "こちらを見るペンギン風の鳥",
@@ -255,7 +345,12 @@
    "misc"
   ],
   "note": "",
-  "meme": "generic-m24"
+  "meme": "generic-m24",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Green Screen Beat the Koto Nai Cat Meme 猫ミーム素材.mp4": {
   "name": "Beat the Koto Naiで踊る猫",
@@ -268,7 +363,12 @@
   "q": "beat the koto nai cat",
   "must": [
    "koto"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  }
  },
  "memesstyle/Green Screen Beat the Koto Nai Dog Meme 猫ミーム素材 .mp4": {
   "name": "Beat the Koto Naiで踊る犬",
@@ -281,7 +381,12 @@
   "q": "beat the koto nai cat",
   "must": [
    "koto"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  }
  },
  "memesstyle/Green Screen Black Cat Zoning Out Meme 猫ミーム素材mp4.mp4": {
   "name": "放心する黒猫と猫",
@@ -291,7 +396,12 @@
    "shock"
   ],
   "note": "右の猫は元の映像で縦に切れている。切り口を画面の右端へ寄せる（place の align right）か、黒猫だけ見える大きさで",
-  "meme": "generic-m27"
+  "meme": "generic-m27",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Green Screen black face sheep (ovelha ) 猫ミーム素材.mp4": {
   "name": "顔の黒い羊",
@@ -301,7 +411,12 @@
    "misc"
   ],
   "note": "",
-  "meme": "generic-m28"
+  "meme": "generic-m28",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Green Screen Cat and Dog Meme 猫ミーム素材.mp4": {
   "name": "猫と犬",
@@ -310,7 +425,12 @@
    "talk"
   ],
   "note": "",
-  "meme": "generic-m29"
+  "meme": "generic-m29",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  }
  },
  "memesstyle/Green Screen Cat Fight Meme 猫ミーム素材.mp4": {
   "name": "けんかする2匹の猫",
@@ -323,7 +443,12 @@
   "q": "two cats fighting meme",
   "must": [
    "fight"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 3.0,
+   "what": "2匹がけんか（0.1〜2.6秒）。長く見せるなら ss 4.4・dur 4.2"
+  }
  },
  "memesstyle/Green Screen Cat Hits Another Cat Meme 猫ミーム素材.mp4": {
   "name": "猫をたたく猫",
@@ -332,7 +457,12 @@
    "anger"
   ],
   "note": "",
-  "meme": "generic-m31"
+  "meme": "generic-m31",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  }
  },
  "memesstyle/Green Screen Cat Rizz Meme 猫ミーム素材.mp4": {
   "name": "口説く猫（Rizz）",
@@ -345,7 +475,12 @@
   "q": "rizz cat meme",
   "must": [
    "rizz"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Green Screen Crunchy Cat Luna Meme 猫ミーム素材 .mp4": {
   "name": "カリカリを食べる猫（Luna）",
@@ -372,6 +507,11 @@
   ],
   "place": {
    "align": "right"
+  },
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
   }
  },
  "memesstyle/Green Screen Dog Staring at Computer Meme 猫ミーム素材.mp4": {
@@ -388,7 +528,12 @@
    "computer",
    "laptop",
    "pc"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  }
  },
  "memesstyle/Green Screen Dramatic Kitten Meme 猫ミーム素材 .mp4": {
   "name": "大げさな子猫",
@@ -398,7 +543,12 @@
    "shock"
   ],
   "note": "",
-  "meme": "generic-m36"
+  "meme": "generic-m36",
+  "show": {
+   "ss": 0.5,
+   "dur": 5.4,
+   "what": "大げさに嘆く（0.9秒・2.1〜3.7秒・4.4秒〜で声）"
+  }
  },
  "memesstyle/Green Screen Goat Talking to Clueless Huh Cat Meme 猫ミーム素材.mp4": {
   "name": "ヤギと「は？」の猫",
@@ -412,7 +562,12 @@
   "q": "huh cat meme",
   "must": [
    "huh"
-  ]
+  ],
+  "show": {
+   "ss": 0.2,
+   "dur": 5.0,
+   "what": "ヤギと猫の「は？」"
+  }
  },
  "memesstyle/Green Screen Laughing Dog Meme 猫ミーム素材 cat meme .mp4": {
   "name": "大笑いする犬（ジャックラッセル）",
@@ -426,7 +581,12 @@
   "q": "laughing dog meme",
   "must": [
    "laugh"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 4.8,
+   "what": "大笑い（0〜1.5秒・3.3〜4.6秒）"
+  }
  },
  "memesstyle/Green Screen Meowing Cat Meme 猫ミーム素材 cat meme .mp4": {
   "name": "鳴く猫",
@@ -436,7 +596,12 @@
    "talk"
   ],
   "note": "",
-  "meme": "generic-m39"
+  "meme": "generic-m39",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "鳴く（0.2〜1.3秒・2.1秒・4.4秒）"
+  }
  },
  "memesstyle/Green Screen Sad Black Dog Meme 猫ミーム素材 cat meme.mp4": {
   "name": "悲しい黒い犬",
@@ -449,7 +614,12 @@
   "q": "sad dog meme",
   "must": [
    "sad"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  }
  },
  "memesstyle/Green Screen Sleeping Cat Meme_猫ミーム素材 cat meme.mp4": {
   "name": "寝ている猫",
@@ -472,7 +642,12 @@
   "q": "oiiai cat",
   "must": [
    "oiia"
-  ]
+  ],
+  "show": {
+   "ss": 0.2,
+   "dur": 5.2,
+   "what": "回る（0.4〜2.0秒・3.2〜5.3秒）"
+  }
  },
  "memesstyle/Green Screen Talking Cat Meme_猫ミーム素材 cat meme .mp4": {
   "name": "しゃべる猫",
@@ -484,6 +659,11 @@
   "meme": "generic-m43",
   "place": {
    "align": "left"
+  },
+  "show": {
+   "ss": 0,
+   "dur": 3.8,
+   "what": "しゃべる（0.2〜3.4秒）。2回目は ss 5.2・dur 4.2"
   }
  },
  "memesstyle/Green Screen Talking Cats Meme _ 猫ミーム素材 cat meme I.mp4": {
@@ -493,7 +673,12 @@
    "talk"
   ],
   "note": "",
-  "meme": "generic-m44"
+  "meme": "generic-m44",
+  "show": {
+   "ss": 4.0,
+   "dur": 4.3,
+   "what": "2匹でしゃべる（4.3〜8.0秒）"
+  }
  },
  "memesstyle/Happy Happy Happy Cat Meme Green Screen 猫ミーム素材 cat meme.mp4": {
   "name": "ハッピーハッピーハッピー猫",
@@ -507,7 +692,12 @@
   "must": [
    "happy happy",
    "happyhappy"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Huh Cat Meme Green Screen 猫ミーム素材 cat meme.mp4": {
   "name": "「は？」の猫（Huh）",
@@ -520,7 +710,12 @@
   "q": "huh cat meme",
   "must": [
    "huh"
-  ]
+  ],
+  "show": {
+   "ss": 3.0,
+   "dur": 3.8,
+   "what": "「は？」（4.1秒＝場面の1.1秒目で鳴る）"
+  }
  },
  "memesstyle/Hungry Cat Green Screen 猫ミーム素材 cat meme .mp4": {
   "name": "おなかが空いて皿をたたく猫",
@@ -534,7 +729,12 @@
   "q": "hungry cat meme",
   "must": [
    "hungry"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 4.6,
+   "what": "おなかが空いて皿をたたく"
+  }
  },
  "memesstyle/I don't know anything 猫ミーム素材 cat meme .mp4": {
   "name": "何も知らない猫",
@@ -543,7 +743,12 @@
    "shock"
   ],
   "note": "とぼける",
-  "meme": "generic-m48"
+  "meme": "generic-m48",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Kitten Riding A Bike Cat Memes Green Screen Chroma Key Template 猫ミーム素材 cat meme .mp4": {
   "name": "自転車の子猫",
@@ -553,7 +758,12 @@
    "misc"
   ],
   "note": "",
-  "meme": "generic-m49"
+  "meme": "generic-m49",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Maxwell The Cat Dancing Green Screen 猫ミーム素材 cat meme .mp4": {
   "name": "踊るマックスウェル猫",
@@ -566,7 +776,12 @@
   "q": "maxwell cat",
   "must": [
    "maxwell"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Monkey Driving Golf Cart Meme (GREEN SCREEN) 猫ミーム素材 cat meme .mp4": {
   "name": "ゴルフカートを運転するサル",
@@ -576,7 +791,12 @@
    "misc"
   ],
   "note": "49秒・長い",
-  "meme": "generic-m51"
+  "meme": "generic-m51",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音あり"
+  }
  },
  "memesstyle/Pause-Button-Green-Screen.mp4": {
   "name": "一時停止ボタン",
@@ -585,7 +805,12 @@
    "misc"
   ],
   "note": "演出用",
-  "meme": "generic-m52"
+  "meme": "generic-m52",
+  "show": {
+   "ss": 0,
+   "dur": 3.0,
+   "what": "一時停止の演出"
+  }
  },
  "memesstyle/Pop Cat Green screen 猫ミーム素材 cat meme .mp4": {
   "name": "口を開けるポップキャット",
@@ -600,7 +825,12 @@
   "must": [
    "pop cat",
    "popcat"
-  ]
+  ],
+  "show": {
+   "ss": 0.3,
+   "dur": 4.2,
+   "what": "口を開ける・ポップ音が続く"
+  }
  },
  "memesstyle/REAL SHEEP GREEN SCREEN PART 2 -CHROMA KEY 猫ミーム素材 cat meme .mp4": {
   "name": "羊",
@@ -609,7 +839,12 @@
    "misc"
   ],
   "note": "",
-  "meme": "generic-m54"
+  "meme": "generic-m54",
+  "show": {
+   "ss": 0,
+   "dur": 4.0,
+   "what": "音なし。動きで見せる"
+  }
  },
  "memesstyle/Remembering old memories green screen 猫ミーム素材 cat meme .mp4": {
   "name": "思い出にひたる猫",
@@ -619,7 +854,12 @@
    "tired"
   ],
   "note": "",
-  "meme": "generic-m55"
+  "meme": "generic-m55",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/SHIVERING dog meme - Green Screen 猫ミーム素材 cat meme .mp4": {
   "name": "震える犬",
@@ -635,7 +875,12 @@
    "shiver",
    "shaking",
    "trembl"
-  ]
+  ],
+  "show": {
+   "ss": 0.3,
+   "dur": 4.6,
+   "what": "震える"
+  }
  },
  "memesstyle/Shooting Cat (Greenscreen) 猫ミーム素材 cat meme .mp4": {
   "name": "銃を撃つ猫",
@@ -665,6 +910,11 @@
   "meme": "generic-m59",
   "place": {
    "sim": 0.07
+  },
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
   }
  },
  "memesstyle/sleepy cat meme (green screen) 猫ミーム素材 cat meme .mp4": {
@@ -683,7 +933,12 @@
    "tired"
   ],
   "note": "",
-  "meme": "generic-m61"
+  "meme": "generic-m61",
+  "show": {
+   "ss": 0.3,
+   "dur": 5.0,
+   "what": "いびき"
+  }
  },
  "memesstyle/Swinging Cat.mp4": {
   "name": "揺れる猫",
@@ -692,7 +947,12 @@
    "joy"
   ],
   "note": "曲入りの可能性",
-  "meme": "generic-m62"
+  "meme": "generic-m62",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Talking Goat 2.0 Meme Green Screen Template 猫ミーム素材 cat meme .mp4": {
   "name": "しゃべるヤギ",
@@ -705,6 +965,11 @@
   "meme": "generic-m63",
   "place": {
    "until": 1.95
+  },
+  "show": {
+   "ss": 0,
+   "dur": 2.6,
+   "what": "しゃべる（until 1.95 で止まる。長く置かない）"
   }
  },
  "memesstyle/Teemo Space Groove Skin Material - Hit the spot .mp4": {
@@ -721,7 +986,12 @@
    "anger"
   ],
   "note": "不満・嫌悪",
-  "meme": "generic-m66"
+  "meme": "generic-m66",
+  "show": {
+   "ss": 2.0,
+   "dur": 4.0,
+   "what": "料理を見て嫌がる（4.8秒＝場面の2.8秒目）"
+  }
  },
  "memesstyle/thurston waffles green screen 猫ミーム素材 cat meme .mp4": {
   "name": "叫ぶ猫（Thurston Waffles）",
@@ -735,7 +1005,12 @@
   "must": [
    "thurston",
    "waffles"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 2.4,
+   "what": "叫ぶ（1.2〜2.1秒）。素材が2.4秒しかない"
+  }
  },
  "memesstyle/Two cats come face to face 猫ミーム素材 cat meme .mp4": {
   "name": "向き合う2匹の猫",
@@ -745,7 +1020,12 @@
    "anger"
   ],
   "note": "対立",
-  "meme": "generic-m68"
+  "meme": "generic-m68",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/Waving Cat.mp4": {
   "name": "手を振る猫2",
@@ -754,7 +1034,12 @@
    "joy"
   ],
   "note": "",
-  "meme": "generic-m69"
+  "meme": "generic-m69",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/wet cat staring at the camera meme 猫ミーム素材 cat meme .mp4": {
   "name": "ずぶ濡れで見つめる猫",
@@ -764,7 +1049,12 @@
    "sad"
   ],
   "note": "呆然",
-  "meme": "generic-m70"
+  "meme": "generic-m70",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/What happen cat green screen 猫ミーム素材 cat meme.mp4": {
   "name": "何が起きた？の猫",
@@ -773,7 +1063,12 @@
    "shock"
   ],
   "note": "",
-  "meme": "generic-m71"
+  "meme": "generic-m71",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "何が起きた？"
+  }
  },
  "memesstyle/【猫ミーム 素材集① 40選】 (Cat meme green screen)_JgX4UofTWuc.mp4": {
   "skip": "40選のまとめ動画（あとで切り分け）"
@@ -794,6 +1089,11 @@
    "sim": 0.24,
    "despill": 0,
    "erode": 2
+  },
+  "show": {
+   "ss": 0,
+   "dur": 5.4,
+   "what": "泣きながら歌う（0.2〜2.6秒・3.0〜5.4秒の2フレーズ）"
   }
  },
  "memesstyle/ホドモエシティ猫mp4.mp4": {
@@ -808,7 +1108,12 @@
   "must": [
    "driftveil",
    "ホドモエ"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/中国猫ミーム（男性バージョン) 洗操歌.mp4": {
   "name": "踊るハムスター（洗操歌）",
@@ -822,7 +1127,12 @@
   "must": [
    "hamster",
    "ハムスター"
-  ]
+  ],
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/前乗りバイク猫.mp4": {
   "name": "バイクの猫",
@@ -832,7 +1142,12 @@
    "joy"
   ],
   "note": "",
-  "meme": "generic-m76"
+  "meme": "generic-m76",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/嫌いな顔をする猫.mp4": {
   "name": "嫌な顔をする猫",
@@ -851,7 +1166,12 @@
    "tired"
   ],
   "note": "",
-  "meme": "generic-m78"
+  "meme": "generic-m78",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "曲・声が続く。どこを切っても良い"
+  }
  },
  "memesstyle/客服猫.mp4": {
   "name": "受付の猫（客服猫）",
@@ -865,7 +1185,12 @@
   "must": [
    "客服",
    "customer service"
-  ]
+  ],
+  "show": {
+   "ss": 0.9,
+   "dur": 2.8,
+   "what": "しゃべる（1.2〜3.3秒）。2回目は ss 6.6・3回目は ss 12.1"
+  }
  },
  "memesstyle/指着你的大笑猫.mp4": {
   "name": "指さして大笑いする猫",
@@ -889,7 +1214,12 @@
    "joy"
   ],
   "note": "",
-  "meme": "generic-m81"
+  "meme": "generic-m81",
+  "show": {
+   "ss": 0,
+   "dur": 4.6,
+   "what": "鍋をたたく（0.1〜2.4秒・4.2秒〜）"
+  }
  },
  "memesstyle/猫ミーム素材　叫ぶマーモット (Cat meme green screen).mp4": {
   "name": "叫ぶマーモット",
@@ -904,6 +1234,11 @@
   "must": [
    "marmot",
    "マーモット"
-  ]
+  ],
+  "show": {
+   "ss": 2.2,
+   "dur": 3.6,
+   "what": "叫ぶ（2.8〜5.3秒。画面では小さく立っているだけ）"
+  }
  }
 }

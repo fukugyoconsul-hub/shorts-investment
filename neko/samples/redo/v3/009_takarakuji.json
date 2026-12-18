@@ -1,0 +1,302 @@
+{
+ "id": "009_takarakuji",
+ "layout": "simple",
+ "format": "段階・時系列",
+ "genre": "お金",
+ "ending": "ループ",
+ "title": [
+  "年末ジャンボを買った",
+  "会社員の妄想と結末"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/monkeys-spinning-monkeys.mp3",
+  "credit": "Music: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "12/18 売り場",
+   "bg": "shopping_mall",
+   "dur": 4.8,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "1等当たったら\n会社辞める"
+    }
+   ]
+  },
+  {
+   "tag": "12/18 売り場",
+   "bg": "shopping_mall",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 0.9,
+     "h": 1050,
+     "label": "売り場の人"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "連番10枚\n3,000円です"
+    }
+   ]
+  },
+  {
+   "tag": "12/19 夜",
+   "bg": "home_desk_night",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m014",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "辞表の書き方\nググった"
+    }
+   ]
+  },
+  {
+   "tag": "12/24 妄想",
+   "bg": "izakaya",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m070",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "同僚に\n全員おごる"
+    }
+   ]
+  },
+  {
+   "tag": "12/25 妄想",
+   "bg": "living_room_day",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m071",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "親に家を\nプレゼント",
+     "pop": {
+      "text": "妄想MAX",
+      "color": "yellow"
+     }
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "12/27 出社",
+   "bg": "office_day",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m059",
+     "ss": 0,
+     "h": 1050,
+     "label": "上司"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "この資料\n今日中でね"
+    }
+   ]
+  },
+  {
+   "tag": "12/27 出社",
+   "bg": "office_day",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m005",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "（あと4日で\n辞める人の余裕）"
+    }
+   ]
+  },
+  {
+   "tag": "12/31 発表",
+   "bg": "living_room_day",
+   "dur": 4.4,
+   "actors": [
+    {
+     "id": "m053",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "当選番号の\nページを開く"
+    }
+   ]
+  },
+  {
+   "tag": "12/31 発表",
+   "bg": "living_room_day",
+   "dur": 3.8,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 3.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "…は？\n10枚中9枚はずれ"
+    }
+   ]
+  },
+  {
+   "tag": "12/31 発表",
+   "bg": "dark_room",
+   "dur": 5.4,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "当たったのは\n300円だけ",
+     "pop": {
+      "text": "−2,700円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "1/5 出社",
+   "bg": "office_day",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m052",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "辞表は\n引き出しの奥へ"
+    }
+   ]
+  },
+  {
+   "tag": "1/5 出社",
+   "bg": "office_day",
+   "dur": 4.4,
+   "actors": [
+    {
+     "id": "m056",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今年も会社に\n行く月曜"
+    }
+   ]
+  },
+  {
+   "tag": "12月 売り場",
+   "bg": "shopping_mall",
+   "dur": 4.8,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今年こそ\n当たる気がする"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "shopping_mall",
+  "actor": {
+   "id": "m043",
+   "ss": 1.5,
+   "h": 980
+  },
+  "top": [
+   "宝くじ1等で",
+   "会社を辞める？"
+  ],
+  "big": [
+   "10枚3,000円",
+   "発表の日は…"
+  ],
+  "bottom": "年末の妄想あるある"
+ },
+ "upload": {
+  "title": "年末ジャンボを買った会社員の妄想と結末 #猫ミーム",
+  "hook": "宝くじを買った12/18から発表の大晦日、そして来年の発売日まで。会社員の気持ちを猫ミームで。",
+  "tags": [
+   "宝くじ",
+   "年末ジャンボ",
+   "会社員",
+   "あるある",
+   "お金"
+  ],
+  "hashtags": [
+   "#宝くじ",
+   "#会社員",
+   "#お金"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-19 見本（v3・ゆとりのある構成）: 13場面・ミームの見せ場（show）を最後まで。最後は売り場に戻って1場面目につながるループ"
+ }
+}
