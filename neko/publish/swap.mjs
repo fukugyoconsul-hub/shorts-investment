@@ -24,7 +24,11 @@ const pushRepo = (msg, files) => {
 };
 
 let pub = readJson(PUBLISHED, {});
-const oldKey = Object.keys(pub).find((k) => k.startsWith(`${SID}@`) && pub[k].replaced);
+// 旧版の記録（${SID}@<旧ID>・replaced）のうち、いちばん新しいもの。同じ台本を2回以上差し替えると複数ある（2026-12-19）
+const latestReplaced = (p) => Object.keys(p).filter((k) => k.startsWith(`${SID}@`) && p[k].replaced)
+  .sort((x, y) => String(p[x].replacedAt ?? "").localeCompare(String(p[y].replacedAt ?? ""))).at(-1);
+// いま予約中の版（pub[SID]）があれば新しい差し替え。なければ、前回の差し替えが上げる前に止まったので続きから
+const oldKey = pub[SID] ? undefined : latestReplaced(pub);
 
 if (!oldKey) {
   // ---- 1. 古い動画の予約を外す（非公開のまま残す） ----
@@ -75,7 +79,7 @@ if (!oldKey) {
 
 // ---- 4. 新しい版を同じ日時に上げる（途中からのやり直しにも対応） ----
 pub = readJson(PUBLISHED, {});
-const key = Object.keys(pub).find((k) => k.startsWith(`${SID}@`) && pub[k].replaced);
+const key = latestReplaced(pub);
 const slot = pub[key].slot;
 const args = ["publish/publish.mjs", storyPath, ...(pub[SID] ? [] : ["--slot", slot])];
 const r = spawnSync("node", args, { stdio: "inherit", cwd: path.resolve(path.dirname(PUBLISHED), "..") });
