@@ -1,0 +1,305 @@
+{
+ "id": "011_fukumison",
+ "layout": "simple",
+ "format": "あるある",
+ "genre": "投資",
+ "ending": "ループ",
+ "title": [
+  "含み損の株アプリを",
+  "1日中見ちゃう会社員"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/wallpaper.mp3",
+  "credit": "Music: Wallpaper by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "7:05 通勤",
+   "bg": "train_crowded",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m053",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "証券アプリを\n開いてしまった",
+     "pop": {
+      "text": "−12万円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "7:06 通勤",
+   "bg": "train_crowded",
+   "dur": 4.4,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "昨日より\nさらに赤い"
+    }
+   ]
+  },
+  {
+   "tag": "9:30 会議",
+   "bg": "meeting_room",
+   "dur": 5.0,
+   "actors": [
+    {
+     "id": "m014",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "会議中も\n机の下で確認"
+    }
+   ]
+  },
+  {
+   "tag": "9:31 会議",
+   "bg": "meeting_room",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m059",
+     "ss": 0,
+     "h": 1050,
+     "label": "上司"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ん？\n何見てるの？"
+    }
+   ]
+  },
+  {
+   "tag": "9:31 会議",
+   "bg": "meeting_room",
+   "dur": 5.0,
+   "actors": [
+    {
+     "id": "m033",
+     "ss": 0.2,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "いや…\nメールです"
+    }
+   ]
+  },
+  {
+   "tag": "12:10 昼休み",
+   "bg": "konbini",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m044",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "昼ご飯より\n先に確認"
+    }
+   ]
+  },
+  {
+   "tag": "14:00 午後",
+   "bg": "office_day",
+   "dur": 5.0,
+   "burst": "yellow",
+   "actors": [
+    {
+     "id": "m002",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "戻ってきた！\nやっぱ俺の目は…",
+     "pop": {
+      "text": "+3万円",
+      "color": "green"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "14:05 午後",
+   "bg": "office_day",
+   "dur": 5.0,
+   "actors": [
+    {
+     "id": "m070",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "このまま\n全部戻れ…！"
+    }
+   ]
+  },
+  {
+   "tag": "15:00 終値",
+   "bg": "office_day",
+   "dur": 3.8,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 3.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "…は？\nまた下落",
+     "pop": {
+      "text": "−6万円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "19:30 帰宅",
+   "bg": "home_desk_night",
+   "dur": 5.4,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "見なければ\nいいのは分かってる"
+    }
+   ]
+  },
+  {
+   "tag": "22:40 布団の中",
+   "bg": "bed_night",
+   "dur": 4.2,
+   "actors": [
+    {
+     "id": "m001",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "SNSの人\nみんな勝ってる"
+    }
+   ]
+  },
+  {
+   "tag": "23:50 布団の中",
+   "bg": "bed_night",
+   "dur": 4.4,
+   "actors": [
+    {
+     "id": "m056",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "もう寝る\n（明日は見ない）"
+    }
+   ]
+  },
+  {
+   "tag": "翌朝 7:04",
+   "bg": "train_crowded",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m005",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今日こそ\n絶対に見ない"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "trading_desk",
+  "actor": {
+   "id": "m066",
+   "ss": 1.0,
+   "h": 980
+  },
+  "top": [
+   "含み損の株を",
+   "1日中チェック"
+  ],
+  "big": [
+   "−12万円",
+   "朝7:05…"
+  ],
+  "bottom": "投資あるある"
+ },
+ "upload": {
+  "title": "含み損の株アプリを1日中見ちゃう会社員のリアル #猫ミーム",
+  "hook": "朝の通勤から夜の布団の中まで、つい証券アプリを開いてしまう会社員の1日を猫ミームで。",
+  "tags": [
+   "投資",
+   "含み損",
+   "会社員",
+   "あるある",
+   "株"
+  ],
+  "hashtags": [
+   "#投資",
+   "#会社員",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-19 採点9/10（4: あるある8/13場面は具体、他は気持ちの場面）。snap・scenes・サムネ確認: 重なり・はみ出し・黒コマ・緑残りなし、オチ非表示"
+ }
+}
