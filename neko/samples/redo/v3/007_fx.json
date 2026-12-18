@@ -1,0 +1,329 @@
+{
+ "id": "007_fx",
+ "layout": "simple",
+ "format": "段階・時系列",
+ "genre": "FX",
+ "ending": "ループ",
+ "title": [
+  "FX初心者の1か月",
+  "口座残高のリアル"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/level-up.mp3",
+  "credit": "Music: Level Up by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "1日目",
+   "bg": "home_desk_night",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m071",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "FX口座ひらいた！\n10万円入金"
+    }
+   ]
+  },
+  {
+   "tag": "2日目",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m014",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "なんとなく\n「買い」ボタン"
+    }
+   ]
+  },
+  {
+   "tag": "3日目",
+   "bg": "trading_desk",
+   "dur": 4.8,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "初めての\n利益確定！",
+     "pop": {
+      "text": "+12,000円",
+      "color": "green"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "10日目",
+   "bg": "trading_desk",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m002",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "もう会社\n辞めよっかな〜",
+     "pop": {
+      "text": "+38,000円",
+      "color": "green"
+     }
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "12日目",
+   "bg": "izakaya",
+   "dur": 3.8,
+   "actors": [
+    {
+     "id": "m039",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "友達に\n投資を語り出す"
+    }
+   ]
+  },
+  {
+   "tag": "15日目",
+   "bg": "trading_desk",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m005",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "取引の量を\n一気に3倍に"
+    }
+   ]
+  },
+  {
+   "tag": "20日目",
+   "bg": "trading_desk",
+   "dur": 3.8,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 3.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "は？\nなんで戻らないの",
+     "pop": {
+      "text": "−52,000円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "20日目",
+   "bg": "dark_room",
+   "dur": 4.4,
+   "actors": [
+    {
+     "id": "m053",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "含み損を\n見ないフリ"
+    }
+   ]
+  },
+  {
+   "tag": "25日目",
+   "bg": "dark_room",
+   "dur": 2.6,
+   "actors": [
+    {
+     "id": "m066",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "追加で入れれば\n戻るはず！！"
+    }
+   ]
+  },
+  {
+   "tag": "30日目",
+   "bg": "dark_room",
+   "dur": 5.4,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ロスカット\nされました…",
+     "pop": {
+      "text": "残高0円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "31日目",
+   "bg": "office_day",
+   "dur": 4.2,
+   "actors": [
+    {
+     "id": "m067",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "何事もなかった\n顔で出社"
+    }
+   ]
+  },
+  {
+   "tag": "31日目",
+   "bg": "office_day",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m059",
+     "ss": 0,
+     "h": 1050,
+     "label": "上司"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "最近\n元気ないね？"
+    }
+   ]
+  },
+  {
+   "tag": "31日目",
+   "bg": "office_day",
+   "dur": 4.0,
+   "actors": [
+    {
+     "id": "m030",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "いえ！\n元気です！"
+    }
+   ]
+  },
+  {
+   "tag": "給料日",
+   "bg": "atm",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m071",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今度こそ\n本気出す",
+     "pop": {
+      "text": "+10万円 入金",
+      "color": "green"
+     }
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "trading_desk",
+  "actor": {
+   "id": "m002",
+   "ss": 1.0,
+   "h": 980
+  },
+  "top": [
+   "FX初心者の1か月",
+   "口座残高のリアル"
+  ],
+  "from": "100,000円",
+  "to": "？？？円",
+  "bottom": "10日目に調子に乗った"
+ },
+ "upload": {
+  "title": "FX初心者の1か月、口座残高のリアル #猫ミーム",
+  "hook": "初勝利で調子に乗って…FX初心者の1か月の気持ちと残高を猫ミームで。",
+  "tags": [
+   "FX",
+   "初心者",
+   "ロスカット",
+   "投資",
+   "あるある"
+  ],
+  "hashtags": [
+   "#FX",
+   "#投資",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-19 採点9/10（10: 用語はロスカットだけ）。ゆとりのある構成（v3）: 14場面・ミームの見せ場（show）を最後まで。最後は1日目と同じバイクの猫で入金に戻るループ"
+ }
+}

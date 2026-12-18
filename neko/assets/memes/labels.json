@@ -438,7 +438,7 @@
   "emotions": [
    "anger"
   ],
-  "note": "",
+  "note": "2匹が素材の中で小さく、右の猫は縦に切れている。画面では小さく映るので、けんか・対立は m061（向き合う2匹）を（2026-12-19）",
   "meme": "cat-fight",
   "q": "two cats fighting meme",
   "must": [
@@ -545,9 +545,9 @@
   "note": "",
   "meme": "generic-m36",
   "show": {
-   "ss": 0.5,
-   "dur": 5.4,
-   "what": "大げさに嘆く（0.9秒・2.1〜3.7秒・4.4秒〜で声）"
+   "ss": 0.8,
+   "dur": 5.1,
+   "what": "大げさに嘆く（0.9秒・2.1〜3.7秒・4.4秒〜で声）。ss 0.5 だと頭に0.4秒の無音"
   }
  },
  "memesstyle/Green Screen Goat Talking to Clueless Huh Cat Meme 猫ミーム素材.mp4": {
@@ -637,7 +637,7 @@
    "joy",
    "shock"
   ],
-  "note": "曲入りの可能性",
+  "note": "曲入りの可能性／回る途中のコマはぶれて黒い塊に見える（2026-12-19 005 の1場面目）。1場面目・サムネイルには使わない",
   "meme": "oiiai-cat",
   "q": "oiiai cat",
   "must": [
@@ -672,7 +672,7 @@
   "emotions": [
    "talk"
   ],
-  "note": "",
+  "note": "2匹が素材の左右の端にいて、切り抜くと横に広く小さく映る（2026-12-19）",
   "meme": "generic-m44",
   "show": {
    "ss": 4.0,
