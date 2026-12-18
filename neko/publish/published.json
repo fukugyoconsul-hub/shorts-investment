@@ -298,32 +298,6 @@
     "deleted": true,
     "deletedAt": "2026-12-18T18:48:57.493Z"
   },
-  "009_takarakuji": {
-    "videoId": "pl5l-VzTSX8",
-    "publishAt": "2026-12-20T23:00:00.000Z",
-    "title": "年末ジャンボを買った会社員の妄想と結末 #猫ミーム",
-    "format": "段階・時系列",
-    "genre": "お金",
-    "memes": [
-      "m034",
-      "m074",
-      "m014",
-      "m070",
-      "m071",
-      "m059",
-      "m005",
-      "m053",
-      "m043",
-      "m068",
-      "m052",
-      "m056"
-    ],
-    "uploadedAt": "2026-12-18T17:24:30.787Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true,
-    "swapOf": "_LkAIDwDEKk"
-  },
   "010_waribkan@FxmF5j8hwFo": {
     "videoId": "FxmF5j8hwFo",
     "publishAt": "2026-12-21T07:00:00.000Z",
@@ -739,6 +713,38 @@
       "m030"
     ],
     "uploadedAt": "2026-12-18T19:12:54.741Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "swapOf": "wiBX7rgMgHU"
+  },
+  "009_takarakuji@pl5l-VzTSX8": {
+    "videoId": "pl5l-VzTSX8",
+    "publishAt": "2026-12-20T23:00:00.000Z",
+    "title": "年末ジャンボを買った会社員の妄想と結末 #猫ミーム",
+    "format": "段階・時系列",
+    "genre": "お金",
+    "memes": [
+      "m034",
+      "m074",
+      "m014",
+      "m070",
+      "m071",
+      "m059",
+      "m005",
+      "m053",
+      "m043",
+      "m068",
+      "m052",
+      "m056"
+    ],
+    "uploadedAt": "2026-12-18T17:24:30.787Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "swapOf": "_LkAIDwDEKk",
+    "replaced": true,
+    "replacedAt": "2026-12-18T19:16:16.197Z",
+    "slot": "2026-12-20T23:00:00.000Z"
   }
 }
