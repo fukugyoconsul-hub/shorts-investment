@@ -867,5 +867,25 @@
     "repo": true,
     "sheet": true,
     "swapOf": "_Z7jWYanNuA"
+  },
+  "012_nitaku2": {
+    "videoId": "elJUoGg6wyQ",
+    "publishAt": "2026-12-22T07:00:00.000Z",
+    "title": "【第2弾】今すぐ100万円か、5年後に120万円か。待った僕の結末 #猫ミーム",
+    "format": "二択の心理実験",
+    "genre": "投資",
+    "memes": [
+      "m074",
+      "m005",
+      "m039",
+      "m040",
+      "m043",
+      "m034",
+      "m002",
+      "m050",
+      "m068"
+    ],
+    "uploadedAt": "2026-12-19T04:24:41.778Z",
+    "thumb": true
   }
 }
