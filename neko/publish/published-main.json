@@ -213,6 +213,9 @@
       "m014"
     ],
     "uploadedAt": "2026-12-19T18:11:47.031Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約"
   }
 }
