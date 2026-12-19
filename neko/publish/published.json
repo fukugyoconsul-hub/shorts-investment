@@ -861,6 +861,9 @@
       "m052"
     ],
     "uploadedAt": "2026-12-19T04:08:55.548Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "swapOf": "_Z7jWYanNuA"
   }
 }
