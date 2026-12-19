@@ -105,6 +105,9 @@
       "m063"
     ],
     "uploadedAt": "2026-12-19T17:26:45.781Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約"
   }
 }
