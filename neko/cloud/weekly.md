@@ -24,3 +24,12 @@
 - リポジトリ直下の client_secret.json・youtube-token.json・service-account.json の中身を表示・コピー・書き写し・コミットしない。このリポジトリは公開されている
 - YouTube API は1回で約2,500ユニットまで（1日の上限は1万）。trend_research.py と meme_freshness.py 以外で search を大量に呼ばない
 - 悲しい出来事（動物の死など）で広まったミームは、お金の笑いには使わない扱いにして報告に書く
+
+追加の指示（2026-12-20 ユーザー。上より優先）
+- 投稿先はメインチャンネル（毎日12:00）。research/STORY_GUIDE.md の最初の節のルールを、リサーチの結論にも反映する
+- 伸びている最新の動物ミームショートを調べ、フォーマット・レイアウト・サムネイル・タイトルの傾向を report.md にまとめ、効きそうな変更を STORY_GUIDE.md・formats.md に書き足す（SEOのPDCA。performance.md の自分の数字と比べ、何を変えて何が伸びたかを残す）
+- ユーザーが送った素材（自分でもリサーチすること。ユーザーの言葉「どの部分でどの尺を使うべきなのかは、参考用の動画やリサーチした動画を参考にしてください」）:
+  - https://neko-meme-site.vercel.app/sozai-list と /p/2・/p/3・/p/4（配布サイト。まだ assets/memes に無い素材を取り込む）
+  - https://www.tiktok.com/@greenscreenmemes.com/video/7382981766878989610 、https://www.youtube.com/watch?v=BFMLLVVHRiw 、https://www.youtube.com/watch?v=qRaFnb2jaXY （ページの文字情報でミームの名前を調べるだけ。動画はダウンロードしない。同じミームを配布しているサイト（greenscreenmemes.com など）から入手する）
+- 素材はなるべく高画質なものを選ぶ（短い辺720px以上を目安）。labels.json の各素材に入手元のURLと解像度を書く。低画質の素材は、高画質版が見つかったら差し替える
+- 各ミームの見せ場（catalog.json の show の ss・dur）は、参考動画やリサーチした動画での使われ方に合わせて決める。細切れにしない
