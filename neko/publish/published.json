@@ -648,7 +648,10 @@
     "thumb": true,
     "repo": true,
     "sheet": true,
-    "swapOf": "wiBX7rgMgHU"
+    "swapOf": "wiBX7rgMgHU",
+    "unscheduled": true,
+    "unscheduledAt": "2026-12-19T16:35:10.867Z",
+    "note": "TACグループの猫ミームはメインチャンネルへ移す（2026-12-20）"
   },
   "009_takarakuji@pl5l-VzTSX8": {
     "videoId": "pl5l-VzTSX8",
@@ -705,7 +708,10 @@
     "thumb": true,
     "repo": true,
     "sheet": true,
-    "swapOf": "pl5l-VzTSX8"
+    "swapOf": "pl5l-VzTSX8",
+    "unscheduled": true,
+    "unscheduledAt": "2026-12-19T16:35:15.063Z",
+    "note": "TACグループの猫ミームはメインチャンネルへ移す（2026-12-20）"
   },
   "010_waribkan@JLSrNEROR_Q": {
     "videoId": "JLSrNEROR_Q",
@@ -762,7 +768,10 @@
     "thumb": true,
     "repo": true,
     "sheet": true,
-    "swapOf": "JLSrNEROR_Q"
+    "swapOf": "JLSrNEROR_Q",
+    "unscheduled": true,
+    "unscheduledAt": "2026-12-19T16:35:19.246Z",
+    "note": "TACグループの猫ミームはメインチャンネルへ移す（2026-12-20）"
   },
   "011_fukumison": {
     "videoId": "ajs7g8QRnM8",
@@ -788,7 +797,10 @@
     "uploadedAt": "2026-12-18T23:26:04.942Z",
     "thumb": true,
     "repo": true,
-    "sheet": true
+    "sheet": true,
+    "unscheduled": true,
+    "unscheduledAt": "2026-12-19T16:35:23.426Z",
+    "note": "TACグループの猫ミームはメインチャンネルへ移す（2026-12-20）"
   },
   "006_nitaku@_Z7jWYanNuA": {
     "videoId": "_Z7jWYanNuA",
@@ -861,7 +873,10 @@
     "uploadedAt": "2026-12-19T04:24:41.778Z",
     "thumb": true,
     "repo": true,
-    "sheet": true
+    "sheet": true,
+    "unscheduled": true,
+    "unscheduledAt": "2026-12-19T16:35:27.585Z",
+    "note": "TACグループの猫ミームはメインチャンネルへ移す（2026-12-20）"
   },
   "013_nitaku3": {
     "videoId": "gvHgphZ0otg",
@@ -886,7 +901,10 @@
     "uploadedAt": "2026-12-19T04:27:06.529Z",
     "thumb": true,
     "repo": true,
-    "sheet": true
+    "sheet": true,
+    "unscheduled": true,
+    "unscheduledAt": "2026-12-19T16:35:31.757Z",
+    "note": "TACグループの猫ミームはメインチャンネルへ移す（2026-12-20）"
   },
   "007_fx@g0nPnYq1hC4": {
     "videoId": "g0nPnYq1hC4",
@@ -946,6 +964,9 @@
     "thumb": true,
     "repo": true,
     "sheet": true,
-    "swapOf": "g0nPnYq1hC4"
+    "swapOf": "g0nPnYq1hC4",
+    "unscheduled": true,
+    "unscheduledAt": "2026-12-19T16:35:06.696Z",
+    "note": "TACグループの猫ミームはメインチャンネルへ移す（2026-12-20）"
   }
 }
