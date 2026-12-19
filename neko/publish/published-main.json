@@ -78,6 +78,33 @@
       "m002"
     ],
     "uploadedAt": "2026-12-19T17:21:01.649Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約"
+  },
+  "016_waribkan": {
+    "videoId": "lQXXDcQDlXw",
+    "publishAt": "2026-12-23T03:00:00.000Z",
+    "title": "デート代の割り勘、半年後に差額を見たら… #猫ミーム",
+    "format": "段階・時系列",
+    "genre": "男女・年齢別",
+    "memes": [
+      "m050",
+      "m074",
+      "m067",
+      "m032",
+      "m002",
+      "m068",
+      "m071",
+      "m034",
+      "m031",
+      "m043",
+      "m036",
+      "m062",
+      "m063"
+    ],
+    "uploadedAt": "2026-12-19T17:26:45.781Z",
     "thumb": true
   }
 }

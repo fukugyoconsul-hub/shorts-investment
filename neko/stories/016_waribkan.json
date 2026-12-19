@@ -1,0 +1,332 @@
+{
+ "id": "016_waribkan",
+ "layout": "simple",
+ "format": "段階・時系列",
+ "genre": "男女・年齢別",
+ "ending": "オチ",
+ "title": [
+  "デート代の割り勘",
+  "男と女の本音"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/wallpaper.mp3",
+  "credit": "Music: Wallpaper by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "20:40 お会計",
+   "bg": "izakaya",
+   "dur": 4.2,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 0.3,
+     "h": 1050,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "7,400円…\n高くない？",
+     "pop": {
+      "text": "7,400円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "20:40 お会計",
+   "bg": "izakaya",
+   "dur": 3.0,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 0.9,
+     "h": 1050,
+     "label": "店員"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "お会計は\nご一緒で？"
+    }
+   ]
+  },
+  {
+   "tag": "20:40 お会計",
+   "bg": "izakaya",
+   "dur": 4.2,
+   "actors": [
+    {
+     "id": "m067",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "（財布出すべき？\n待つべき？）"
+    }
+   ]
+  },
+  {
+   "tag": "20:40 お会計",
+   "bg": "izakaya",
+   "dur": 5.1,
+   "actors": [
+    {
+     "id": "m032",
+     "ss": 0.8,
+     "h": 1050,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "（割り勘って\n言い出しにくい）"
+    }
+   ]
+  },
+  {
+   "tag": "20:42 レジ前",
+   "bg": "izakaya",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m002",
+     "ss": 0.3,
+     "h": 1050,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ここは僕が\n出すよ！"
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "帰り道 21:10",
+   "bg": "city_street",
+   "dur": 5.4,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "財布に残り\n1,200円",
+     "pop": {
+      "text": "−7,400円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "帰り道 21:10",
+   "bg": "city_street",
+   "dur": 4.4,
+   "actors": [
+    {
+     "id": "m071",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "次は私が\nカフェ出すね！"
+    }
+   ]
+  },
+  {
+   "tag": "翌週 カフェ",
+   "bg": "cafe",
+   "dur": 4.8,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "約束どおり\n私が出すね！",
+     "pop": {
+      "text": "−980円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "半年後 家計簿",
+   "bg": "home_desk_day",
+   "dur": 4.0,
+   "actors": [
+    {
+     "id": "m031",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "半年のデート代\n僕は9万円"
+    }
+   ]
+  },
+  {
+   "tag": "半年後 家計簿",
+   "bg": "home_desk_day",
+   "dur": 3.8,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 3.0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "えっ 私は\n3万円だよ？",
+     "pop": {
+      "text": "差6万円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "半年後 家計簿",
+   "bg": "home_desk_day",
+   "dur": 4.0,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "…ごめん\n全然気づかなかった"
+    }
+   ]
+  },
+  {
+   "tag": "今夜 20:38",
+   "bg": "izakaya",
+   "dur": 4.4,
+   "actors": [
+    {
+     "id": "m062",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼女",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "じゃあ今日は\n私がおごる！"
+    }
+   ]
+  },
+  {
+   "tag": "今夜 20:38",
+   "bg": "izakaya",
+   "dur": 5.2,
+   "actors": [
+    {
+     "id": "m063",
+     "ss": 0,
+     "h": 1050,
+     "label": "彼",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "（それはそれで\n言い出しにくい…）"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "izakaya",
+  "actor": {
+   "id": "m050",
+   "ss": 1.0,
+   "h": 980
+  },
+  "top": [
+   "デート代の",
+   "割り勘の本音"
+  ],
+  "big": [
+   "7,400円",
+   "誰が払う？"
+  ],
+  "bottom": "半年後の差額は…"
+ },
+ "upload": {
+  "title": "デート代の割り勘、半年後に差額を見たら… #猫ミーム",
+  "hook": "居酒屋7,400円のお会計から始まる、デート代あるある。",
+  "tags": [
+   "デート",
+   "割り勘",
+   "お金",
+   "あるある"
+  ],
+  "hashtags": [
+   "#デート",
+   "#割り勘",
+   "#お金"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-20 採点8/10（4: あるある・金額は大半の場面）。メインのリメイク。同じミームの重複なし（m032の2回使いを解消）。snap・scenes・サムネ確認: 重なり・はみ出し・緑残りなし、オチ非表示"
+ }
+}
