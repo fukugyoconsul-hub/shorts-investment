@@ -163,5 +163,29 @@
     "repo": true,
     "sheet": true,
     "sheetStatus": "公開予約"
+  },
+  "019_xmas_bocchi": {
+    "videoId": "QR-LrC3zhWw",
+    "publishAt": "2026-12-24T03:00:00.000Z",
+    "title": "クリスマスなのにFXをするぼっちトレーダーの生き様 #猫ミーム",
+    "format": "1日の流れ",
+    "genre": "FX",
+    "memes": [
+      "m067",
+      "m014",
+      "m030",
+      "m031",
+      "m032",
+      "m016",
+      "m052",
+      "m038",
+      "m042",
+      "m043",
+      "m068",
+      "m039",
+      "m005"
+    ],
+    "uploadedAt": "2026-12-19T18:08:24.117Z",
+    "thumb": true
   }
 }
