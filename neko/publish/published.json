@@ -593,33 +593,6 @@
     "deleted": true,
     "deletedAt": "2026-12-18T19:21:22.025Z"
   },
-  "007_fx": {
-    "videoId": "g0nPnYq1hC4",
-    "publishAt": "2026-12-19T23:00:00.000Z",
-    "title": "FX初心者の1か月、口座残高のリアル #猫ミーム",
-    "format": "段階・時系列",
-    "genre": "FX",
-    "memes": [
-      "m071",
-      "m014",
-      "m034",
-      "m002",
-      "m039",
-      "m005",
-      "m043",
-      "m053",
-      "m066",
-      "m068",
-      "m067",
-      "m059",
-      "m030"
-    ],
-    "uploadedAt": "2026-12-18T19:09:22.707Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true,
-    "swapOf": "J66eMkDVnqg"
-  },
   "008_yukyu@wiBX7rgMgHU": {
     "videoId": "wiBX7rgMgHU",
     "publishAt": "2026-12-20T07:00:00.000Z",
@@ -914,5 +887,35 @@
     "thumb": true,
     "repo": true,
     "sheet": true
+  },
+  "007_fx@g0nPnYq1hC4": {
+    "videoId": "g0nPnYq1hC4",
+    "publishAt": "2026-12-19T23:00:00.000Z",
+    "title": "FX初心者の1か月、口座残高のリアル #猫ミーム",
+    "format": "段階・時系列",
+    "genre": "FX",
+    "memes": [
+      "m071",
+      "m014",
+      "m034",
+      "m002",
+      "m039",
+      "m005",
+      "m043",
+      "m053",
+      "m066",
+      "m068",
+      "m067",
+      "m059",
+      "m030"
+    ],
+    "uploadedAt": "2026-12-18T19:09:22.707Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "swapOf": "J66eMkDVnqg",
+    "replaced": true,
+    "replacedAt": "2026-12-19T04:31:36.579Z",
+    "slot": "2026-12-19T23:00:00.000Z"
   }
 }
