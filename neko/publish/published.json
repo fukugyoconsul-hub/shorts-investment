@@ -561,29 +561,6 @@
     "deleted": true,
     "deletedAt": "2026-12-18T19:21:22.025Z"
   },
-  "006_nitaku": {
-    "videoId": "_Z7jWYanNuA",
-    "publishAt": "2026-12-19T07:00:00.000Z",
-    "title": "今すぐ1万円か、1年後に1万2千円か。あなたならどっち？ #猫ミーム",
-    "format": "二択の心理実験",
-    "genre": "お金",
-    "memes": [
-      "m074",
-      "m043",
-      "m044",
-      "m005",
-      "m016",
-      "m061",
-      "m068",
-      "m002",
-      "m052"
-    ],
-    "uploadedAt": "2026-12-18T19:05:42.399Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true,
-    "swapOf": "Ue2yR7jOSLM"
-  },
   "007_fx@J66eMkDVnqg": {
     "videoId": "J66eMkDVnqg",
     "publishAt": "2026-12-19T23:00:00.000Z",
@@ -839,5 +816,31 @@
     "thumb": true,
     "repo": true,
     "sheet": true
+  },
+  "006_nitaku@_Z7jWYanNuA": {
+    "videoId": "_Z7jWYanNuA",
+    "publishAt": "2026-12-19T07:00:00.000Z",
+    "title": "今すぐ1万円か、1年後に1万2千円か。あなたならどっち？ #猫ミーム",
+    "format": "二択の心理実験",
+    "genre": "お金",
+    "memes": [
+      "m074",
+      "m043",
+      "m044",
+      "m005",
+      "m016",
+      "m061",
+      "m068",
+      "m002",
+      "m052"
+    ],
+    "uploadedAt": "2026-12-18T19:05:42.399Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "swapOf": "Ue2yR7jOSLM",
+    "replaced": true,
+    "replacedAt": "2026-12-19T04:08:51.051Z",
+    "slot": "2026-12-19T07:00:00.000Z"
   }
 }
