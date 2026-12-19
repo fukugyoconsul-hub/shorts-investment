@@ -69,7 +69,7 @@ def loudness(args):
 # ---------- ミームの緑と写っている範囲を測る ----------
 import time; RUN_STAMP = time.strftime("%Y%m%d_%H%M%S")
 PROBE_N = 0  # 確認用のコマは毎回別の名前で書く（同じ名前だと、書けなかったときに前のコマを読んでしまう）
-def analyze(file, ss, dur):
+def analyze(file, ss, dur, region=None):
     src = str(ROOT / "assets/memes/raw" / file)
     clip = float(subprocess.run([FFPROBE, "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src], capture_output=True, text=True).stdout.strip() or 0)
     span = max(min(ss + dur, clip - 0.1) - ss - 0.05, 0.1)  # 素材の長さを超えて測らない（超えると前のコマを読んでしまう）
@@ -89,6 +89,8 @@ def analyze(file, ss, dur):
         gr = (f[:, :, 1] > f[:, :, 0] + 40) & (f[:, :, 1] > f[:, :, 2] + 25)
         dark = f.sum(axis=2) < 40  # 素材の頭の黒いコマ
         fg |= (d > 120) & ~gr & ~dark
+    if region:  # 素材の横の一部だけ使う（[左の割合, 右の割合]）。2匹が両端にいる素材から1匹だけ切り出す（しゃべる2匹の猫 m040 の右＝会話の相手。2026-12-19）
+        fg[:, :int(region[0] * w)] = False; fg[:, int(region[1] * w):] = False
     rows = np.where(fg.sum(axis=1) > w * 0.01)[0]; cols = np.where(fg.sum(axis=0) > h * 0.01)[0]
     if len(rows) == 0: rows, cols = np.arange(h), np.arange(w)
     m = 24
@@ -267,7 +269,7 @@ for bi, beat in enumerate(story["beats"], 1):
         at = a.get("at", 0.0); need = dur - at
         # until: 素材のこの秒から先は切れ端が映るので、その手前のコマで止める（上司のヤギ m059 は2.0秒から左に体の切れ端。2026-12-18）
         vneed = min(need, max(a["until"] - a.get("ss", 0), 0.3)) if a.get("until") else need
-        info = analyze(a["file"], a.get("ss", 0), vneed)
+        info = analyze(a["file"], a.get("ss", 0), vneed, a.get("region"))
         bx, by, bw, bh = info["box"]
         maxw = a.get("maxw", 1040)
         if LAYOUT == "simple" and a.pop("behind_bubble", None):  # 頭が上で平らに切れている素材。simple には隠す吹き出しがないので使えない
@@ -346,7 +348,8 @@ for bi, beat in enumerate(story["beats"], 1):
     amix = []
     for i, (a, p) in enumerate(placed, 1):
         seg_args = ["-ss", f"{a.get('ss', 0)}", "-t", f"{dur - a.get('at', 0):.3f}", "-i", str(ROOT / "assets/memes/raw" / a["file"])]
-        L = loudness(seg_args); g = (a.get("lufs", -16) - L) if L is not None and L > -60 else 0
+        L = None if a.get("mute") else loudness(seg_args); g = (a.get("lufs", -16) - L) if L is not None and L > -60 else 0
+        if a.get("mute"): g = -120  # 音を消す（2匹を同時に出し、聞き手の側は黙らせる。2026-12-19）
         ms = int(a.get("at", 0) * 1000)
         fc.append(f"[{i}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,volume={g:.2f}dB,adelay={ms}|{ms},apad,atrim=0:{dur}[aa{i}]"); amix.append(f"[aa{i}]")
     if amix:

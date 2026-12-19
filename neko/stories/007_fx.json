@@ -105,7 +105,22 @@
     {
      "id": "m039",
      "ss": 0,
-     "h": 1050
+     "h": 980,
+     "maxw": 560
+    },
+    {
+     "id": "m040",
+     "region": [
+      0.55,
+      1.0
+     ],
+     "align": "right",
+     "ss": 4.5,
+     "h": 980,
+     "label": "友達",
+     "label_color": "blue",
+     "maxw": 560,
+     "mute": true
     }
    ],
    "phases": [

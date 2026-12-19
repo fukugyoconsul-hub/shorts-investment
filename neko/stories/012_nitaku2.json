@@ -1,0 +1,376 @@
+{
+ "id": "012_nitaku2",
+ "layout": "simple",
+ "format": "二択の心理実験",
+ "genre": "投資",
+ "ending": "オチ",
+ "title": [
+  "お金の心理実験",
+  "第2弾"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/deliberate-thought.mp3",
+  "credit": "Music: Deliberate Thought by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "第2弾",
+   "bg": "classroom",
+   "dur": 3.4,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 0.9,
+     "h": 1000,
+     "label": "出題者"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今度は金額を\n上げてみました"
+    }
+   ],
+   "band": [
+    "A：今すぐ100万円",
+    "B：5年後に120万円"
+   ]
+  },
+  {
+   "tag": "第2弾",
+   "bg": "classroom",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m005",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "前回で学んだ\n現在バイアス！"
+    }
+   ]
+  },
+  {
+   "tag": "第2弾",
+   "bg": "classroom",
+   "dur": 3.8,
+   "actors": [
+    {
+     "id": "m039",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "だから僕は\n待ってBにする"
+    }
+   ]
+  },
+  {
+   "tag": "第2弾",
+   "bg": "classroom",
+   "dur": 3.3,
+   "actors": [
+    {
+     "id": "m040",
+     "region": [
+      0.55,
+      1.0
+     ],
+     "align": "right",
+     "ss": 8.3,
+     "h": 1000,
+     "label": "友達",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "俺はAで\n今すぐもらう"
+    }
+   ]
+  },
+  {
+   "tag": "第2弾",
+   "bg": "classroom",
+   "dur": 3.8,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 3.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "え、20万円も\n損するのに？"
+    }
+   ]
+  },
+  {
+   "tag": "第2弾",
+   "bg": "classroom",
+   "dur": 3.3,
+   "actors": [
+    {
+     "id": "m039",
+     "ss": 3.5,
+     "h": 980,
+     "maxw": 560,
+     "mute": true
+    },
+    {
+     "id": "m040",
+     "region": [
+      0.55,
+      1.0
+     ],
+     "align": "right",
+     "ss": 8.3,
+     "h": 980,
+     "label": "友達",
+     "label_color": "blue",
+     "maxw": 560
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "全部 投資に\n回すんだよ"
+    }
+   ]
+  },
+  {
+   "tag": "2年後",
+   "bg": "izakaya",
+   "dur": 4.8,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "友達の100万\n80万に減ってる",
+     "pop": {
+      "text": "−20万円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "2年後",
+   "bg": "izakaya",
+   "dur": 3.3,
+   "actors": [
+    {
+     "id": "m040",
+     "region": [
+      0.55,
+      1.0
+     ],
+     "align": "right",
+     "ss": 8.3,
+     "h": 1000,
+     "label": "友達",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "下がっても\n売らないよ"
+    }
+   ]
+  },
+  {
+   "tag": "5年後",
+   "bg": "bank_counter",
+   "dur": 5.0,
+   "actors": [
+    {
+     "id": "m002",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "待った甲斐\nあった〜！",
+     "pop": {
+      "text": "+120万円",
+      "color": "green"
+     }
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "5年後",
+   "bg": "izakaya",
+   "dur": 3.3,
+   "actors": [
+    {
+     "id": "m040",
+     "region": [
+      0.55,
+      1.0
+     ],
+     "align": "right",
+     "ss": 8.3,
+     "h": 1000,
+     "label": "友達",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "俺のは今\nこうなってる",
+     "pop": {
+      "text": "150万円",
+      "color": "green"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "5年後",
+   "bg": "izakaya",
+   "dur": 4.2,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "僕より\n30万円も多い…"
+    }
+   ]
+  },
+  {
+   "tag": "5年後",
+   "bg": "tiny_room",
+   "dur": 5.4,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "待った僕が\n負けた…"
+    }
+   ],
+   "tint": [
+    0,
+    40,
+    140,
+    0.25
+   ]
+  },
+  {
+   "tag": "結果",
+   "bg": "classroom",
+   "dur": 2.8,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 6.6,
+     "h": 1000,
+     "label": "出題者"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "※結果は相場\nしだいです"
+    }
+   ]
+  },
+  {
+   "tag": "その帰り",
+   "bg": "city_street",
+   "dur": 4.2,
+   "actors": [
+    {
+     "id": "m039",
+     "ss": 5.2,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "次は絶対\nAにする！"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "classroom",
+  "actor": {
+   "id": "m043",
+   "ss": 3.2,
+   "h": 950
+  },
+  "top": [
+   "お金の心理実験",
+   "第2弾"
+  ],
+  "big": [
+   "今すぐ100万円",
+   "5年後に120万円"
+  ],
+  "bottom": "待った僕の結末は…？"
+ },
+ "upload": {
+  "title": "【第2弾】今すぐ100万円か、5年後に120万円か。待った僕の結末 #猫ミーム",
+  "hook": "前回の心理実験で現在バイアスを学んだ僕は「5年後の120万円」を選んだ。今すぐ100万円をもらった友達は…。お金の心理実験 第2弾を猫ミームで。",
+  "tags": [
+   "心理実験",
+   "お金",
+   "二択",
+   "現在バイアス",
+   "投資",
+   "インデックス投資"
+  ],
+  "hashtags": [
+   "#心理実験",
+   "#お金",
+   "#投資"
+  ]
+ },
+ "series": {
+  "name": "お金の心理実験",
+  "part": 2,
+  "prev": "006_nitaku"
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-19 手元で作成（ユーザー提案のシリーズ。第1弾 006 の続き）。採点 9/10（1〜5・7〜10 ○、6 は「学んだ！」の得意げに運転する猫 m005 がやや弱い）。scenes.jpg で全場面を確認。友達＝m040 の右のキジトラ（region）、会話は2匹を両端に"
+ }
+}
