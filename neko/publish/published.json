@@ -841,7 +841,9 @@
     "swapOf": "Ue2yR7jOSLM",
     "replaced": true,
     "replacedAt": "2026-12-19T04:08:51.051Z",
-    "slot": "2026-12-19T07:00:00.000Z"
+    "slot": "2026-12-19T07:00:00.000Z",
+    "deleted": true,
+    "deletedAt": "2026-12-19T04:11:13.877Z"
   },
   "006_nitaku": {
     "videoId": "tPFV2wXfLdc",
