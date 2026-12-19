@@ -21,10 +21,10 @@
       "m005"
     ],
     "uploadedAt": "2026-12-19T16:49:40.268Z",
-    "hold": true,
     "thumb": true,
     "repo": true,
     "sheet": true,
-    "sheetStatus": "非公開"
+    "sheetStatus": "公開予約",
+    "scheduledAt": "2026-12-19T17:03:50.151Z"
   }
 }
