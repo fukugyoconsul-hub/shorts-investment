@@ -4117,5 +4117,56 @@
     "storyId": "007_fx",
     "publishedAtWas": "2026-12-19T23:00:00.000Z",
     "unscheduled": "2026-12-20 TACグループの猫ミームはメインへ移す"
+  },
+  {
+    "title": "TTSとは？両替レートが違う理由",
+    "topics": [
+      "基礎:銀行のレートはTTM・TTS・TTBの3種類",
+      "仕組み:仲値に手数料を足し引きして提示される",
+      "注意点:往復では手数料が2回かかり、市場価格との差が出る"
+    ],
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T23:00:00.000Z",
+    "videoId": "--DO-aay15s",
+    "category": "FX",
+    "format": "kaisetsu",
+    "firstCardVariant": "new",
+    "chart": null,
+    "newsAngle": null,
+    "relatedMainVideoId": "YCjXRSQY-UA"
+  },
+  {
+    "title": "日銀利上げで預金金利は上がる？",
+    "topics": [
+      "基礎:日銀が決めるのは銀行間の超短期金利",
+      "仕組み:預金や住宅ローンの金利は市場を通じて遅れて連動する",
+      "注意点:変動型は政策金利、固定型は長期金利に連動し動く向きが違うことがある"
+    ],
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-20T07:00:00.000Z",
+    "videoId": "sU8uehAAKpw",
+    "category": "ファンダメンタルズ",
+    "format": "kaisetsu",
+    "firstCardVariant": "old",
+    "chart": "IRSTCI01JPM156N",
+    "newsAngle": "日銀が12月18日に利上げ。ゆうちょ銀行の定期貯金に100万円を1年預けた利息は5578円。金利が上がったいま、定期に預けるべき？それとも投資に回したほうがいい？（LIMO）",
+    "relatedMainVideoId": "YCjXRSQY-UA"
+  },
+  {
+    "title": "為替介入とは？円買いの元手は何？",
+    "topics": [
+      "基礎:為替介入は急変動をならすため政府が通貨を売買すること",
+      "仕組み:円買い介入は外貨準備のドルを売って円を買う",
+      "注意点:元手の外貨には限りがあり、介入は水準を決める道具ではない"
+    ],
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-20T23:00:00.000Z",
+    "videoId": "oX7d3XS9H-k",
+    "category": "為替介入",
+    "format": "kaisetsu",
+    "firstCardVariant": "old",
+    "chart": "DEXJPUS",
+    "newsAngle": null,
+    "relatedMainVideoId": "YCjXRSQY-UA"
   }
 ]
