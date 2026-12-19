@@ -12,7 +12,8 @@ for (let i = 0; i < recs.length; i += 50) {
   const items = (await youtube.videos.list({ part: ["status", "snippet"], id: recs.slice(i, i + 50).map((r) => r.videoId) })).data.items ?? [];
   for (const v of items) {
     const rec = recs.find((r) => r.videoId === v.id);
-    const st = label[v.status.privacyStatus] ?? "その他";
+    // 予約中（非公開＋公開日時あり）は「公開予約」（2026-12-20 ユーザーが選択肢を追加）
+    const st = v.status.privacyStatus === "private" && v.status.publishAt ? "公開予約" : (label[v.status.privacyStatus] ?? "その他");
     if (rec.sheetStatus === st) continue;
     console.log(v.id, st, await upsertMainSheet({ videoId: v.id, date: rec.publishAt, status: st, title: v.snippet.title,
       description: v.snippet.description, tags: v.snippet.tags ?? [] }));

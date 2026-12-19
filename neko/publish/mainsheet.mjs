@@ -6,7 +6,7 @@
 import { mainSheetsClient, MAIN_SHEET_ID, MAIN_SHEET_GID, jstLabel } from "./common.mjs";
 
 export async function upsertMainSheet({ videoId, date, status, title, description, tags }) {
-  if (!["公開", "限定公開", "非公開", "その他"].includes(status)) throw new Error(`ステータスの値が違います: ${status}`);
+  if (!["公開", "公開予約", "限定公開", "非公開", "その他"].includes(status)) throw new Error(`ステータスの値が違います: ${status}`);
   const sheets = mainSheetsClient();
   const meta = await sheets.spreadsheets.get({ spreadsheetId: MAIN_SHEET_ID, fields: "sheets.properties(sheetId,title)" });
   const tab = meta.data.sheets.find((s) => s.properties.sheetId === MAIN_SHEET_GID)?.properties.title;
