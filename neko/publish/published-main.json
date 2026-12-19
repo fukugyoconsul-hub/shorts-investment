@@ -159,6 +159,9 @@
       "m030"
     ],
     "uploadedAt": "2026-12-19T17:40:07.950Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約"
   }
 }

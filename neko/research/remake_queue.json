@@ -1,8 +1,6 @@
 {
  "note": "2026-12-20 ユーザー指示: TACグループで投稿していた猫ミームを、デザイン等をリメイクしてメインチャンネルのストックにする。上から順に、元の台本 stories/<id>.json の話の筋を活かして今のルール（STORY_GUIDE.md の最初の節）で書き直す。006→012→013 はもとシリーズだが、1本だけで楽しめる形にし「第○弾」「前回」を入れない。投稿まで終わったら todo から外し、done に {元のid: 新しいid} を足す",
  "todo": [
-  "005_ichiman",
-  "008_yukyu",
   "006_nitaku",
   "012_nitaku2",
   "013_nitaku3",
@@ -15,6 +13,8 @@
   "011_fukumison": "011_fukumison",
   "007_fx": "014_fx",
   "009_takarakuji": "015_takarakuji",
-  "010_waribkan": "016_waribkan"
+  "010_waribkan": "016_waribkan",
+  "005_ichiman": "017_ichiman",
+  "008_yukyu": "018_yukyu"
  }
 }
