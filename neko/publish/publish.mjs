@@ -6,9 +6,12 @@ import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import {
-  ROOT, REPO, MAIN_CHANNEL_URL, SPREADSHEET_ID, SHEET_NAME, PUBLISHED,
+  ROOT, REPO, MAIN_CHANNEL_URL, SPREADSHEET_ID, SHEET_NAME, PUBLISHED, TOPICS, TARGET, MAIN_SETTINGS,
   readJson, writeJson, youtubeClient, sheetsClient, git, usedTopics, jstLabel,
 } from "./common.mjs";
+import { upsertMainSheet } from "./mainsheet.mjs";
+// メインで hold の間は予約せず非公開でストック（ユーザーが確かめてから予約する）
+const HOLD = TARGET === "main" && MAIN_SETTINGS.hold === true;
 
 const storyPath = path.resolve(process.argv[2]);
 const story = readJson(storyPath);
@@ -31,6 +34,8 @@ if (!rec) {
   if (!fs.existsSync(video)) fail(`動画がありません: ${video}`);
   if (!fs.existsSync(thumbPng)) fail(`サムネイルがありません: ${thumbPng}`);
   if (!up.title || !up.hook) fail("台本の upload.title / upload.hook がありません");
+  if (TARGET !== "main") fail("猫ミームはメインチャンネルだけに上げる（NEKO_CHANNEL=main）。TACグループには上げない（2026-12-20 ユーザー指示）");
+  if (/第\s*[0-9０-９一二三四五六七八九十]+\s*弾/.test(up.title + up.hook + JSON.stringify(story.thumb ?? {}))) fail("タイトル・サムネイルに「第○弾」を入れない（2026-12-20 ユーザー指示: 初見でも心から楽しめるように）");
   if ([...up.title].length > 100) fail(`タイトルが100字を超えています（${[...up.title].length}字）`);
   if (/https?:\/\//.test(up.title + up.hook)) fail("タイトル・説明の一言にURLを入れない");
   for (const [k, p] of Object.entries(pub)) if (p.title === up.title && !p.replaced) fail(`同じタイトルが投稿済みです（${k}）`);  // replaced＝swap.mjs で差し替えた旧版（非公開）
@@ -41,9 +46,7 @@ const hashtags = ["#猫ミーム", "#shorts", ...(up.hashtags ?? [])].filter((v,
 const bgmUsed = story.bgm?.credit && (story.bgm.beats === "auto" || (story.bgm.beats ?? []).length);
 const description = [
   up.hook,
-  "",
-  "メインチャンネルもやってます。遊びに来てね",
-  MAIN_CHANNEL_URL,
+  ...(TARGET === "main" ? [] : ["", "メインチャンネルもやってます。遊びに来てね", MAIN_CHANNEL_URL]),
   ...(bgmUsed ? ["", story.bgm.credit.replace(" Licensed", "\nLicensed").replace(" http", "\nhttp")] : []),
   "",
   hashtags.join(" "),
@@ -65,12 +68,12 @@ if (!rec) {
         defaultLanguage: "ja",
         defaultAudioLanguage: "ja",
       },
-      status: { privacyStatus: "private", publishAt: slotArg, selfDeclaredMadeForKids: false },
+      status: { privacyStatus: "private", ...(HOLD ? {} : { publishAt: slotArg }), selfDeclaredMadeForKids: false },
     },
     media: { body: fs.createReadStream(video) },
   });
   rec = { videoId: res.data.id, publishAt: slotArg, title: up.title, format: story.format ?? null, genre: story.genre ?? null,
-          memes: [...new Set(story.beats.flatMap((b) => b.actors.map((a) => a.file ?? a.id)))], uploadedAt: new Date().toISOString() };
+          memes: [...new Set(story.beats.flatMap((b) => b.actors.map((a) => a.file ?? a.id)))], uploadedAt: new Date().toISOString(), ...(HOLD ? { hold: true } : {}) };
   pub[SID] = rec; writeJson(PUBLISHED, pub);
   console.log(`OK: https://youtube.com/shorts/${rec.videoId}`);
 }
@@ -92,11 +95,11 @@ if (!rec.repo) {
     const topics = usedTopics();
     if (!topics.some((t) => t.videoId === rec.videoId)) {
       topics.push({ title: rec.title, topics: [up.hook], date: new Date().toISOString().slice(0, 10), publishedAt: rec.publishAt,
-                    videoId: rec.videoId, category: "猫ミーム", format: story.format ?? "neko", style: "neko", storyId: SID });
-      writeJson(path.join(REPO, "content", "used-topics.json"), topics);
+                    videoId: rec.videoId, category: "猫ミーム", format: story.format ?? "neko", style: "neko", storyId: SID, ...(rec.hold ? { hold: true } : {}) });
+      writeJson(TOPICS, topics);
       // 台本と投稿記録も一緒に残す（途中で止まっても、次の実行が二重に上げないように）
       const extra = [PUBLISHED, path.resolve(storyPath)].map((p) => path.relative(REPO, p).replaceAll("\\", "/")).filter((r) => !r.startsWith(".."));
-      git(["add", "content/used-topics.json", ...extra]);
+      git(["add", path.relative(REPO, TOPICS).replaceAll("\\", "/"), ...extra]);
       git(["commit", "-q", "-m", `chore: add neko-meme short ${rec.videoId} (${SID}) [skip ci]`]);
     }
     let ok = false;
@@ -109,6 +112,13 @@ if (!rec.repo) {
 }
 
 // ---- 4. 管理シート（TACグループタブ、B〜J列。A列は触らない） ----
+if (!rec.sheet && TARGET === "main") {
+  try {
+    const tags = ["猫ミーム", "動物ミーム", ...(up.tags ?? [])].slice(0, 15);
+    console.log("OK: 投稿動画一覧シート", await upsertMainSheet({ videoId: rec.videoId, date: rec.publishAt, status: "非公開", title: rec.title, description, tags }));
+    rec.sheet = true; rec.sheetStatus = "非公開"; writeJson(PUBLISHED, pub);
+  } catch (e) { console.error("投稿動画一覧シートの記入に失敗（あとで同じコマンドでやり直せます）:", e.message); }
+}
 if (!rec.sheet) {
   try {
     const sheets = sheetsClient();
@@ -127,4 +137,4 @@ if (!rec.sheet) {
   } catch (e) { console.error("管理シートの記入に失敗（あとで同じコマンドでやり直せます）:", e.message); }
 }
 
-console.log(rec.thumb && rec.repo && rec.sheet ? `完了: ${SID} → ${rec.videoId}（${jstLabel(rec.publishAt)} 公開）` : `一部未完了: ${SID}`);
+console.log(rec.thumb && rec.repo && rec.sheet ? `完了: ${SID} → ${rec.videoId}（${rec.hold ? "非公開でストック・予定 " : ""}${jstLabel(rec.publishAt)}${rec.hold ? "" : " 公開"}）` : `一部未完了: ${SID}`);

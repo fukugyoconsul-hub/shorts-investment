@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import os from "node:os";
 import { google } from "googleapis";
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -12,12 +13,23 @@ export const REPO = path.resolve(ROOT, ".."); // リポジトリ直下（content
 // 認証ファイル: クラウドはワークフローが GitHub Secrets からリポジトリ直下に書き出す。手元で動かすときは自動運用フォルダのもの
 export const SECRETS = process.env.NEKO_SECRETS
   ?? (fs.existsSync(path.join(REPO, "client_secret.json")) ? REPO : "C:/Users/tomoa/OneDrive/ドキュメント/claude-file/shorts-investment");
-export const CHANNEL_ID = "UC9nkp9qN8BBGejL-TppCy5w"; // TACグループ（@tac_group）
+// 投稿先（2026-12-20 ユーザー指示: 猫ミームはTACグループではなくメインチャンネルで毎日12:00。TACグループは旧形式に戻した）
+// NEKO_CHANNEL=main でメイン。クラウドのワークフローは main を指定する
+export const TARGET = process.env.NEKO_CHANNEL === "main" ? "main" : "tac";
+const IS_MAIN = TARGET === "main";
+export const CHANNEL_ID = IS_MAIN ? "UCpmL0HqTr-rqJSoSa6trPoQ" : "UC9nkp9qN8BBGejL-TppCy5w"; // メイン（TACテクニカル分析講座）／TACグループ（@tac_group）
 export const MAIN_CHANNEL_URL = "https://www.youtube.com/channel/UCpmL0HqTr-rqJSoSa6trPoQ";
 export const SPREADSHEET_ID = "1oyuIHE27xiOGppc3QOdP7fA0pNczDI14MTb5wnDQq4c";
 export const SHEET_NAME = "TACグループ";
-export const SLOT_HOURS_JST = [8, 16]; // 投稿枠（これまでの自動運用と同じ）
-export const PUBLISHED = path.join(ROOT, "publish", "published.json");
+export const SLOT_HOURS_JST = IS_MAIN ? [12] : [8, 16]; // メインは正午に1日1本（2026-12-20）
+export const PUBLISHED = path.join(ROOT, "publish", IS_MAIN ? "published-main.json" : "published.json");
+// 在庫の正本。メインは neko/publish/main-topics.json（TACグループの旧形式と混ぜない）
+export const TOPICS = IS_MAIN ? path.join(ROOT, "publish", "main-topics.json") : path.join(REPO, "content", "used-topics.json");
+// メインの設定。hold が true の間は予約せず非公開でストックする（2026-12-20 ユーザー「一旦、リメイクしたものも含めて、ストック分を確認したい」）
+export const MAIN_SETTINGS = readJson(path.join(ROOT, "publish", "main-settings.json"), { hold: true });
+// メインチャンネルの投稿動画一覧シート（ストック・更新のたびに書く。2026-12-20 ユーザー指示）
+export const MAIN_SHEET_ID = "10V-Lai3TZBgIsuNf_NsgYgvCiyr2z-6orO8qVJlcGXc";
+export const MAIN_SHEET_GID = 83847284; // タブ「投稿動画（一覧）」。名前はgidから引く
 
 export function readJson(p, fallback) {
   return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf-8")) : fallback;
@@ -29,7 +41,7 @@ export function writeJson(p, v) {
 export async function youtubeClient() {
   const { installed } = readJson(path.join(SECRETS, "client_secret.json"));
   const auth = new google.auth.OAuth2(installed.client_id, installed.client_secret);
-  auth.setCredentials(readJson(path.join(SECRETS, "youtube-token.json")));
+  auth.setCredentials(readJson(tokenPath("youtube-token.json", "main-youtube-token.json", "tac-youtube-write-token.json")));
   const youtube = google.youtube({ version: "v3", auth });
   const ch = await youtube.channels.list({ part: ["snippet"], mine: true });
   const got = ch.data.items?.[0];
@@ -37,6 +49,22 @@ export async function youtubeClient() {
     throw new Error(`認証のチャンネルが違います（${got?.snippet?.title ?? "不明"} ${got?.id ?? ""}）。投稿を止めました`);
   }
   return { youtube, auth };
+}
+
+// 認証ファイルの場所（クラウドはリポジトリ直下、手元のメインは ~/.claude/secrets）。中身は表示しない
+function tokenPath(tacName, mainName, localMainName) {
+  if (!IS_MAIN) return path.join(SECRETS, tacName);
+  const p = path.join(SECRETS, mainName);
+  return fs.existsSync(p) ? p : path.join(os.homedir(), ".claude", "secrets", localMainName);
+}
+// 投稿動画一覧シート用（ユーザーのシートの認証。無ければサービスアカウント）
+export function mainSheetsClient() {
+  const p = tokenPath("", "main-sheets-token.json", "tac-sheets-token.json");
+  if (!fs.existsSync(p)) return sheetsClient();
+  const t = readJson(p);
+  const a = new google.auth.OAuth2(t.client_id, t.client_secret);
+  a.setCredentials({ refresh_token: t.refresh_token });
+  return google.sheets({ version: "v4", auth: a });
 }
 
 export function sheetsClient() {
@@ -56,7 +84,7 @@ export function git(args) {
 // クラウド側の used-topics.json（予約の在庫の正本）を最新にして読む
 export function usedTopics({ pull = true } = {}) {
   if (pull) git(["pull", "--rebase", "--autostash", "-q", "origin", "main"]);
-  return readJson(path.join(REPO, "content", "used-topics.json"), []);
+  return readJson(TOPICS, []);
 }
 
 // JST の日時表示（2026/12/20 08:00）

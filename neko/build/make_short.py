@@ -17,6 +17,12 @@ FONT = FONT_BOLD   # クラウド: Noto Sans CJK JP Black／手元: HG創英角�
 def font(size): return ImageFont.truetype(FONT, size)
 
 story_path = pathlib.Path(sys.argv[1]); story = json.load(open(story_path, encoding="utf-8"))
+# 2026-12-20 ユーザー指示: 同じミームを1本の中で2回以上使わない・ミームを細切れにしない
+_ids = [a.get("id") for _b in story.get("beats", []) for a in _b.get("actors", []) if a.get("id")]
+_dup = sorted({i for i in _ids if _ids.count(i) > 1})
+if _dup: sys.exit(f"止めました: 同じミームを2回以上使っています（{', '.join(_dup)}）。1本の中では1回まで")
+for _n, _b in enumerate(story.get("beats", []), 1):
+    if _b.get("actors") and float(_b.get("dur", 0)) < 3.0: print(f"注意: 場面{_n} が {_b.get('dur')}秒と短い（ミームを細切れにしない。見せ場をフルで、目安3秒以上）")
 SID = story["id"]; WORK = ROOT / "build" / SID; WORK.mkdir(parents=True, exist_ok=True); (ROOT / "renders").mkdir(exist_ok=True)
 MAXB = story.get("max_balance", 1)
 METER = story.get("meter_label", "残高"); UNIT = story.get("unit", "円")

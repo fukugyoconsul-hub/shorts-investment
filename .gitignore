@@ -36,3 +36,5 @@ neko/research/20*/*.jpg
 neko/research/20*/ocr_raw.json
 neko/research/20*/memesstyle/
 neko/publish/node_modules/
+main-youtube-token.json
+main-sheets-token.json

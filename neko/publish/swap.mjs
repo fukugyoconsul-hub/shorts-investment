@@ -6,7 +6,7 @@
 // 2026-12-18 ユーザー了承「PDCAを回して動画を改善したうえで予約投稿し」（予約中の 003〜008 を約60秒の新しい版に差し替え）
 import path from "node:path";
 import { spawnSync } from "node:child_process";
-import { youtubeClient, sheetsClient, usedTopics, git, jstLabel, readJson, writeJson, REPO, PUBLISHED, SPREADSHEET_ID, SHEET_NAME } from "./common.mjs";
+import { youtubeClient, sheetsClient, usedTopics, git, jstLabel, readJson, writeJson, REPO, PUBLISHED, SPREADSHEET_ID, SHEET_NAME, TOPICS, TARGET } from "./common.mjs";
 
 const storyPath = path.resolve(process.argv[2]);
 const dry = process.argv.includes("--dry");
@@ -56,6 +56,7 @@ if (!oldKey) {
   console.log(`OK: 旧版 ${rec.videoId} の予約を外した（非公開のまま残す）`);
 
   // ---- 2. 管理シート: 旧版の行を「差し替え済み」にする（公開確認の対象から外す） ----
+  if (TARGET !== "main") {
   const sheets = sheetsClient();
   const rows = (await sheets.spreadsheets.values.get({ spreadsheetId: SPREADSHEET_ID, range: `${SHEET_NAME}!A2:K` })).data.values ?? [];
   const i = rows.findIndex((r) => (r[8] ?? "").includes(rec.videoId));
@@ -64,16 +65,17 @@ if (!oldKey) {
                                               requestBody: { values: [["差し替え済み（旧版・非公開）"]] } });
     console.log(`OK: 管理シート ${i + 2}行目を差し替え済みに`);
   } else console.log("管理シート: 旧版の行がありません（飛ばします）");
+  }
 
   // ---- 3. 在庫（used-topics.json）から旧版を外し、投稿記録を付け替える ----
   const topics = usedTopics().filter((t) => t.videoId !== rec.videoId);
-  writeJson(path.join(REPO, "content", "used-topics.json"), topics);
+  writeJson(TOPICS, topics);
   pub = readJson(PUBLISHED, {});
   pub[`${SID}@${rec.videoId}`] = { ...rec, replaced: true, replacedAt: new Date().toISOString(), slot };
   delete pub[SID];
   writeJson(PUBLISHED, pub);
   pushRepo(`chore: unschedule ${rec.videoId} (${SID}) to swap in the new version [skip ci]`,
-           ["content/used-topics.json", path.relative(REPO, PUBLISHED).replaceAll("\\", "/")]);
+           [path.relative(REPO, TOPICS).replaceAll("\\", "/"), path.relative(REPO, PUBLISHED).replaceAll("\\", "/")]);
   console.log("OK: 在庫と投稿記録から旧版を外した");
 }
 

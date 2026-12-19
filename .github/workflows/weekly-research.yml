@@ -102,7 +102,7 @@ jobs:
   # 猫ミームをクラウドで作っている間(neko-cloud)は、猫ミームの週次リサーチ(流行の型・新しいミーム・素材の鮮度・素材集め)も行う
   neko-weekly:
     needs: research
-    if: always() && needs.research.outputs.mode == 'neko-cloud'
+    if: always() # 2026-12-20〜 猫ミームはメインで続けるので、いつも動かす
     permissions:
       contents: write
     uses: ./.github/workflows/neko.yml

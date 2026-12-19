@@ -39,7 +39,8 @@ jobs:
 
   neko:
     needs: mode
-    if: needs.mode.outputs.mode == 'neko-cloud'
+    # 2026-12-20〜 猫ミームはメインチャンネルで毎日（TACグループの作り方の切り替えとは別に、いつも動かす）
+    if: always()
     permissions:
       contents: write
     uses: ./.github/workflows/neko.yml

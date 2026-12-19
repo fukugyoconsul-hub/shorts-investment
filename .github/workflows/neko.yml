@@ -48,6 +48,8 @@ env:
 jobs:
   run:
     runs-on: ubuntu-latest
+    env:
+      NEKO_CHANNEL: main # 2026-12-20〜 猫ミームはメインチャンネル（毎日12:00）
     timeout-minutes: 170
     concurrency:
       group: neko-pipeline
@@ -78,7 +80,12 @@ jobs:
           for i in 1 2 3; do timeout 300 npm install -g @anthropic-ai/claude-code && break; [ $i = 3 ] && exit 1; sleep 10; done
 
       - name: Reconstruct secret files
+        env:
+          MYT: ${{ secrets.MAIN_YOUTUBE_TOKEN_JSON }}
+          MST: ${{ secrets.MAIN_SHEETS_TOKEN_JSON }}
         run: |
+          [ -n "$MYT" ] && printf '%s' "$MYT" > main-youtube-token.json
+          [ -n "$MST" ] && printf '%s' "$MST" > main-sheets-token.json || true
           echo '${{ secrets.GOOGLE_CLIENT_SECRET_JSON }}' > client_secret.json
           echo '${{ secrets.YOUTUBE_TOKEN_JSON }}' > youtube-token.json
           echo '${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}' > service-account.json
@@ -172,6 +179,11 @@ jobs:
         run: |
           set -o pipefail
           export NEKO_TARGET=$((6 + ${EXTRA:-0}))
+          if node -e 'process.exit(require("./neko/publish/main-settings.json").paused ? 0 : 1)'; then echo "一時停止中（neko/publish/main-settings.json の paused）"; exit 0; fi
+          # 先に公開状態をシートへ反映し、在庫が足りていれば Claude を呼ばない（使用量の節約。2026-12-20）
+          (cd neko && node publish/sync_main_sheet.mjs) || echo "シートの反映に失敗（続ける）"
+          OUT=$(cd neko && node publish/slots.mjs --target $NEKO_TARGET); echo "$OUT"
+          if echo "$OUT" | head -1 | grep -q '"need":0' && ! echo "$OUT" | grep -q "途中で止まった"; then echo "在庫が足りているので今回は作らない"; exit 0; fi
           claude -p "$(cat neko/cloud/daily.md)" \
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep" \
             --output-format stream-json --verbose \
