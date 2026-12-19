@@ -916,7 +916,9 @@
     "swapOf": "J66eMkDVnqg",
     "replaced": true,
     "replacedAt": "2026-12-19T04:31:36.579Z",
-    "slot": "2026-12-19T23:00:00.000Z"
+    "slot": "2026-12-19T23:00:00.000Z",
+    "deleted": true,
+    "deletedAt": "2026-12-19T04:32:58.253Z"
   },
   "007_fx": {
     "videoId": "11c1EdGmI2A",
