@@ -25,6 +25,13 @@ METER = story.get("meter_label", "残高"); UNIT = story.get("unit", "円")
 LAYOUT = story.get("layout", "simple")
 BAND = (190, 430)   # simple: 題名の黒帯の上と下（上位の動画を測った位置。上の190pxは写真が見える）
 CHIP_Y = 470        # simple: 赤い小箱（段階・金額・時刻）の上
+# 上の黒帯に出す文字。場面に "band": [1行目, 2行目] があればそれを出し、次に band のある場面まで残す（無ければ題名）。
+# 問題・クイズ・二択・心理実験は、ここに問題文を出して答え・種明かしまで残す（2026-12-19 ユーザー「なるべく後ろまで問い文を残しておくべき。
+# タイトルテロップは動画タイトルにするだけで、タイトルテロップだった部分は問題文にする」）。色は "band_colors"（無ければ題名と同じ赤・黄）
+_band, _bcol = None, None
+for _b in story.get("beats", []):
+    if _b.get("band"): _band, _bcol = _b["band"], _b.get("band_colors")
+    _b["_band"], _b["_band_colors"] = _band, _bcol
 OUTLINE = 9         # simple: ミームの白いふち（px）
 import unicodedata
 _CAT = json.load(open(ROOT / "assets/memes/catalog.json", encoding="utf-8"))
@@ -117,7 +124,9 @@ def base_image_simple(beat):
         img = Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB")
     d = ImageDraw.Draw(img)
     d.rectangle((0, BAND[0], W, BAND[1]), fill="black")
-    lines = story["title"]; cols = story.get("title_colors", ["#ff2a2a", "#ffe600"]); pitch = (BAND[1] - BAND[0]) / len(lines)
+    lines = beat.get("_band") or story["title"]
+    cols = (beat.get("_band_colors") if beat.get("_band") else None) or story.get("title_colors", ["#ff2a2a", "#ffe600"])
+    pitch = (BAND[1] - BAND[0]) / len(lines)
     size = 104 if len(lines) > 1 else 124
     while max(text_w(font(size), l) for l in lines) > W - 70: size -= 2   # 2行とも同じ大きさ（長いほうに合わせる）
     for i, l in enumerate(lines):
