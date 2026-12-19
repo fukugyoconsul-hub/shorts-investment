@@ -132,6 +132,33 @@
       "m032"
     ],
     "uploadedAt": "2026-12-19T17:39:50.715Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約"
+  },
+  "018_yukyu": {
+    "videoId": "SbqW8RhodL0",
+    "publishAt": "2026-12-25T03:00:00.000Z",
+    "title": "有給休暇を申請するときの会社員のリアル #猫ミーム",
+    "format": "あるある",
+    "genre": "会社員の日常",
+    "memes": [
+      "m032",
+      "m053",
+      "m067",
+      "m059",
+      "m043",
+      "m045",
+      "m070",
+      "m014",
+      "m062",
+      "m063",
+      "m005",
+      "m068",
+      "m030"
+    ],
+    "uploadedAt": "2026-12-19T17:40:07.950Z",
     "thumb": true
   }
 }
