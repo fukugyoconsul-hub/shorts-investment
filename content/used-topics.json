@@ -4013,12 +4013,13 @@
       "有給を申請する瞬間から休みの日まで。会社員のあるあるを猫ミームで。"
     ],
     "date": "2026-12-18",
-    "publishedAt": "2026-12-20T07:00:00.000Z",
     "videoId": "YHpHFPVuWYY",
     "category": "猫ミーム",
     "format": "あるある",
     "style": "neko",
-    "storyId": "008_yukyu"
+    "storyId": "008_yukyu",
+    "publishedAtWas": "2026-12-20T07:00:00.000Z",
+    "unscheduled": "2026-12-20 TACグループの猫ミームはメインへ移す"
   },
   {
     "title": "年末ジャンボを買った会社員の妄想と結末 #猫ミーム",
@@ -4026,12 +4027,13 @@
       "宝くじを買った12/18から発表の大晦日、そして来年の発売日まで。会社員の気持ちを猫ミームで。"
     ],
     "date": "2026-12-18",
-    "publishedAt": "2026-12-20T23:00:00.000Z",
     "videoId": "Hbz_1-mL68w",
     "category": "猫ミーム",
     "format": "段階・時系列",
     "style": "neko",
-    "storyId": "009_takarakuji"
+    "storyId": "009_takarakuji",
+    "publishedAtWas": "2026-12-20T23:00:00.000Z",
+    "unscheduled": "2026-12-20 TACグループの猫ミームはメインへ移す"
   },
   {
     "title": "デート代の割り勘、半年後に差額を見たら… #猫ミーム",
@@ -4039,12 +4041,13 @@
       "居酒屋7,400円のお会計から始まる、デート代あるある。"
     ],
     "date": "2026-12-18",
-    "publishedAt": "2026-12-21T07:00:00.000Z",
     "videoId": "_m8yoSOjwDw",
     "category": "猫ミーム",
     "format": "段階・時系列",
     "style": "neko",
-    "storyId": "010_waribkan"
+    "storyId": "010_waribkan",
+    "publishedAtWas": "2026-12-21T07:00:00.000Z",
+    "unscheduled": "2026-12-20 TACグループの猫ミームはメインへ移す"
   },
   {
     "title": "含み損の株アプリを1日中見ちゃう会社員のリアル #猫ミーム",
@@ -4052,12 +4055,13 @@
       "朝の通勤から夜の布団の中まで、つい証券アプリを開いてしまう会社員の1日を猫ミームで。"
     ],
     "date": "2026-12-18",
-    "publishedAt": "2026-12-21T23:00:00.000Z",
     "videoId": "ajs7g8QRnM8",
     "category": "猫ミーム",
     "format": "あるある",
     "style": "neko",
-    "storyId": "011_fukumison"
+    "storyId": "011_fukumison",
+    "publishedAtWas": "2026-12-21T23:00:00.000Z",
+    "unscheduled": "2026-12-20 TACグループの猫ミームはメインへ移す"
   },
   {
     "title": "今すぐ1万円か、1年後に1万2千円か。あなたならどっち？ #猫ミーム",
@@ -4078,12 +4082,13 @@
       "前回の心理実験で現在バイアスを学んだ僕は「5年後の120万円」を選んだ。今すぐ100万円をもらった友達は…。お金の心理実験 第2弾を猫ミームで。"
     ],
     "date": "2026-12-19",
-    "publishedAt": "2026-12-22T07:00:00.000Z",
     "videoId": "elJUoGg6wyQ",
     "category": "猫ミーム",
     "format": "二択の心理実験",
     "style": "neko",
-    "storyId": "012_nitaku2"
+    "storyId": "012_nitaku2",
+    "publishedAtWas": "2026-12-22T07:00:00.000Z",
+    "unscheduled": "2026-12-20 TACグループの猫ミームはメインへ移す"
   },
   {
     "title": "【第3弾】今度こそ「今すぐ100万円」を選んで投資した結果 #猫ミーム",
@@ -4091,12 +4096,13 @@
       "第2弾で友達に負けた僕は、今度こそ今すぐ100万円を受け取って投資へ。ところが…。お金の心理実験 第3弾・最終回を猫ミームで。"
     ],
     "date": "2026-12-19",
-    "publishedAt": "2026-12-22T23:00:00.000Z",
     "videoId": "gvHgphZ0otg",
     "category": "猫ミーム",
     "format": "二択の心理実験",
     "style": "neko",
-    "storyId": "013_nitaku3"
+    "storyId": "013_nitaku3",
+    "publishedAtWas": "2026-12-22T23:00:00.000Z",
+    "unscheduled": "2026-12-20 TACグループの猫ミームはメインへ移す"
   },
   {
     "title": "FX初心者の1か月、口座残高のリアル #猫ミーム",
@@ -4104,11 +4110,12 @@
       "初勝利で調子に乗って…FX初心者の1か月の気持ちと残高を猫ミームで。"
     ],
     "date": "2026-12-19",
-    "publishedAt": "2026-12-19T23:00:00.000Z",
     "videoId": "11c1EdGmI2A",
     "category": "猫ミーム",
     "format": "段階・時系列",
     "style": "neko",
-    "storyId": "007_fx"
+    "storyId": "007_fx",
+    "publishedAtWas": "2026-12-19T23:00:00.000Z",
+    "unscheduled": "2026-12-20 TACグループの猫ミームはメインへ移す"
   }
 ]
