@@ -51,6 +51,33 @@
       "m070"
     ],
     "uploadedAt": "2026-12-19T17:18:01.746Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約"
+  },
+  "015_takarakuji": {
+    "videoId": "obrxjNTmXqo",
+    "publishAt": "2026-12-22T03:00:00.000Z",
+    "title": "年末ジャンボを買った会社員の妄想と結末 #猫ミーム",
+    "format": "あるある",
+    "genre": "お金",
+    "memes": [
+      "m034",
+      "m074",
+      "m014",
+      "m070",
+      "m030",
+      "m059",
+      "m005",
+      "m053",
+      "m043",
+      "m068",
+      "m052",
+      "m056",
+      "m002"
+    ],
+    "uploadedAt": "2026-12-19T17:21:01.649Z",
     "thumb": true
   }
 }
