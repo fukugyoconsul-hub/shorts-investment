@@ -33,3 +33,4 @@
   - https://www.tiktok.com/@greenscreenmemes.com/video/7382981766878989610 、https://www.youtube.com/watch?v=BFMLLVVHRiw 、https://www.youtube.com/watch?v=qRaFnb2jaXY （ページの文字情報でミームの名前を調べるだけ。動画はダウンロードしない。同じミームを配布しているサイト（greenscreenmemes.com など）から入手する）
 - 素材はなるべく高画質なものを選ぶ（短い辺720px以上を目安）。labels.json の各素材に入手元のURLと解像度を書く。低画質の素材は、高画質版が見つかったら差し替える
 - 各ミームの見せ場（catalog.json の show の ss・dur）は、参考動画やリサーチした動画での使われ方に合わせて決める。細切れにしない
+- 季節の行事（年末年始・バレンタイン・確定申告・新年度・GW・ボーナス・お盆など）は、2週間前までに research/seasonal.json に日付つきで足す（お金・仕事・トレーダーのあるあると組み合わせる。2026-12-20 ユーザーがクリスマス・年末年始のネタを指定）

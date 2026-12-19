@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/xmas_street.png",
+  "prompt": "photo of a japanese city street at night on christmas eve, beautiful christmas illuminations, big christmas tree with warm lights, festive shop windows, bokeh lights, romantic atmosphere, realistic, sharp, vertical composition",
+  "seed": 301,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed"
+}

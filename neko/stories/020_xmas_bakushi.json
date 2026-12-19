@@ -1,0 +1,310 @@
+{
+ "id": "020_xmas_bakushi",
+ "layout": "simple",
+ "format": "1日の流れ",
+ "genre": "FX",
+ "ending": "オチ",
+ "season": "2026-12-25 クリスマス",
+ "title": [
+  "FXで爆死した",
+  "トレーダーのクリスマス"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/monkeys-spinning-monkeys.mp3",
+  "credit": "Music: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "12/20",
+   "bg": "trading_desk",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m071",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "クリスマスまでに\n増やしてやる！"
+    }
+   ]
+  },
+  {
+   "tag": "12/21 22:00",
+   "bg": "trading_desk",
+   "dur": 4.2,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "え…\n逆に動いてる"
+    }
+   ],
+   "tint": [
+    140,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "tag": "12/21 22:05",
+   "bg": "dark_room",
+   "dur": 3.2,
+   "actors": [
+    {
+     "id": "m006",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ロスカット！？",
+     "pop": {
+      "text": "残高 3,200円",
+      "color": "red"
+     }
+    }
+   ],
+   "burst": "red"
+  },
+  {
+   "tag": "12/24 18:00",
+   "bg": "xmas_street",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m024",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "街はキラキラ\n口座は空っぽ"
+    }
+   ]
+  },
+  {
+   "tag": "18:30",
+   "bg": "konbini",
+   "dur": 4.0,
+   "actors": [
+    {
+     "id": "m036",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ケーキ\n買えない…"
+    }
+   ]
+  },
+  {
+   "tag": "18:35",
+   "bg": "konbini",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m044",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "半額おにぎり\n1個で我慢",
+     "pop": {
+      "text": "残り 3,092円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "20:00",
+   "bg": "cold_room",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m053",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "暖房も\n節約中…"
+    }
+   ]
+  },
+  {
+   "tag": "21:00",
+   "bg": "cold_room",
+   "dur": 3.8,
+   "actors": [
+    {
+     "id": "m039",
+     "ss": 0,
+     "h": 1050,
+     "label": "友達",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "パーティー来る？\n会費5,000円ね！"
+    }
+   ]
+  },
+  {
+   "tag": "21:00",
+   "bg": "cold_room",
+   "dur": 3.8,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 3.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "…は？\n残高より高い"
+    }
+   ]
+  },
+  {
+   "tag": "12/25 朝",
+   "bg": "bed_night",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m052",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "あの時\n損切りしていれば…"
+    }
+   ]
+  },
+  {
+   "tag": "12/25 昼",
+   "bg": "kitchen",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m067",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "クリスマスディナーは\nもやし炒め"
+    }
+   ]
+  },
+  {
+   "tag": "12/25 夜",
+   "bg": "cold_room",
+   "dur": 5.4,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "サンタさん\n証拠金ください…"
+    }
+   ]
+  },
+  {
+   "tag": "12/26",
+   "bg": "home_desk_night",
+   "dur": 5.0,
+   "actors": [
+    {
+     "id": "m014",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "来年の目標\n「損切りを覚える」"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "xmas_street",
+  "actor": {
+   "id": "m068",
+   "ss": 1.0,
+   "h": 900
+  },
+  "top": [
+   "FXで爆死した",
+   "トレーダーの"
+  ],
+  "big": [
+   "残高3,200円の",
+   "クリスマス"
+  ],
+  "bottom": "ひもじすぎる聖夜…"
+ },
+ "upload": {
+  "title": "FXで爆死したトレーダーのひもじいクリスマス #猫ミーム",
+  "hook": "クリスマス直前にロスカット。残高3,200円で迎える聖夜を猫ミームで。",
+  "tags": [
+   "クリスマス",
+   "FX",
+   "ロスカット",
+   "トレーダー",
+   "爆死",
+   "あるある"
+  ],
+  "hashtags": [
+   "#クリスマス",
+   "#FX",
+   "#ロスカット"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-20 手元のClaudeが作成（ユーザー指定のクリスマスネタ・12/25用）。同じミームの重複なし・全場面3.2秒以上。scenes・サムネ確認: 場面11の白くぼやけるm060をずぶ濡れの猫m067に、場面7の震える犬を4.5秒にしてくり返しをなくした。サムネの猫は端が切れて見えたので泣くバナナ猫m068に。オチ（損切りを覚える）は見せない"
+ }
+}

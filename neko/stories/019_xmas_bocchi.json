@@ -1,0 +1,301 @@
+{
+ "id": "019_xmas_bocchi",
+ "layout": "simple",
+ "format": "1日の流れ",
+ "genre": "FX",
+ "ending": "オチ",
+ "season": "2026-12-24 クリスマスイブ",
+ "title": [
+  "クリスマスなのに",
+  "FXをするトレーダー"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/monkeys-spinning-monkeys.mp3",
+  "credit": "Music: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "12/24 18:00",
+   "bg": "xmas_street",
+   "dur": 5.0,
+   "actors": [
+    {
+     "id": "m067",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "街は\nカップルだらけ…"
+    }
+   ]
+  },
+  {
+   "tag": "18:30 帰宅",
+   "bg": "xmas_room",
+   "dur": 5.0,
+   "actors": [
+    {
+     "id": "m014",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "僕の恋人は\nチャートです"
+    }
+   ]
+  },
+  {
+   "tag": "19:00",
+   "bg": "xmas_room",
+   "dur": 4.0,
+   "actors": [
+    {
+     "id": "m030",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "ポジションを持てば\nさみしくない！"
+    }
+   ]
+  },
+  {
+   "tag": "20:00",
+   "bg": "trading_desk",
+   "dur": 4.0,
+   "actors": [
+    {
+     "id": "m031",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "…全然\n動かない"
+    }
+   ]
+  },
+  {
+   "tag": "20:30",
+   "bg": "konbini",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m032",
+     "ss": 0.8,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "チキン売り切れ\nからあげ棒で我慢"
+    }
+   ]
+  },
+  {
+   "tag": "21:00",
+   "bg": "xmas_room",
+   "dur": 4.0,
+   "actors": [
+    {
+     "id": "m016",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "友達のSNS\nケーキとツリー…"
+    }
+   ]
+  },
+  {
+   "tag": "21:30",
+   "bg": "xmas_room",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m052",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "去年のイブも\nチャート見てたな"
+    }
+   ]
+  },
+  {
+   "tag": "22:00",
+   "bg": "trading_desk",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m038",
+     "ss": 0.2,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "え！？\n急に動いた！",
+     "pop": {
+      "text": "+8,000円",
+      "color": "green"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "22:01",
+   "bg": "xmas_room",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m042",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "サンタさん\nありがとう！！"
+    }
+   ]
+  },
+  {
+   "tag": "22:05",
+   "bg": "trading_desk",
+   "dur": 3.8,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 3.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "…は？\n全部戻った",
+     "pop": {
+      "text": "±0円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "23:30",
+   "bg": "xmas_room",
+   "dur": 5.4,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "利益0円の\nメリークリスマス"
+    }
+   ]
+  },
+  {
+   "tag": "23:50",
+   "bg": "xmas_room",
+   "dur": 3.8,
+   "actors": [
+    {
+     "id": "m039",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "来年こそ\n誰かと過ごす！"
+    }
+   ]
+  },
+  {
+   "tag": "翌朝 7:00",
+   "bg": "trading_desk",
+   "dur": 5.0,
+   "actors": [
+    {
+     "id": "m005",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "クリスマス当日も\nチャートを開く"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "xmas_street",
+  "actor": {
+   "id": "m067",
+   "ss": 0,
+   "h": 900
+  },
+  "top": [
+   "クリスマスなのに",
+   "FXをするトレーダー"
+  ],
+  "big": [
+   "イブの夜も",
+   "チャートと2人"
+  ],
+  "bottom": "最後に起きたこと…"
+ },
+ "upload": {
+  "title": "クリスマスなのにFXをするぼっちトレーダーの生き様 #猫ミーム",
+  "hook": "イブの夜、街はイルミネーション。僕の部屋はチャートの光だけ。トレーダーのクリスマスを猫ミームで。",
+  "tags": [
+   "クリスマス",
+   "クリスマスイブ",
+   "FX",
+   "トレーダー",
+   "ぼっち",
+   "あるある"
+  ],
+  "hashtags": [
+   "#クリスマス",
+   "#FX",
+   "#トレーダー"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-20 手元のClaudeが作成（ユーザー指定のクリスマスネタ・12/24用）。同じミームの重複なし・全場面3.8秒以上。scenes・サムネ確認: 場面5の白くぼやけるm060を大げさな子猫m032に替えた。重なり・はみ出しなし、オチ（翌朝もチャート）はサムネで見せない"
+ }
+}
