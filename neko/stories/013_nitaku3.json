@@ -1,0 +1,378 @@
+{
+ "id": "013_nitaku3",
+ "layout": "simple",
+ "format": "二択の心理実験",
+ "genre": "投資",
+ "ending": "オチ",
+ "title": [
+  "お金の心理実験",
+  "第3弾"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/deliberate-thought.mp3",
+  "credit": "Music: Deliberate Thought by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "第3弾",
+   "bg": "classroom",
+   "dur": 3.4,
+   "actors": [
+    {
+     "id": "m074",
+     "ss": 0.9,
+     "h": 1000,
+     "label": "出題者"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "最後の実験です\nどっちを選ぶ？"
+    }
+   ],
+   "band": [
+    "A：今すぐ100万円",
+    "B：5年後に120万円"
+   ]
+  },
+  {
+   "tag": "第3弾",
+   "bg": "classroom",
+   "dur": 3.8,
+   "actors": [
+    {
+     "id": "m039",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "前回で学んだ\n今すぐ投資だ！"
+    }
+   ]
+  },
+  {
+   "tag": "第3弾",
+   "bg": "classroom",
+   "dur": 3.3,
+   "actors": [
+    {
+     "id": "m040",
+     "region": [
+      0.55,
+      1.0
+     ],
+     "align": "right",
+     "ss": 8.3,
+     "h": 1000,
+     "label": "友達",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "お、成長\nしたじゃん"
+    }
+   ]
+  },
+  {
+   "tag": "1日目",
+   "bg": "home_desk_night",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m014",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "100万円を\n全部インデックスに"
+    }
+   ]
+  },
+  {
+   "tag": "1週間後",
+   "bg": "trading_desk",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m071",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "投資って\n最高じゃん！",
+     "pop": {
+      "text": "+3万円",
+      "color": "green"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "2か月後",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m053",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "世界中で\n株が暴落…",
+     "pop": {
+      "text": "残高75万円",
+      "color": "red"
+     }
+    }
+   ],
+   "tint": [
+    140,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "tag": "2か月後",
+   "bg": "dark_room",
+   "dur": 4.2,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "もう無理！\n全部売る！！"
+    }
+   ],
+   "burst": "red"
+  },
+  {
+   "tag": "売った",
+   "bg": "dark_room",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m067",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "75万円で\n売ってしまった"
+    }
+   ]
+  },
+  {
+   "tag": "1年後",
+   "bg": "trading_desk",
+   "dur": 3.8,
+   "actors": [
+    {
+     "id": "m043",
+     "ss": 3.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "…は？\n株価が戻ってる"
+    }
+   ]
+  },
+  {
+   "tag": "1年後",
+   "bg": "izakaya",
+   "dur": 3.3,
+   "actors": [
+    {
+     "id": "m040",
+     "region": [
+      0.55,
+      1.0
+     ],
+     "align": "right",
+     "ss": 8.3,
+     "h": 1000,
+     "label": "友達",
+     "label_color": "blue"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "始めた時より\n上がってるよ"
+    }
+   ]
+  },
+  {
+   "tag": "1年後",
+   "bg": "home_desk_night",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m044",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "やっぱり\nまた買う！"
+    }
+   ]
+  },
+  {
+   "tag": "5年後",
+   "bg": "izakaya",
+   "dur": 3.3,
+   "actors": [
+    {
+     "id": "m039",
+     "ss": 3.5,
+     "h": 980,
+     "maxw": 560,
+     "mute": true
+    },
+    {
+     "id": "m040",
+     "region": [
+      0.55,
+      1.0
+     ],
+     "align": "right",
+     "ss": 8.3,
+     "h": 980,
+     "label": "友達",
+     "label_color": "blue",
+     "maxw": 560
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "俺は持ってた\nだけだけどね",
+     "pop": {
+      "text": "150万円",
+      "color": "green"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "5年後",
+   "bg": "tiny_room",
+   "dur": 5.0,
+   "actors": [
+    {
+     "id": "m052",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "僕は約102万円\nBなら120万…",
+     "pop": {
+      "text": "約102万円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "5年後",
+   "bg": "tiny_room",
+   "dur": 5.4,
+   "actors": [
+    {
+     "id": "m068",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "一番の敵は\n自分だった…"
+    }
+   ],
+   "tint": [
+    0,
+    40,
+    140,
+    0.25
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "trading_desk",
+  "actor": {
+   "id": "m050",
+   "ss": 1.0,
+   "h": 980
+  },
+  "top": [
+   "お金の心理実験",
+   "第3弾・最終回"
+  ],
+  "big": [
+   "今すぐ100万円",
+   "投資した結果"
+  ],
+  "bottom": "まさかの結末…"
+ },
+ "upload": {
+  "title": "【第3弾】今度こそ「今すぐ100万円」を選んで投資した結果 #猫ミーム",
+  "hook": "第2弾で友達に負けた僕は、今度こそ今すぐ100万円を受け取って投資へ。ところが…。お金の心理実験 第3弾・最終回を猫ミームで。",
+  "tags": [
+   "心理実験",
+   "お金",
+   "投資",
+   "インデックス投資",
+   "暴落",
+   "あるある"
+  ],
+  "hashtags": [
+   "#心理実験",
+   "#お金",
+   "#投資"
+  ]
+ },
+ "series": {
+  "name": "お金の心理実験",
+  "part": 3,
+  "prev": "012_nitaku2"
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-19 手元で作成（ユーザー提案のシリーズ。第1弾 006 の続き）。採点 9/10（1〜5・7〜10 ○、6 は「学んだ！」の得意げに運転する猫 m005 がやや弱い）。scenes.jpg で全場面を確認。友達＝m040 の右のキジトラ（region）、会話は2匹を両端に"
+ }
+}

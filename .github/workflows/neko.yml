@@ -6,6 +6,7 @@ name: Neko Meme Shorts
 #   render-test … 書き出しだけ試す（投稿しない）。確認用のコマ一覧とサムネイルを1日だけ残す
 #   rerender    … 指定した台本を書き出し直すだけ（投稿しない・Claude は使わない）。動画・サムネイル・コマ一覧を7日残す
 #   swap        … 予約中の動画を、作り直した台本（stories）で同じ日時に上げ直す。旧版は消さずに非公開（予約なし）で残す（2026-12-18）
+#   publish     … 手元で書いて確かめた台本（stories）を、この順に次の空き枠へ予約投稿する（Claude は使わない。シリーズなど。2026-12-19）
 #   trial       … 毎日（daily）と同じ作り方で試し作り。投稿しない。台本は neko/samples/trial/、動画は成果物として14日残す（2026-12-18）
 #   samples     … 試作を作るだけ（投稿しない）。台本は neko/samples/、動画・サムネイル・コマ一覧は成果物として14日残す
 #                 （2026-12-17 ユーザー指示「一旦、プラスで10本ほど作って下さい。それらのクオリティーを確認してからきめる」）
@@ -25,7 +26,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "daily（作って予約）/ weekly（週次リサーチ）/ render-test（書き出しだけ試す）/ samples（試作を作るだけ・投稿しない）/ rerender（指定の台本を書き出し直す）/ swap（予約中の動画を作り直した版に差し替える）/ trial（毎日と同じ作り方で試し作り・投稿しない。本数は samples）"
+        description: "daily（作って予約）/ weekly（週次リサーチ）/ render-test（書き出しだけ試す）/ samples（試作を作るだけ・投稿しない）/ rerender（指定の台本を書き出し直す）/ swap（予約中の動画を作り直した版に差し替える）/ publish（指定の台本を次の空き枠に予約）/ trial（毎日と同じ作り方で試し作り・投稿しない。本数は samples）"
         default: daily
       extra_videos:
         description: "目標在庫(6本)にさらに上乗せして作る本数(通常は0)"
@@ -34,7 +35,7 @@ on:
         description: "samples・trial のときに作る本数"
         default: "10"
       stories:
-        description: "rerender・swap のときの台本（neko/ から見た場所を空白区切り。例: stories/004_isshukan.json）"
+        description: "rerender・swap・publish のときの台本（neko/ から見た場所を空白区切り。例: stories/004_isshukan.json）"
         default: ""
 
 permissions:
@@ -144,6 +145,23 @@ jobs:
             python -X utf8 build/make_short.py "$s" --snap
             python -X utf8 build/make_thumb.py "$s"
             node publish/swap.mjs "$s"
+          done
+
+      - name: Schedule hand-checked stories into the next free slots
+        if: inputs.task == 'publish'
+        env:
+          STORIES: ${{ inputs.stories }}
+        run: |
+          set -e
+          cd neko
+          for s in $STORIES; do
+            python -X utf8 -c "import json,sys; assert json.load(open(sys.argv[1],encoding='utf-8'))['qa']['ok'], 'qa.ok が true でない'" "$s"
+            python -X utf8 build/make_short.py "$s" --snap
+            python -X utf8 build/make_thumb.py "$s"
+            slot=$(node publish/slots.mjs --target 99 | head -1 | python -c "import json,sys; print(json.loads(sys.stdin.readline())['slots'][0])")
+            echo "枠: $slot"
+            node publish/publish.mjs "$s" --slot "$slot" | tee /tmp/pub.log
+            grep -q "一部未完了" /tmp/pub.log && node publish/publish.mjs "$s" || true
           done
 
       - name: Make and schedule shorts (Claude Code)
