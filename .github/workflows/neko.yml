@@ -179,7 +179,7 @@ jobs:
         run: |
           set -o pipefail
           export NEKO_TARGET=$((6 + ${EXTRA:-0}))
-          if node -e 'process.exit(require("./neko/publish/main-settings.json").paused ? 0 : 1)'; then echo "一時停止中（neko/publish/main-settings.json の paused）"; exit 0; fi
+          if node -e 'const s=require("./neko/publish/main-settings.json"); process.exit(s.paused || (s.paused_until && Date.now() < Date.parse(s.paused_until)) ? 0 : 1)'; then echo "一時停止中（neko/publish/main-settings.json の paused / paused_until）"; exit 0; fi
           # 先に公開状態をシートへ反映し、在庫が足りていれば Claude を呼ばない（使用量の節約。2026-12-20）
           (cd neko && node publish/sync_main_sheet.mjs) || echo "シートの反映に失敗（続ける）"
           OUT=$(cd neko && node publish/slots.mjs --target $NEKO_TARGET); echo "$OUT"
