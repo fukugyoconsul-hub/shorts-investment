@@ -22,6 +22,9 @@
     ],
     "uploadedAt": "2026-12-19T16:49:40.268Z",
     "hold": true,
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "非公開"
   }
 }
