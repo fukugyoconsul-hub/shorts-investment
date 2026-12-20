@@ -66,10 +66,12 @@ jobs:
       - name: Research new genres
         if: steps.mode.outputs.old == 'true'
         run: node scripts/research-genres.mjs
+        continue-on-error: true  # 2026-12-14 Claudeの答えのJSONが崩れて止まり、記録の保存まで飛ばされたため
 
       - name: Research trending Shorts patterns
         if: steps.mode.outputs.old == 'true'
         run: node scripts/research-trends.mjs
+        continue-on-error: true  # 2026-12-14 Claudeの答えのJSONが崩れて止まり、記録の保存まで飛ばされたため
 
       - name: Fetch impressions/CTR reports if available
         run: node scripts/track-reach.mjs
