@@ -4168,5 +4168,52 @@
     "chart": "DEXJPUS",
     "newsAngle": null,
     "relatedMainVideoId": "YCjXRSQY-UA"
+  },
+  {
+    "title": "電気代10.2％上昇の理由とは？",
+    "topics": [
+      "日本の発電は約7割が火力で燃料は輸入頼み/燃料はドル建てで円安が円換算コストを押し上げる/燃料費調整制度で数か月遅れて料金に反映される"
+    ],
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-21T07:00:00.000Z",
+    "videoId": "bJQ-zh4Dgmg",
+    "category": "日本経済",
+    "format": "qa",
+    "firstCardVariant": "new",
+    "chart": "DEXJPUS",
+    "newsAngle": "11月の全国消費者物価指数、総合は前年同月比2.5％上昇 電気代の上昇率は10月の1.6％から10.2％に",
+    "relatedMainVideoId": "YCjXRSQY-UA"
+  },
+  {
+    "title": "生産年齢人口は何人減った？",
+    "topics": [
+      "1995年の約8716万人がピークの生産年齢人口/ピークから約1340万人減った事実/総人口より13年早く減り始めた結論"
+    ],
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-21T23:00:00.000Z",
+    "videoId": "T6ekdTMR_gk",
+    "category": "人口",
+    "format": "qa",
+    "firstCardVariant": "new",
+    "chart": null,
+    "newsAngle": null,
+    "relatedMainVideoId": "YCjXRSQY-UA"
+  },
+  {
+    "title": "株の税金20.315％は何に対してかかる？",
+    "topics": [
+      "基礎:株の利益と配当には申告分離課税で20.315％がかかる",
+      "仕組み:20.315％は所得税15.315％と住民税5％の合計",
+      "注意点:税率は同じでも口座の種類で確定申告の要否と手取りが変わる"
+    ],
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-22T07:00:00.000Z",
+    "videoId": "uim6CwYsdos",
+    "category": "税金",
+    "format": "kaisetsu",
+    "firstCardVariant": "old",
+    "chart": null,
+    "newsAngle": null,
+    "relatedMainVideoId": "dRtz0b8U8gM"
   }
 ]
