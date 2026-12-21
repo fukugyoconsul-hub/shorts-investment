@@ -137,33 +137,6 @@
     "sheet": true,
     "sheetStatus": "公開予約"
   },
-  "020_xmas_bakushi": {
-    "videoId": "8xBV1rB_8DU",
-    "publishAt": "2026-12-25T03:00:00.000Z",
-    "title": "FXで爆死したトレーダーのひもじいクリスマス #猫ミーム",
-    "format": "1日の流れ",
-    "genre": "FX",
-    "memes": [
-      "m071",
-      "m050",
-      "m006",
-      "m024",
-      "m036",
-      "m044",
-      "m053",
-      "m039",
-      "m043",
-      "m052",
-      "m067",
-      "m068",
-      "m014"
-    ],
-    "uploadedAt": "2026-12-19T18:11:47.031Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true,
-    "sheetStatus": "公開予約"
-  },
   "016_waribkan@lQXXDcQDlXw": {
     "videoId": "lQXXDcQDlXw",
     "publishAt": "2026-12-23T03:00:00.000Z",
@@ -274,6 +247,40 @@
       "m579"
     ],
     "uploadedAt": "2026-12-21T16:45:21.360Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "QR-LrC3zhWw"
+  },
+  "020_xmas_bakushi@8xBV1rB_8DU": {
+    "videoId": "8xBV1rB_8DU",
+    "publishAt": "2026-12-25T03:00:00.000Z",
+    "title": "FXで爆死したトレーダーのひもじいクリスマス #猫ミーム",
+    "format": "1日の流れ",
+    "genre": "FX",
+    "memes": [
+      "m071",
+      "m050",
+      "m006",
+      "m024",
+      "m036",
+      "m044",
+      "m053",
+      "m039",
+      "m043",
+      "m052",
+      "m067",
+      "m068",
+      "m014"
+    ],
+    "uploadedAt": "2026-12-19T18:11:47.031Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "replaced": true,
+    "replacedAt": "2026-12-21T16:45:37.723Z",
+    "slot": "2026-12-25T03:00:00.000Z"
   }
 }
