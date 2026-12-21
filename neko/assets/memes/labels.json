@@ -1753,21 +1753,21 @@
   }
  },
  "greenscreenmemes/ai-cat-hides-phone-green-screen-meme.mp4": {
-  "name": "AI Cat hides phone",
+  "name": "スマホを隠す猫",
   "animal": "猫",
   "emotions": [
-   "talk"
+   "talk",
+   "smug"
   ],
-  "auto": true,
   "meme": "ai-cat-hides-phone-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/ai-cat-hides-phone-green-screen-meme/",
   "resolution": "1080x1920",
   "site_date": "2026-02-22",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 4.6,
+   "what": "スマホを見ていて、3秒で隠して布団にもぐる（隠しごと）"
   }
  },
  "greenscreenmemes/ai-pig-dancing-green-screen-meme.mp4": {
@@ -2099,21 +2099,20 @@
   }
  },
  "greenscreenmemes/awkward-cat-meme-green-screen.mp4": {
-  "name": "Awkward cat",
+  "name": "気まずそうな白猫",
   "animal": "猫",
   "emotions": [
    "shock"
   ],
-  "auto": true,
   "meme": "awkward-cat-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/awkward-cat-meme-green-screen/",
   "resolution": "1920x1080",
   "site_date": "2024-04-18",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 5,
+   "what": "目を見開いて気まずそう（左下が斜めに切れている）"
   }
  },
  "greenscreenmemes/baaaaa-goat-movie-meme-green-screen.mp4": {
@@ -2573,21 +2572,20 @@
   }
  },
  "greenscreenmemes/blue-dress-monkey-on-the-phone-green-screen-meme.mp4": {
-  "name": "Blue dress monkey on the phone",
+  "name": "電話するサル（青い服）",
   "animal": "サル",
   "emotions": [
    "talk"
   ],
-  "auto": true,
   "meme": "blue-dress-monkey-on-the-phone-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/blue-dress-monkey-on-the-phone-green-screen-meme/",
   "resolution": "1080x1920",
   "site_date": "2026-01-03",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 6,
+   "what": "金髪・青い服のサルが電話（0〜1秒・3.3〜3.9秒にしゃべる）"
   }
  },
  "greenscreenmemes/boo-scared-dont-be-afraid-cat-meme-green-screen.mp4": {
@@ -2682,21 +2680,21 @@
   }
  },
  "greenscreenmemes/bunny-gets-more-work-green-screen.mp4": {
-  "name": "Bunny gets more work",
+  "name": "書類の山に埋もれるウサギ",
   "animal": "ウサギ",
   "emotions": [
-   "tired"
+   "tired",
+   "sad"
   ],
-  "auto": true,
   "meme": "bunny-gets-more-work-green-screen",
   "source_url": "https://greenscreenmemes.com/bunny-gets-more-work-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-10-17",
-  "note": "配布元の説明: Green Screen Meme Template of an animated rabbit packing its briefcase only to be overwhelmed by a massive stack of paperwork slammed onto its desk",
+  "note": "配布元の説明: Green Screen Meme Template of an animated rabbit packing its briefcase only to be overwhelmed by a massive stack of paperwork slammed onto its desk／2026-12-22 目で確認",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 1.5,
+   "dur": 5.4,
+   "what": "かばんを持つウサギの横に、3.4秒で書類の山（11秒からいなくなる）"
   }
  },
  "greenscreenmemes/bunny-jumping-in-trash-can-green-screen.mp4": {
@@ -3549,21 +3547,20 @@
   }
  },
  "greenscreenmemes/cat-falling-asleep-green-screen-meme.mp4": {
-  "name": "Cat falling asleep",
+  "name": "社員証の猫（メガネ）",
   "animal": "猫",
   "emotions": [
    "tired"
   ],
-  "auto": true,
   "meme": "cat-falling-asleep-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/cat-falling-asleep-green-screen-meme/",
   "resolution": "1080x1920",
   "site_date": "2025-10-09",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 6,
+   "what": "メガネと社員証で上を見上げる（会社員・ぼんやり）"
   }
  },
  "greenscreenmemes/cat-fight-green-screen-meme.mp4": {
@@ -3675,21 +3672,21 @@
   }
  },
  "greenscreenmemes/cat-godzilla-laughing-green-screen.mp4": {
-  "name": "Cat Godzilla laughing",
+  "name": "ほえるように大笑いする猫",
   "animal": "猫",
   "emotions": [
+   "joy",
    "smug"
   ],
-  "auto": true,
   "meme": "cat-godzilla-laughing-green-screen",
   "source_url": "https://greenscreenmemes.com/cat-godzilla-laughing-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-09-16",
-  "note": "配布元の説明: Green Screen Meme Template of a British Shorthair cat holding a blanket and opening its mouth wide while audio of Godzilla roaring plays. Originating from viral TikTok and YouTube Shorts cat edit trends, creators use this template to express dramatic outbursts, villainous laughter, or over-the-top r",
+  "note": "配布元の説明: Green Screen Meme Template of a British Shorthair cat holding a blanket and opening its mouth wide while audio of Godzilla roaring plays. Originating from viral TikTok and YouTube Shorts cat edit trends, creators use this template to express dramatic outbursts, villainous laughter, or over-the-top r／2026-12-22 目で確認",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 1.5,
+   "dur": 5,
+   "what": "毛布をつかんで大口で叫ぶ（ゴジラの声）。2.6〜7秒"
   }
  },
  "greenscreenmemes/cat-hanging-on-the-ledge-green-screen.mp4": {
@@ -4180,21 +4177,20 @@
   }
  },
  "greenscreenmemes/cat-on-phone-eating-chips-green-screen.mp4": {
-  "name": "Cat on phone eating chips",
+  "name": "布団でスマホの子猫（着信でびっくり）",
   "animal": "猫",
   "emotions": [
-   "talk"
+   "shock"
   ],
-  "auto": true,
   "meme": "cat-on-phone-eating-chips-green-screen",
   "source_url": "https://greenscreenmemes.com/cat-on-phone-eating-chips-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-10-05",
-  "note": "配布元の説明: Green Screen Meme Template of a small kitten wrapped in a blanket eating potato chips while staring intently at a smartphone before getting startled and crying out[cite: 10]. Originating from viral TikTok and Douyin pet clips, this template is frequently used to illustrate late-night bingeing, inter",
+  "note": "配布元の説明: Green Screen Meme Template of a small kitten wrapped in a blanket eating potato chips while staring intently at a smartphone before getting startled and crying out[cite: 10]. Originating from viral TikTok and Douyin pet clips, this template is frequently used to illustrate late-night bingeing, inter／2026-12-22 目で確認",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 3.0,
+   "dur": 4.6,
+   "what": "ポテチを食べながらスマホ。5.6秒で驚いて鳴く"
   }
  },
  "greenscreenmemes/cat-playing-bagpipe-green-screen.mp4": {
@@ -4507,21 +4503,20 @@
   }
  },
  "greenscreenmemes/cat-shocked-meme-green-screen.mp4": {
-  "name": "Cat shocked",
+  "name": "紙をくわえて固まる黒猫",
   "animal": "猫",
   "emotions": [
    "shock"
   ],
-  "auto": true,
   "meme": "cat-shocked-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/cat-shocked-meme-green-screen/",
   "resolution": "720x1300",
   "site_date": "2025-07-24",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 4.5,
+   "dur": 4.2,
+   "what": "紙（チケットのよう）をくわえ、5秒から寄りで目を見開く"
   }
  },
  "greenscreenmemes/cat-shooting-ak-green-screen.mp4": {
@@ -4688,39 +4683,37 @@
   }
  },
  "greenscreenmemes/cat-slams-keyboard-meme-green-screen.mp4": {
-  "name": "Cat slams keyboard",
+  "name": "キーボードをたたく魔法使い猫",
   "animal": "猫",
   "emotions": [
    "anger"
   ],
-  "auto": true,
   "meme": "cat-slams-keyboard-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/cat-slams-keyboard-meme-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-10-17",
-  "note": "配布元の説明: Green Screen Meme Template of a black-and-white cat wearing a wizard hat typing rapidly on a pink computer keyboard and slamming its paws down in frustration",
+  "note": "配布元の説明: Green Screen Meme Template of a black-and-white cat wearing a wizard hat typing rapidly on a pink computer keyboard and slamming its paws down in frustration／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 5,
+   "what": "ピンクのパソコンで必死に打つ"
   }
  },
  "greenscreenmemes/cat-smirking-meme-green-screen.mp4": {
-  "name": "Cat smirking",
+  "name": "したり顔の猫",
   "animal": "猫",
   "emotions": [
    "smug"
   ],
-  "auto": true,
   "meme": "cat-smirking-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/cat-smirking-meme-green-screen/",
   "resolution": "1920x1080",
   "site_date": "2024-05-23",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 3.0,
+   "dur": 5,
+   "what": "目を細めてにやり（余裕・したり顔）"
   }
  },
  "greenscreenmemes/cat-smokes-and-relax-green-screen.mp4": {
@@ -5982,21 +5975,20 @@
   }
  },
  "greenscreenmemes/confused-dog-at-work-green-screen.mp4": {
-  "name": "Confused dog at work",
+  "name": "ヘッドセットの犬（窓口）",
   "animal": "犬",
   "emotions": [
-   "shock"
+   "talk"
   ],
-  "auto": true,
   "meme": "confused-dog-at-work-green-screen",
   "source_url": "https://greenscreenmemes.com/confused-dog-at-work-green-screen/",
   "resolution": "720x1280",
   "site_date": "2025-08-17",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 6,
+   "what": "ヘッドセットとネクタイで窓口・電話対応（左下が切れている）"
   }
  },
  "greenscreenmemes/continues-sneezing-cat-meme-green-screen.mp4": {
@@ -6326,21 +6318,20 @@
   }
  },
  "greenscreenmemes/cute-kitten-smiling-meme-green-screen.mp4": {
-  "name": "Cute kitten smiling",
+  "name": "目を細めるにっこり子猫",
   "animal": "猫",
   "emotions": [
    "joy"
   ],
-  "auto": true,
   "meme": "cute-kitten-smiling-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/cute-kitten-smiling-meme-green-screen/",
   "resolution": "1920x1080",
   "site_date": "2024-05-23",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 5,
+   "what": "目を細めて幸せそう"
   }
  },
  "greenscreenmemes/dance-till-youre-dead-dog-green-screen.mp4": {
@@ -7158,39 +7149,37 @@
   }
  },
  "greenscreenmemes/dog-hides-phone-green-screen-meme.mp4": {
-  "name": "Dog hides phone",
+  "name": "スマホを隠す犬",
   "animal": "犬",
   "emotions": [
    "talk"
   ],
-  "auto": true,
   "meme": "dog-hides-phone-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/dog-hides-phone-green-screen-meme/",
   "resolution": "1080x1920",
   "site_date": "2026-02-19",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 2.0,
+   "dur": 4.6,
+   "what": "スマホを見ていて、5秒から布団に隠れる"
   }
  },
  "greenscreenmemes/dog-hides-phone-green-screen.mp4": {
-  "name": "Dog hides phone",
+  "name": "スマホを背中に隠す犬",
   "animal": "犬",
   "emotions": [
-   "talk"
+   "smug"
   ],
-  "auto": true,
   "meme": "dog-hides-phone-green-screen",
   "source_url": "https://greenscreenmemes.com/dog-hides-phone-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-09-30",
-  "note": "配布元の説明: Green Screen Meme Template of a white chihuahua standing on its hind legs and quickly hiding a smartphone behind its back",
+  "note": "配布元の説明: Green Screen Meme Template of a white chihuahua standing on its hind legs and quickly hiding a smartphone behind its back／2026-12-22 目で確認",
   "show": {
    "ss": 0,
    "dur": 3.3,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "立ってスマホを見て、さっと背中に隠す（3.3秒しかない・音なし）"
   }
  },
  "greenscreenmemes/dog-hitting-pan-meme-green-screen.mp4": {
@@ -7518,22 +7507,21 @@
   }
  },
  "greenscreenmemes/dog-smiles-evilly-green-screen.mp4": {
-  "name": "Dog smiles evilly",
+  "name": "じわじわにやける犬",
   "animal": "犬",
   "emotions": [
    "joy",
    "smug"
   ],
-  "auto": true,
   "meme": "dog-smiles-evilly-green-screen",
   "source_url": "https://greenscreenmemes.com/dog-smiles-evilly-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-07-04",
-  "note": "配布元の説明: Green Screen Meme Template of a Chihuahua slowly forming a menacing grin to the dramatic sound of deep orchestral music. This viral visual originates from edited internet clips of a dog pulling its lips back to show its teeth, which creators utilize to signify malicious intent, devious plotting, or ",
+  "note": "配布元の説明: Green Screen Meme Template of a Chihuahua slowly forming a menacing grin to the dramatic sound of deep orchestral music. This viral visual originates from edited internet clips of a dog pulling its lips back to show its teeth, which creators utilize to signify malicious intent, devious plotting, or ／2026-12-22 目で確認",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 5.5,
+   "dur": 4.5,
+   "what": "真顔から6.8〜9.4秒にかけてにやーっと笑う（オーケストラの曲）"
   }
  },
  "greenscreenmemes/dog-snacking-on-couch-green-screen.mp4": {
@@ -7754,21 +7742,20 @@
   }
  },
  "greenscreenmemes/dogs-counting-green-screen.mp4": {
-  "name": "Dogs counting",
+  "name": "指折り数える2匹の犬",
   "animal": "犬",
   "emotions": [
    "smug"
   ],
-  "auto": true,
   "meme": "dogs-counting-green-screen",
   "source_url": "https://greenscreenmemes.com/dogs-counting-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-07-08",
-  "note": "配布元の説明: Green Screen Meme Template of an edit featuring two animated dogs meticulously counting on their paws, with the main brown dog holding a toothpick in its mouth. This viral clip, often set to a dramatic or slow-tempo background track, is widely used across social media platforms like TikTok to humoro",
+  "note": "配布元の説明: Green Screen Meme Template of an edit featuring two animated dogs meticulously counting on their paws, with the main brown dog holding a toothpick in its mouth. This viral clip, often set to a dramatic or slow-tempo background track, is widely used across social media platforms like TikTok to humoro／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 5,
+   "what": "茶色の犬が楊枝をくわえて指折り数える（確かめる・計算）"
   }
  },
  "greenscreenmemes/dogs-echo-sounds-meme.mp4": {
@@ -7936,21 +7923,21 @@
   }
  },
  "greenscreenmemes/duck-hesitates-green-screen.mp4": {
-  "name": "Duck hesitates",
+  "name": "ためらうガチョウ",
   "animal": "鳥",
   "emotions": [
-   "sad"
+   "sad",
+   "shock"
   ],
-  "auto": true,
   "meme": "duck-hesitates-green-screen",
   "source_url": "https://greenscreenmemes.com/duck-hesitates-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-06-27",
-  "note": "配布元の説明: Green Screen Meme Template of an animated goose with a blue head and an orange shirt looking conflicted before making a reluctant groaning sound. This reaction clip is frequently utilized by content creators to represent a moment of deep hesitation, internal debate, or giving a begrudging agreement ",
+  "note": "配布元の説明: Green Screen Meme Template of an animated goose with a blue head and an orange shirt looking conflicted before making a reluctant groaning sound. This reaction clip is frequently utilized by content creators to represent a moment of deep hesitation, internal debate, or giving a begrudging agreement ／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 5,
+   "what": "迷ってから3.8秒でしぶしぶうめく（アニメ）"
   }
  },
  "greenscreenmemes/dune-cat-meme.mp4": {
@@ -8860,21 +8847,21 @@
   }
  },
  "greenscreenmemes/grumpy-happy-dog-green-screen.mp4": {
-  "name": "Grumpy happy dog",
+  "name": "引きつった笑顔の犬",
   "animal": "犬",
   "emotions": [
-   "joy"
+   "joy",
+   "smug"
   ],
-  "auto": true,
   "meme": "grumpy-happy-dog-green-screen",
   "source_url": "https://greenscreenmemes.com/grumpy-happy-dog-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-04-16",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 4.5,
+   "dur": 4,
+   "what": "歯を見せて無理に笑う。4.5秒から大きい"
   }
  },
  "greenscreenmemes/guilty-dog-green-screen.mp4": {
@@ -9076,21 +9063,20 @@
   }
  },
  "greenscreenmemes/hamster-hits-keyboard-green-screen.mp4": {
-  "name": "Hamster hits keyboard",
+  "name": "キーボードをたたくハムスター",
   "animal": "ハムスター",
   "emotions": [
    "anger"
   ],
-  "auto": true,
   "meme": "hamster-hits-keyboard-green-screen",
   "source_url": "https://greenscreenmemes.com/hamster-hits-keyboard-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-09-23",
-  "note": "配布元の説明: Green Screen Meme Template of a cute animated hamster in a blue dress typing furiously on a computer keyboard before slamming it in frustration Popularized on TikTok and short-form video platforms, this viral 3D animation is commonly used to depict online stress, intense gaming moments, or raging at",
+  "note": "配布元の説明: Green Screen Meme Template of a cute animated hamster in a blue dress typing furiously on a computer keyboard before slamming it in frustration Popularized on TikTok and short-form video platforms, this viral 3D animation is commonly used to depict online stress, intense gaming moments, or raging at／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 5,
+   "what": "青い服で必死にキーボードを打つ（ゲーム・課金）"
   }
  },
  "greenscreenmemes/hamster-pointing-a-gun-emotionally-green-screen.mp4": {
@@ -9766,21 +9752,21 @@
   }
  },
  "greenscreenmemes/kitten-laughs-with-money-green-screen.mp4": {
-  "name": "Kitten laughs with money",
+  "name": "札束で笑う子猫",
   "animal": "猫",
   "emotions": [
+   "joy",
    "smug"
   ],
-  "auto": true,
   "meme": "kitten-laughs-with-money-green-screen",
   "source_url": "https://greenscreenmemes.com/kitten-laughs-with-money-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-09-12",
-  "note": "配布元の説明: Green Screen Meme Template of a cute kitten counting a stack of cash and laughing mischievously. Originating from AI-generated cat animations popular on TikTok and Instagram Reels, this clip is widely used to represent sudden financial gain, getting rich unexpectedly, or greedily celebrating money.",
+  "note": "配布元の説明: Green Screen Meme Template of a cute kitten counting a stack of cash and laughing mischievously. Originating from AI-generated cat animations popular on TikTok and Instagram Reels, this clip is widely used to represent sudden financial gain, getting rich unexpectedly, or greedily celebrating money.／2026-12-22 目で確認",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 4.0,
+   "dur": 4.6,
+   "what": "札束を持って4.7〜8.8秒に大笑い"
   }
  },
  "greenscreenmemes/kitten-licks-green-screen.mp4": {
@@ -9946,21 +9932,21 @@
   }
  },
  "greenscreenmemes/kitten-throwing-a-fit-green-screen.mp4": {
-  "name": "Kitten throwing a fit",
+  "name": "腕を組んでぷいっとする子猫",
   "animal": "猫",
   "emotions": [
-   "misc"
+   "anger",
+   "sad"
   ],
-  "auto": true,
   "meme": "kitten-throwing-a-fit-green-screen",
   "source_url": "https://greenscreenmemes.com/kitten-throwing-a-fit-green-screen/",
   "resolution": "720x1280",
   "site_date": "2026-08-29",
-  "note": "配布元の説明: Green Screen Meme Template of a Scottish Fold kitten wearing a pink bonnet and floral bib, standing with arms crossed and turning away dramatically while huffing. Originating from the popular pet account @rio_chm on TikTok, this template is widely used by creators to express petulance, mild anger, o",
+  "note": "配布元の説明: Green Screen Meme Template of a Scottish Fold kitten wearing a pink bonnet and floral bib, standing with arms crossed and turning away dramatically while huffing. Originating from the popular pet account @rio_chm on TikTok, this template is widely used by creators to express petulance, mild anger, o／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 5,
+   "what": "腕組みでそっぽを向く（すねる・だだをこねる）"
   }
  },
  "greenscreenmemes/kitten-typing-meme-green-screen.mp4": {
@@ -9982,21 +9968,20 @@
   }
  },
  "greenscreenmemes/kitten-vibing-green-screen.mp4": {
-  "name": "Kitten Vibing",
+  "name": "ノリノリで踊る子猫",
   "animal": "猫",
   "emotions": [
    "joy"
   ],
-  "auto": true,
   "meme": "kitten-vibing-green-screen",
   "source_url": "https://greenscreenmemes.com/kitten-vibing-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-07-04",
-  "note": "配布元の説明: Green Screen Meme Template of a 3D animated orange tabby kitten standing on its hind legs and performing a joyful dance routine. This widely shared internet clip captures the cute feline stepping from side to side and rhythmically pumping its front paws, making it a perfect reaction template for cel",
+  "note": "配布元の説明: Green Screen Meme Template of a 3D animated orange tabby kitten standing on its hind legs and performing a joyful dance routine. This widely shared internet clip captures the cute feline stepping from side to side and rhythmically pumping its front paws, making it a perfect reaction template for cel／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 5,
+   "what": "立って踊る（音が大きめ）"
   }
  },
  "greenscreenmemes/kitten-with-a-machine-gun-green-screen.mp4": {
@@ -10815,21 +10800,21 @@
   }
  },
  "greenscreenmemes/mean-muggin-cat-green-screen.mp4": {
-  "name": "Mean muggin cat",
+  "name": "にらみをきかせる猫",
   "animal": "猫",
   "emotions": [
-   "shock"
+   "shock",
+   "anger"
   ],
-  "auto": true,
   "meme": "mean-muggin-cat-green-screen",
   "source_url": "https://greenscreenmemes.com/mean-muggin-cat-green-screen/",
   "resolution": "1080x1972",
   "site_date": "2026-07-27",
-  "note": "配布元の説明: Green Screen Meme Template of a fluffy, dark-faced cat resting calmly while giving a intense, stern, judgment-filled stare directly toward the camera. This viral reaction format originates from popular pet social media clips and is commonly deployed by creators to represent silent judgment, deep sus",
+  "note": "配布元の説明: Green Screen Meme Template of a fluffy, dark-faced cat resting calmly while giving a intense, stern, judgment-filled stare directly toward the camera. This viral reaction format originates from popular pet social media clips and is commonly deployed by creators to represent silent judgment, deep sus／2026-12-22 目で確認",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 7.0,
+   "dur": 5,
+   "what": "寝そべってじっとにらむ（決意・不機嫌）。7秒から大きい"
   }
  },
  "greenscreenmemes/meme-green-screen-2.mp4": {
@@ -10980,39 +10965,38 @@
   }
  },
  "greenscreenmemes/monkey-begging-green-screen.mp4": {
-  "name": "Monkey begging",
+  "name": "手を伸ばしてねだるサル",
   "animal": "サル",
   "emotions": [
    "sad"
   ],
-  "auto": true,
   "meme": "monkey-begging-green-screen",
   "source_url": "https://greenscreenmemes.com/monkey-begging-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2024-10-24",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 2.8,
+   "what": "手を伸ばしてお願い。3秒から遠ざかるので until 2.8"
   }
  },
  "greenscreenmemes/monkey-chilling-green-screen-2.mp4": {
-  "name": "Monkey Chilling",
+  "name": "ストローハットでくつろぐサル",
   "animal": "サル",
   "emotions": [
-   "smug"
+   "smug",
+   "joy"
   ],
-  "auto": true,
   "meme": "monkey-chilling-green-screen-2",
   "source_url": "https://greenscreenmemes.com/monkey-chilling-green-screen-2/",
   "resolution": "2160x3840",
   "site_date": "2024-11-05",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 5,
+   "what": "麦わら帽でドリンクを飲んでくつろぐ"
   }
  },
  "greenscreenmemes/monkey-chilling-green-screen.mp4": {
@@ -11161,22 +11145,21 @@
   }
  },
  "greenscreenmemes/monkey-doom-scrolling-green-screen.mp4": {
-  "name": "Monkey doom Scrolling",
+  "name": "タオルを巻いてスマホを見るサル",
   "animal": "サル",
   "emotions": [
    "smug",
-   "anger"
+   "joy"
   ],
-  "auto": true,
   "meme": "monkey-doom-scrolling-green-screen",
   "source_url": "https://greenscreenmemes.com/monkey-doom-scrolling-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-09-12",
-  "note": "配布元の説明: Green Screen Meme Template of a monkey wearing a white bath towel turban while doomscrolling on a smartphone and laughing hysterically. Originating from viral AI-generated animal video trends across TikTok and Instagram Reels, this clip captures a monkey relaxing in a towel, casually swiping on a ph",
+  "note": "配布元の説明: Green Screen Meme Template of a monkey wearing a white bath towel turban while doomscrolling on a smartphone and laughing hysterically. Originating from viral AI-generated animal video trends across TikTok and Instagram Reels, this clip captures a monkey relaxing in a towel, casually swiping on a ph／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 4.6,
+   "what": "お風呂上がりにだらっとスマホ（0〜4.5秒は静か）。5.7秒で大笑い"
   }
  },
  "greenscreenmemes/monkey-drinking-from-straw-green-screen.mp4": {
@@ -11395,21 +11378,20 @@
   }
  },
  "greenscreenmemes/monkey-slams-keyboard-green-screen.mp4": {
-  "name": "Monkey slams keyboard",
+  "name": "キーボードをたたくサル（ワイシャツ）",
   "animal": "サル",
   "emotions": [
    "anger"
   ],
-  "auto": true,
   "meme": "monkey-slams-keyboard-green-screen",
   "source_url": "https://greenscreenmemes.com/monkey-slams-keyboard-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-09-26",
-  "note": "配布元の説明: Green Screen Meme Template of a baby monkey wearing a white dress shirt and tie furiously typing on a computer keyboard before angrily slamming it down ",
+  "note": "配布元の説明: Green Screen Meme Template of a baby monkey wearing a white dress shirt and tie furiously typing on a computer keyboard before angrily slamming it down ／2026-12-22 目で確認",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 4.0,
+   "dur": 3.3,
+   "what": "4.5〜7.3秒に激しくたたく。7.5秒から緑のにじみが出るので until 7.3"
   }
  },
  "greenscreenmemes/monkey-snoring-green-screen.mp4": {
@@ -11796,21 +11778,21 @@
   }
  },
  "greenscreenmemes/oh-my-god-what-the-dog-green-screen.mp4": {
-  "name": "Oh my God… what the dog",
+  "name": "見上げて驚く犬（オーマイゴッド）",
   "animal": "犬",
   "emotions": [
-   "shock"
+   "shock",
+   "joy"
   ],
-  "auto": true,
   "meme": "oh-my-god-what-the-dog-green-screen",
   "source_url": "https://greenscreenmemes.com/oh-my-god-what-the-dog-green-screen/",
   "resolution": "1080x1972",
   "site_date": "2026-08-20",
-  "note": "配布元の説明: Green Screen Meme Template of a light-colored dog looking upward with wide eyes as dramatic opera music plays in the background. Originating from a viral TikTok audio paired with the phrase \"What the dog doin?\", this reaction template is commonly used to express bewilderment, shock, or utter confusi",
+  "note": "配布元の説明: Green Screen Meme Template of a light-colored dog looking upward with wide eyes as dramatic opera music plays in the background. Originating from a viral TikTok audio paired with the phrase \"What the dog doin?\", this reaction template is commonly used to express bewilderment, shock, or utter confusi／2026-12-22 目で確認",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 4.0,
+   "dur": 5,
+   "what": "遠くから寄ってきて、目を見開いて見上げる（オペラ風の曲）。4秒から大きい"
   }
  },
  "greenscreenmemes/oo-ee-a-e-a-cat-green-screen.mp4": {
@@ -12599,21 +12581,20 @@
   }
  },
  "greenscreenmemes/sad-cat-green-screen-2.mp4": {
-  "name": "Sad cat",
+  "name": "見上げてしょんぼりの猫",
   "animal": "猫",
   "emotions": [
    "sad"
   ],
-  "auto": true,
   "meme": "sad-cat-green-screen-2",
   "source_url": "https://greenscreenmemes.com/sad-cat-green-screen-2/",
   "resolution": "1080x1920",
   "site_date": "2026-09-26",
-  "note": "配布元の説明: Green Screen Meme Template of a Scottish Fold kitten wearing tiny blue boxing gloves while being spoken to in Russian",
+  "note": "配布元の説明: Green Screen Meme Template of a Scottish Fold kitten wearing tiny blue boxing gloves while being spoken to in Russian／2026-12-22 目で確認",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 9.0,
+   "dur": 3.8,
+   "what": "前半はボクシンググローブ。9秒から見上げて悲しそう"
   }
  },
  "greenscreenmemes/sad-dog-green-screen-meme.mp4": {
@@ -12652,21 +12633,20 @@
   }
  },
  "greenscreenmemes/sad-dog-thinking-green-screen-meme.mp4": {
-  "name": "Sad dog thinking",
+  "name": "カフェラテと考えこむ犬",
   "animal": "犬",
   "emotions": [
    "sad"
   ],
-  "auto": true,
   "meme": "sad-dog-thinking-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/sad-dog-thinking-green-screen-meme/",
   "resolution": "1080x1920",
   "site_date": "2025-09-22",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 6,
+   "what": "ラテを前にしみじみ考える（左下が切れている）"
   }
  },
  "greenscreenmemes/sad-hamster-cotton-eye-joe.mp4": {
@@ -12724,21 +12704,20 @@
   }
  },
  "greenscreenmemes/sad-monkey-meme-green-screen.mp4": {
-  "name": "Sad monkey",
+  "name": "ぬいぐるみを抱くサル",
   "animal": "サル",
   "emotions": [
    "sad"
   ],
-  "auto": true,
   "meme": "sad-monkey-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/sad-monkey-meme-green-screen/",
   "resolution": "720x1280",
   "site_date": "2026-02-24",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 4.6,
+   "what": "ぬいぐるみに寄りかかってしょんぼり。5秒から別のサルに変わるので until 4.6"
   }
  },
  "greenscreenmemes/sad-penguin-green-screen-meme.mp4": {
@@ -13046,21 +13025,20 @@
   }
  },
  "greenscreenmemes/sleepy-monkey-meme-green-screen.mp4": {
-  "name": "Sleepy Monkey",
+  "name": "こっくりこっくりのサル",
   "animal": "サル",
   "emotions": [
    "tired"
   ],
-  "auto": true,
   "meme": "sleepy-monkey-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/sleepy-monkey-meme-green-screen/",
   "resolution": "720x1300",
   "site_date": "2025-07-21",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 5.5,
+   "what": "座ったまま居眠り。5.5秒から動いて画面の外へ"
   }
  },
  "greenscreenmemes/sloth-the-goonies-what-green-screen-meme.mp4": {
@@ -13135,21 +13113,20 @@
   }
  },
  "greenscreenmemes/smiling-monkey-green-screen.mp4": {
-  "name": "Smiling monkey",
+  "name": "大笑いするサル",
   "animal": "サル",
   "emotions": [
    "joy"
   ],
-  "auto": true,
   "meme": "smiling-monkey-green-screen",
   "source_url": "https://greenscreenmemes.com/smiling-monkey-green-screen/",
   "resolution": "720x1280",
   "site_date": "2026-08-25",
-  "note": "配布元の説明: Green Screen Meme Template of a monkey smiling widely before breaking into chaotic, loud laughter. This viral reaction clip features a crab-eating macaque vocalizing enthusiastically, commonly used to represent sinister delight, sarcastic agreement, or uncontrollable amusement at an awkward situatio",
+  "note": "配布元の説明: Green Screen Meme Template of a monkey smiling widely before breaking into chaotic, loud laughter. This viral reaction clip features a crab-eating macaque vocalizing enthusiastically, commonly used to represent sinister delight, sarcastic agreement, or uncontrollable amusement at an awkward situatio／2026-12-22 目で確認",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 2.5,
+   "dur": 4.2,
+   "what": "にやっとしてから3.5〜6.4秒に大口で笑う"
   }
  },
  "greenscreenmemes/snoring-cat-green-screen-meme.mp4": {
@@ -13787,39 +13764,37 @@
   }
  },
  "greenscreenmemes/tired-cat-looking-green-screen-meme.mp4": {
-  "name": "Tired cat looking",
+  "name": "ぐったり座る猫",
   "animal": "猫",
   "emotions": [
    "tired"
   ],
-  "auto": true,
   "meme": "tired-cat-looking-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/tired-cat-looking-green-screen-meme/",
   "resolution": "1080x1920",
   "site_date": "2025-10-07",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 6,
+   "what": "背中を丸めてぐったり"
   }
  },
  "greenscreenmemes/tired-looking-dog-meme-green-screen.mp4": {
-  "name": "Tired looking dog",
+  "name": "げっそり顔の犬",
   "animal": "犬",
   "emotions": [
    "tired"
   ],
-  "auto": true,
   "meme": "tired-looking-dog-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/tired-looking-dog-meme-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-06-09",
-  "note": "配布元の説明: Green Screen Meme Template of a tired-looking, scruffy chihuahua mix dog wearing a black vest and slowly turning its head. This viral video clip stems from popular social media trends tracking exhausted or unbothered pets, frequently paired with slow harmonica music to represent extreme fatigue or w",
+  "note": "配布元の説明: Green Screen Meme Template of a tired-looking, scruffy chihuahua mix dog wearing a black vest and slowly turning its head. This viral video clip stems from popular social media trends tracking exhausted or unbothered pets, frequently paired with slow harmonica music to represent extreme fatigue or w／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 5,
+   "what": "疲れきった顔（二日酔い・徹夜）。ハーモニカの曲入り"
   }
  },
  "greenscreenmemes/tired-monkey-green-screen-2.mp4": {
@@ -14220,22 +14195,21 @@
   }
  },
  "greenscreenmemes/wizard-cat-calling-meme-green-screen.mp4": {
-  "name": "Wizard cat calling",
+  "name": "電話する魔法使い猫",
   "animal": "猫",
   "emotions": [
-   "anger",
-   "talk"
+   "talk",
+   "anger"
   ],
-  "auto": true,
   "meme": "wizard-cat-calling-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/wizard-cat-calling-meme-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-10-23",
-  "note": "配布元の説明: Green Screen Meme Template of a black-and-white cat wearing a wizard hat while holding a pink phone to its ear as it rings",
+  "note": "配布元の説明: Green Screen Meme Template of a black-and-white cat wearing a wizard hat while holding a pink phone to its ear as it rings／2026-12-22 目で確認",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 6.6,
+   "what": "ピンクの電話でまくしたてる"
   }
  },
  "greenscreenmemes/wizard-cat-eating-pizza-green-screen.mp4": {

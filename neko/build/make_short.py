@@ -18,7 +18,7 @@ def font(size): return ImageFont.truetype(FONT, size)
 
 story_path = pathlib.Path(sys.argv[1]); story = json.load(open(story_path, encoding="utf-8"))
 # 2026-12-20 ユーザー指示: 同じミームを1本の中で2回以上使わない・ミームを細切れにしない
-_ids = [a.get("id") for _b in story.get("beats", []) for a in _b.get("actors", []) if a.get("id")]
+_ids = [i for _b in story.get("beats", []) for i in dict.fromkeys(a.get("id") for a in _b.get("actors", []) if a.get("id"))]  # 1つの場面で同じ素材を左右に分けて置く（会話する2匹の猫 m040）のは1回と数える
 _dup = sorted({i for i in _ids if _ids.count(i) > 1})
 if _dup: sys.exit(f"止めました: 同じミームを2回以上使っています（{', '.join(_dup)}）。1本の中では1回まで")
 # 2026-12-22 ユーザー「なんか同じ素材ばかりな気がする。使い回しはしてもいいんだけど、もっと他にもたくさんの素材があったでしょ？」
