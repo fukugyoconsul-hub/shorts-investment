@@ -15,7 +15,7 @@ for key, x in sorted(info.items(), key=lambda kv: (not kv[0].startswith("memesst
     if lb and lb.get("skip"): continue
     if not lb: todo.append((key, x)); continue
     f = fresh.get(lb.get("meme"), {})
-    cat.append({"file": "raw/" + key, **{k: lb.get(k) for k in ("name", "animal", "emotions", "note", "meme", "source_url", "resolution")}, **({"place": lb["place"]} if lb.get("place") else {}), **({"show": lb["show"]} if lb.get("show") else {}), "freshness": f.get("status", "未確認"),
+    cat.append({"file": "raw/" + key, **{k: lb.get(k) for k in ("name", "animal", "emotions", "note", "meme", "source_url", "resolution")}, **({"place": lb["place"]} if lb.get("place") else {}), **({"show": lb["show"]} if lb.get("show") else {}), **({"ng": lb["ng"]} if lb.get("ng") else {}), "freshness": f.get("status", "未確認"),
                 "channels180": max(f.get("n180", 0), f.get("seen180", 0)), "sec": x["sec"], "size": f"{x['w']}x{x['h']}", "audio": x["audio"], "source": key.split("/")[0], "peek": x["peek"]})
 # 番号は一度付けたら変えない（台本が id で素材を指すため）。2026-12-22 素材を大きく増やしたときに、並び順で番号がずれないようにした
 _old = {}

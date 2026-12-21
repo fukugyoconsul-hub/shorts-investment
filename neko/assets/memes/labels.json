@@ -4697,7 +4697,8 @@
    "ss": 0,
    "dur": 5,
    "what": "ピンクのパソコンで必死に打つ"
-  }
+  },
+  "ng": "モニターの左上に元動画の字幕の残り（…ibes / n）がずっと映る（2026-12-22 018 で見つけた）。キーボードをたたく猫は m717（茶トラの魔法使い猫、字幕なし）を使う"
  },
  "greenscreenmemes/cat-smirking-meme-green-screen.mp4": {
   "name": "したり顔の猫",
@@ -5112,7 +5113,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ng": "上に打った文字（meow meow…）が映り、猫も小さい（2026-12-22 015 で見つけた）"
  },
  "greenscreenmemes/cat-vibing-green-screen-meme.mp4": {
   "name": "Cat vibing",

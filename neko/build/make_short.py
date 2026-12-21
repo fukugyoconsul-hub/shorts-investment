@@ -32,7 +32,8 @@ def _recent_memes():
     import json as _j
     pp = ROOT / "publish/published-main.json"
     if not pp.exists(): return []
-    rec = sorted(((r.get("publishAt") or "", k, r) for k, r in _j.load(open(pp, encoding="utf-8")).items()), key=lambda x: x[0])
+    # 差し替えた旧版（replaced・deletedAt）は公開されないので数えない（2026-12-22、削除済みの旧版で止まった）
+    rec = sorted(((r.get("publishAt") or "", k, r) for k, r in _j.load(open(pp, encoding="utf-8")).items() if not (r.get("replaced") or r.get("deletedAt"))), key=lambda x: x[0])
     me = next((i for i, (_, k, _r) in enumerate(rec) if k == story.get("id") or k == story.get("replaces")), None)
     prev = rec[:me][-7:] if me is not None else rec[-7:]
     out = []
@@ -76,6 +77,7 @@ def resolve(a):
     if a.get("id") and not a.get("file"):
         it = next((c for c in _CAT if c["id"] == a["id"]), None)
         if not it: raise SystemExit(f"素材 id が見つかりません: {a['id']}")
+        if it.get("ng"): raise SystemExit(f"止めました: {a['id']}（{it.get('name')}）は使わない素材です: {it['ng']}")  # 映ってはいけない物がある素材（labels.json の ng。2026-12-22）
         a["file"] = it["file"].removeprefix("raw/")
         for k, v in (it.get("place") or {}).items(): a.setdefault(k, v)  # 素材ごとの置き方（切り口の向きなど。catalog の place）
     f = a["file"].removeprefix("raw/")
