@@ -111,7 +111,8 @@
     "sheetStatus": "公開予約",
     "replaced": true,
     "replacedAt": "2026-12-21T16:36:58.054Z",
-    "slot": "2026-12-23T03:00:00.000Z"
+    "slot": "2026-12-23T03:00:00.000Z",
+    "deletedAt": "2026-12-21T17:00:30.616Z"
   },
   "016_waribkan": {
     "videoId": "-QskFvfBx20",
@@ -169,7 +170,8 @@
     "sheetStatus": "公開予約",
     "replaced": true,
     "replacedAt": "2026-12-21T16:45:15.355Z",
-    "slot": "2026-12-24T03:00:00.000Z"
+    "slot": "2026-12-24T03:00:00.000Z",
+    "deletedAt": "2026-12-21T17:00:32.273Z"
   },
   "019_xmas_bocchi": {
     "videoId": "nvdp680Ym48",
@@ -227,7 +229,8 @@
     "sheetStatus": "公開予約",
     "replaced": true,
     "replacedAt": "2026-12-21T16:45:37.723Z",
-    "slot": "2026-12-25T03:00:00.000Z"
+    "slot": "2026-12-25T03:00:00.000Z",
+    "deletedAt": "2026-12-21T17:00:33.883Z"
   },
   "020_xmas_bakushi": {
     "videoId": "qDncYXoe7PE",
@@ -285,7 +288,8 @@
     "sheetStatus": "公開予約",
     "replaced": true,
     "replacedAt": "2026-12-21T16:53:07.156Z",
-    "slot": "2026-12-26T03:00:00.000Z"
+    "slot": "2026-12-26T03:00:00.000Z",
+    "deletedAt": "2026-12-21T17:00:35.947Z"
   },
   "017_ichiman": {
     "videoId": "cOND55D02JE",
@@ -343,7 +347,8 @@
     "sheetStatus": "公開予約",
     "replaced": true,
     "replacedAt": "2026-12-21T16:53:28.380Z",
-    "slot": "2026-12-27T03:00:00.000Z"
+    "slot": "2026-12-27T03:00:00.000Z",
+    "deletedAt": "2026-12-21T17:00:38.058Z"
   },
   "018_yukyu": {
     "videoId": "xiUTFvYsvKY",
