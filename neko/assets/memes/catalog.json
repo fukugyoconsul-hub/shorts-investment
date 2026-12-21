@@ -17040,19 +17040,19 @@
  },
  {
   "file": "raw/greenscreenmemes/talking-cat-meme-green-screen.mp4",
-  "name": "Talking cat",
+  "name": "会話する2匹の猫（大きめ・別版）",
   "animal": "猫",
   "emotions": [
    "talk"
   ],
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "meme": "talking-cat-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/talking-cat-meme-green-screen/",
   "resolution": "1920x1080",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 12.6,
+   "what": "m705 とほぼ同じ映像。左オレンジ 0〜2.4秒・4.4〜8.4秒、右キジトラ 2.9〜4.1秒・8.6〜11.6秒（動きで測定、やや乱れる）。m705 を優先"
   },
   "freshness": "未確認",
   "channels180": 0,
@@ -17691,19 +17691,19 @@
  },
  {
   "file": "raw/greenscreenmemes/two-cats-talking-meme-green-screen.mp4",
-  "name": "two cats talking",
+  "name": "会話する2匹の猫（大きめ）",
   "animal": "猫",
   "emotions": [
    "talk"
   ],
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "meme": "two-cats-talking-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/two-cats-talking-meme-green-screen/",
   "resolution": "720x1280",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 11.4,
+   "what": "m040 と同じ2匹を大きく映した版。左オレンジ 0〜2.3秒・4.1〜7.7秒、右キジトラ 2.4〜4.0秒・7.9〜11.4秒がしゃべる（動きで測定）。左右に分けて置く: 左 region [0,0.47]・align left、右 region [0.47,1]・align right・mute（ユーザーのお気に入り）"
   },
   "freshness": "未確認",
   "channels180": 0,
@@ -18220,19 +18220,20 @@
  },
  {
   "file": "raw/greenscreenmemes/yapapa-cat-meme-green-screen.mp4",
-  "name": "Yapapa Cat",
+  "name": "ヤパパ猫（目を細めて叫ぶ茶トラ）",
   "animal": "猫",
   "emotions": [
-   "misc"
+   "anger",
+   "sad"
   ],
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
   "meme": "yapapa-cat-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/yapapa-cat-meme-green-screen/",
   "resolution": "1080x1920",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 1.0,
+   "dur": 6.2,
+   "what": "0.4秒は静かに横目。1.2秒から目を細めて大口で「ヤパパ！」と何度も叫ぶ（6.8秒まで）。不満・嘆きを叫ぶ場面に（ユーザーのお気に入り）"
   },
   "freshness": "未確認",
   "channels180": 0,

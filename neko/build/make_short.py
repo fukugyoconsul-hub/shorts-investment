@@ -19,6 +19,11 @@ def font(size): return ImageFont.truetype(FONT, size)
 story_path = pathlib.Path(sys.argv[1]); story = json.load(open(story_path, encoding="utf-8"))
 # 2026-12-20 ユーザー指示: 同じミームを1本の中で2回以上使わない・ミームを細切れにしない
 _ids = [i for _b in story.get("beats", []) for i in dict.fromkeys(a.get("id") for a in _b.get("actors", []) if a.get("id"))]  # 1つの場面で同じ素材を左右に分けて置く（会話する2匹の猫 m040）のは1回と数える
+# お気に入り（assets/memes/favorites.json。2026-12-22 ユーザー「このミーム好きなんだよね。頻度高めで」）: 同じグループの素材（会話する猫の m040・m705 など）は同じミームとして数える
+_FAV = json.load(open(ROOT / "assets/memes/favorites.json", encoding="utf-8")) if (ROOT / "assets/memes/favorites.json").exists() else {"groups": {}}
+_FAVOF = {i: g for g, v in _FAV.get("groups", {}).items() for i in v.get("ids", [])}
+def _key(i): return "fav:" + _FAVOF[i] if i in _FAVOF else i
+_ids = [k for _b in story.get("beats", []) for k in dict.fromkeys(_key(a.get("id")) for a in _b.get("actors", []) if a.get("id"))]
 _dup = sorted({i for i in _ids if _ids.count(i) > 1})
 if _dup: sys.exit(f"止めました: 同じミームを2回以上使っています（{', '.join(_dup)}）。1本の中では1回まで")
 # 2026-12-22 ユーザー「なんか同じ素材ばかりな気がする。使い回しはしてもいいんだけど、もっと他にもたくさんの素材があったでしょ？」
@@ -36,10 +41,11 @@ def _recent_memes():
         if not ms:
             sp = ROOT / "stories" / f"{k}.json"
             ms = [x.get("id") for b in (_j.load(open(sp, encoding="utf-8")).get("beats", []) if sp.exists() else []) for x in b.get("actors", [])]
-        out.append((k, set(m for m in ms if m)))
+        out.append((k, set(_key(m) for m in ms if m)))
     return out
 _rc = _recent_memes()
-_over = sorted({i for i in set(_ids) if sum(i in ms for _, ms in _rc) >= 2})
+_over = sorted({i for i in set(_ids) if sum(i in ms for _, ms in _rc) >= (int(_FAV.get("max_in_recent7", 4)) if i.startswith("fav:") else 2)})  # お気に入りは直前7本のうち4本まで
+if not any(i.startswith("fav:") for i in _ids) and _FAVOF: print("注意: お気に入りのミーム（" + "・".join(v["name"] for v in _FAV["groups"].values() if v.get("ids")) + "）が入っていない。気持ちが合う場面があれば入れる（assets/memes/favorites.json）")
 if _over and "--allow-reuse" not in sys.argv:
     sys.exit("止めました: 直前の7本のうち2本以上で使ったミームがあります（" + ", ".join(f"{i}: " + "・".join(k for k, ms in _rc if i in ms) for i in _over) + "）。まだ使っていない素材から、場面の気持ち・声に合うものを選ぶ")
 for _n, _b in enumerate(story.get("beats", []), 1):
@@ -129,6 +135,8 @@ def analyze(file, ss, dur, region=None):
     if len(rows) == 0: rows, cols = np.arange(h), np.arange(w)
     m = 24
     x0, x1 = max(cols[0] - m, 0), min(cols[-1] + m, w - 1); y0, y1 = max(rows[0] - m, 0), min(rows[-1] + m, h - 1)
+    if region:  # 余白（m）で region の外まで切り出さない（会話する猫 m705 で、隣の猫の切り口の線が細い筋で映った。2026-12-22）
+        x0, x1 = max(x0, int(region[0] * w)), min(x1, int(region[1] * w) - 1)
     return {"key": "0x%02X%02X%02X" % tuple(key), "box": [int(x0), int(y0), int(x1 - x0 + 1) // 2 * 2, int(y1 - y0 + 1) // 2 * 2], "src_wh": [w, h], "touch_bottom": bool(y1 >= h - 12), "clip": clip}
 
 # ---------- 画像（見出し・背景・文字） ----------
