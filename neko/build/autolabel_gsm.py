@@ -24,7 +24,7 @@ cut = (datetime.date.today() - datetime.timedelta(days=365)).isoformat()
 added = skipped = 0
 for p in sorted(RAW.glob("*.mp4")):
     key = f"greenscreenmemes/{p.name}"
-    if key in labels: continue
+    if key in labels and not labels[key].get("auto"): continue  # 手で直したラベル（auto なし）は触らない。auto のものは説明文が増えたら作り直す
     x = items.get(p.name)
     if not x: continue
     d = desc.get(x["page"], {}); pr = probe.get(p.name, {})

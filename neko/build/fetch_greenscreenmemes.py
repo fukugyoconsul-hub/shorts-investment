@@ -3,7 +3,7 @@
 # 使い方: python -X utf8 -I build/fetch_greenscreenmemes.py [--limit N]  → assets/memes/raw/greenscreenmemes/<記事のスラッグ>.mp4
 #   既にあるファイルは飛ばす。1本ごとに少し待つ（サイトに負担をかけない）。取れなかったものは _fetch_log.json に残す
 #   素材の生ファイルは公開リポジトリに入れない（.gitignore 済み）。クラウドは書き出しのときに必要な分だけここから取る（make_short.py）
-import json, pathlib, re, sys, time, urllib.request
+import json, pathlib, re, sys, time, urllib.request, urllib.parse
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets/memes/raw/greenscreenmemes"; OUT.mkdir(parents=True, exist_ok=True)
 items = [x for x in json.load(open(ROOT / "research/gsm_animals.json", encoding="utf-8")) if x.get("mp4") and x["mp4"].endswith(".mp4") and "cloudflarestream" not in x["mp4"]]
@@ -27,7 +27,7 @@ for x in items:
     p = OUT / (slug + ".mp4")
     if p.exists(): continue  # もう1本の取得が先に取ったもの
     try:
-        data = urllib.request.urlopen(urllib.request.Request(x["mp4"], headers={"User-Agent": "Mozilla/5.0"}), timeout=90).read()
+        data = urllib.request.urlopen(urllib.request.Request(urllib.parse.quote(x["mp4"], safe=":/%?=&"), headers={"User-Agent": "Mozilla/5.0"}), timeout=90).read()
         if len(data) < 20000: raise ValueError(f"小さすぎる {len(data)}B")
         p.write_bytes(data); have.add(p.name); n += 1
         src.setdefault("files", {})[p.name] = x["page"] + " | " + x["mp4"]

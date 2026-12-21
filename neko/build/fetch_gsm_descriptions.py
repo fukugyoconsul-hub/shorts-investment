@@ -3,6 +3,10 @@
 import json, pathlib, re, html, time, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 items = json.load(open(ROOT / "research/gsm_animals.json", encoding="utf-8"))
+# 手元（またはクラウドの一時フォルダ）に取れた素材の記事を先に（_source.json にある記事）
+_src = json.load(open(ROOT / "assets/memes/raw/greenscreenmemes/_source.json", encoding="utf-8")).get("files", {}) if (ROOT / "assets/memes/raw/greenscreenmemes/_source.json").exists() else {}
+_have = {v.split(" | ")[0].split(" (")[0] for v in _src.values()}
+items = [x for x in items if x["page"] in _have] + ([x for x in items if x["page"] not in _have] if "--all" in __import__("sys").argv else [])
 op = ROOT / "research/gsm_descriptions.json"; out = json.load(open(op, encoding="utf-8")) if op.exists() else {}
 n = 0
 for x in items:
