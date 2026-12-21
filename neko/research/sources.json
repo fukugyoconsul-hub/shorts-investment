@@ -1,4 +1,21 @@
 {
- "memesstyle.com": {"url": "https://www.memesstyle.com/cat-meme-list", "how": "一覧ページに出る配布リンク（r2.dev）を直接保存。trend_research.py が毎週自動で確認", "terms": "「ご自由に」の記載のみ。商用・収益化・クレジットの記載なし", "checked": "2026-12-17"},
- "neko-meme-site.vercel.app": {"url": "https://neko-meme-site.vercel.app/sozai-list", "how": "元のYouTube動画へのリンク集でファイル配布なし → 使わない（YouTubeから落とさない）", "terms": "記載なし", "checked": "2026-12-17"}
+ "memesstyle.com": {
+  "url": "https://www.memesstyle.com/cat-meme-list",
+  "how": "一覧ページに出る配布リンク（r2.dev）を直接保存。trend_research.py が毎週自動で確認",
+  "terms": "「ご自由に」の記載のみ。商用・収益化・クレジットの記載なし",
+  "checked": "2026-12-17"
+ },
+ "neko-meme-site.vercel.app": {
+  "url": "https://neko-meme-site.vercel.app/sozai-list",
+  "how": "元のYouTube動画へのリンク集でファイル配布なし → 使わない（YouTubeから落とさない）",
+  "terms": "記載なし",
+  "checked": "2026-12-17",
+  "note": "2026-12-21 再確認: /sozai-list はYouTubeリンク集のみ（20本・配布なし）。/p/2〜4 は404（存在しない）"
+ },
+ "greenscreenmemes.com": {
+  "url": "https://greenscreenmemes.com/",
+  "how": "各記事ページに出る media.greenscreenmemes.com の mp4 を直接保存（ログイン不要。サイトマップ post-sitemap1〜8 から探す）",
+  "terms": "利用規約: 加工して自分の作品に使うのはよいが、元の形のまま自分のものとして再投稿は不可。元クリップの権利は元の持ち主",
+  "checked": "2026-12-21"
+ }
 }

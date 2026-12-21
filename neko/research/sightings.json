@@ -1,15 +1,156 @@
 [
- {"date": "2026-12-17", "meme": "banana-cat", "channel": "ほのぼの猫ミーム", "video": "静かなる退職/世代別NISA", "how": "週次リサーチの一覧画像（目視）"},
- {"date": "2026-12-17", "meme": "banana-cat", "channel": "猫ミーム日和", "video": "日本とアメリカ 年越しの違い", "how": "目視"},
- {"date": "2026-12-17", "meme": "huh-cat", "channel": "ほのぼの猫ミーム", "video": "お金の心理実験", "how": "目視"},
- {"date": "2026-12-17", "meme": "huh-cat", "channel": "Real catmeme", "video": "When Mom Says NO but Grandma Says YES", "how": "目視"},
- {"date": "2026-12-17", "meme": "screaming-bird", "channel": "ほのぼの猫ミーム", "video": "DVDのロゴ/男の普通の人生", "how": "目視"},
- {"date": "2026-12-17", "meme": "screaming-bird", "channel": "ネコ太郎", "video": "曜日別・1週間の感じ方/世代別ドパガキの歴史", "how": "目視"},
- {"date": "2026-12-17", "meme": "goose", "channel": "ほのぼの猫ミーム", "video": "世代別NISA/寝る前/営業マンの出張/発熱", "how": "目視"},
- {"date": "2026-12-17", "meme": "smiling-shiba", "channel": "ほのぼの猫ミーム", "video": "お金の心理実験/ADHD", "how": "目視"},
- {"date": "2026-12-17", "meme": "smiling-shiba", "channel": "ネコ太郎", "video": "成人式・陰キャと陽キャ", "how": "目視"},
- {"date": "2026-12-17", "meme": "crying-cat", "channel": "ほのぼの猫ミーム", "video": "男と女グループ旅行/ボーナス別", "how": "目視"},
- {"date": "2026-12-17", "meme": "screaming-marmot", "channel": "ほのぼの猫ミーム", "video": "寝る前のリアル", "how": "目視"},
- {"date": "2026-12-17", "meme": "maxwell-cat", "channel": "MrLasse", "video": "僕のゲームのマクスウェル猫の問題", "how": "目視"},
- {"date": "2026-12-17", "meme": "punch-monkey", "channel": "Cat Memes Hub", "video": "Rest in Peace, Punch", "how": "目視"}
+ {
+  "date": "2026-12-17",
+  "meme": "banana-cat",
+  "channel": "ほのぼの猫ミーム",
+  "video": "静かなる退職/世代別NISA",
+  "how": "週次リサーチの一覧画像（目視）"
+ },
+ {
+  "date": "2026-12-17",
+  "meme": "banana-cat",
+  "channel": "猫ミーム日和",
+  "video": "日本とアメリカ 年越しの違い",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-17",
+  "meme": "huh-cat",
+  "channel": "ほのぼの猫ミーム",
+  "video": "お金の心理実験",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-17",
+  "meme": "huh-cat",
+  "channel": "Real catmeme",
+  "video": "When Mom Says NO but Grandma Says YES",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-17",
+  "meme": "screaming-bird",
+  "channel": "ほのぼの猫ミーム",
+  "video": "DVDのロゴ/男の普通の人生",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-17",
+  "meme": "screaming-bird",
+  "channel": "ネコ太郎",
+  "video": "曜日別・1週間の感じ方/世代別ドパガキの歴史",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-17",
+  "meme": "goose",
+  "channel": "ほのぼの猫ミーム",
+  "video": "世代別NISA/寝る前/営業マンの出張/発熱",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-17",
+  "meme": "smiling-shiba",
+  "channel": "ほのぼの猫ミーム",
+  "video": "お金の心理実験/ADHD",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-17",
+  "meme": "smiling-shiba",
+  "channel": "ネコ太郎",
+  "video": "成人式・陰キャと陽キャ",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-17",
+  "meme": "crying-cat",
+  "channel": "ほのぼの猫ミーム",
+  "video": "男と女グループ旅行/ボーナス別",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-17",
+  "meme": "screaming-marmot",
+  "channel": "ほのぼの猫ミーム",
+  "video": "寝る前のリアル",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-17",
+  "meme": "maxwell-cat",
+  "channel": "MrLasse",
+  "video": "僕のゲームのマクスウェル猫の問題",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-17",
+  "meme": "punch-monkey",
+  "channel": "Cat Memes Hub",
+  "video": "Rest in Peace, Punch",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-21",
+  "meme": "screaming-bird",
+  "channel": "ほのぼの猫ミーム",
+  "video": "DVDのロゴが角に当たる瞬間を待つ人/曜日別(ネコ太郎)",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-21",
+  "meme": "goose",
+  "channel": "ほのぼの猫ミーム",
+  "video": "もし18歳だったら複利の解説",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-21",
+  "meme": "smiling-shiba",
+  "channel": "ネコ太郎",
+  "video": "成人式・陰キャと陽キャの違い",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-21",
+  "meme": "crying-cat",
+  "channel": "ほのぼの猫ミーム",
+  "video": "男と女グループ旅行の違い",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-21",
+  "meme": "banana-cat",
+  "channel": "ほのぼの猫ミーム",
+  "video": "友達がフラれた時の男子と女子の違い/静かなる退職",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-21",
+  "meme": "banana-cat",
+  "channel": "メニブル / manybloom",
+  "video": "穴に落ちたバナナ猫を追ってみよう（マイクラ）",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-21",
+  "meme": "angry-cat",
+  "channel": "Cat Memes Hub",
+  "video": "POV When your boss understands the assignment",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-21",
+  "meme": "screaming-cat",
+  "channel": "Meowriarty",
+  "video": "When you get an A-（しゃべる猫＋スマホ）",
+  "how": "目視"
+ },
+ {
+  "date": "2026-12-21",
+  "meme": "laughing-dog",
+  "channel": "ほのぼの猫ミーム",
+  "video": "男と女グループ旅行の違い（パチンコ）",
+  "how": "目視"
+ }
 ]

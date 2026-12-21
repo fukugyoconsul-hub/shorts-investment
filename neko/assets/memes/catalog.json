@@ -8,6 +8,8 @@
   ],
   "note": "キャラのコスプレ",
   "meme": "generic-m02",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 11.3,
@@ -26,13 +28,15 @@
   ],
   "note": "",
   "meme": "angry-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
    "what": "怒って鳴く（0.1〜2.6秒・3.4秒〜）"
   },
   "freshness": "現役",
-  "channels180": 33,
+  "channels180": 43,
   "sec": 6.8,
   "size": "1280x720",
   "audio": true,
@@ -49,6 +53,8 @@
   ],
   "note": "既存の曲入り",
   "meme": "girlfriend-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0.3,
    "dur": 5.0,
@@ -72,6 +78,8 @@
   ],
   "note": "曲入りの可能性",
   "meme": "generic-m07",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -95,13 +103,15 @@
   ],
   "note": "曲入りの可能性",
   "meme": "wop-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
    "what": "曲・声が続く。どこを切っても良い"
   },
   "freshness": "下火",
-  "channels180": 3,
+  "channels180": 2,
   "sec": 10.9,
   "size": "1280x720",
   "audio": true,
@@ -119,13 +129,15 @@
   ],
   "note": "",
   "meme": "driving-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
    "what": "曲・声が続く。どこを切っても良い"
   },
   "freshness": "現役",
-  "channels180": 42,
+  "channels180": 48,
   "sec": 6.3,
   "size": "1280x720",
   "audio": true,
@@ -143,13 +155,15 @@
   ],
   "note": "元の動画が小さく画質が低い（右と下が切れている）。大きく置くとぼやけるので、1場面目・山場・サムネイルには使わない。叫ぶ場面は m066 を（2026-12-18）",
   "meme": "screaming-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "360x640",
   "show": {
    "ss": 0,
    "dur": 3.2,
    "what": "叫ぶ（0.2〜1.7秒・2.1〜2.9秒）"
   },
   "freshness": "現役",
-  "channels180": 31,
+  "channels180": 34,
   "sec": 7.3,
   "size": "360x640",
   "audio": true,
@@ -166,6 +180,8 @@
   ],
   "note": "お願い",
   "meme": "generic-m16",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 1.0,
    "dur": 4.0,
@@ -190,6 +206,8 @@
   ],
   "note": "",
   "meme": "generic-m04",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0.2,
    "dur": 5.0,
@@ -213,6 +231,8 @@
   ],
   "note": "曲入りの可能性",
   "meme": "generic-m06",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -236,6 +256,8 @@
   ],
   "note": "144px・画質低",
   "meme": "generic-m10",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "144x144",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 8.9,
@@ -254,6 +276,8 @@
   ],
   "note": "緑を抜くと体が白く飛んで見える（2026-12-18 試し作りで差し替え）。使うなら place の sim を下げて確かめてから",
   "meme": "generic-m11",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 13.3,
@@ -272,6 +296,8 @@
   ],
   "note": "退職・出発",
   "meme": "generic-m12",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -295,6 +321,8 @@
   ],
   "note": "",
   "meme": "generic-m13",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -318,6 +346,8 @@
   ],
   "note": "仕事・トレード中／緑が暗い素材。place の sim:0.06 で抜く（既定の0.16だと猫ごと抜けて欠ける。2026-12-18）",
   "meme": "typing-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "place": {
    "sim": 0.06
   },
@@ -327,7 +357,7 @@
    "what": "曲・声が続く。どこを切っても良い"
   },
   "freshness": "現役",
-  "channels180": 22,
+  "channels180": 29,
   "sec": 5.6,
   "size": "1280x720",
   "audio": true,
@@ -344,6 +374,8 @@
   ],
   "note": "既存の曲入り／頭が上の端で平らに切れている素材。place の behind_bubble で吹き出しの後ろからのぞかせて切り口を隠す。置く場面はどの段階にも吹き出しが要る（2026-12-17）／新しい型（simple）では切り口が隠せないので使えない（make_short.py が止める）",
   "meme": "chipi-chipi",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "place": {
    "behind_bubble": true
   },
@@ -370,6 +402,8 @@
   ],
   "note": "",
   "meme": "generic-m18",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 4.0,
@@ -393,6 +427,8 @@
   ],
   "note": "曲入りの可能性",
   "meme": "generic-m19",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -417,6 +453,8 @@
   ],
   "note": "曲入りの可能性／新しい型で大きく置くと体の切れ端が残って形がくずれる。使わない（2026-12-18）",
   "meme": "dj-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "freshness": "現役",
   "channels180": 20,
   "sec": 10.0,
@@ -436,6 +474,8 @@
   ],
   "note": "",
   "meme": "generic-m21",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -459,6 +499,8 @@
   ],
   "note": "",
   "meme": "generic-m23",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "360x640",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -483,6 +525,8 @@
   ],
   "note": "",
   "meme": "generic-m24",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -506,6 +550,8 @@
   ],
   "note": "曲入りの可能性",
   "meme": "koto-nai",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 4.0,
@@ -529,6 +575,8 @@
   ],
   "note": "曲入りの可能性",
   "meme": "koto-nai",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 4.0,
@@ -553,6 +601,8 @@
   ],
   "note": "右の猫は元の映像で縦に切れている。切り口を画面の右端へ寄せる（place の align right）か、黒猫だけ見える大きさで",
   "meme": "generic-m27",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -576,6 +626,8 @@
   ],
   "note": "2匹が素材の中で小さく、右の猫は縦に切れている。画面では小さく映るので、けんか・対立は m061（向き合う2匹）を（2026-12-19）",
   "meme": "cat-fight",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 3.0,
@@ -599,6 +651,8 @@
   ],
   "note": "",
   "meme": "generic-m31",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 4.0,
@@ -622,6 +676,8 @@
   ],
   "note": "大きく置くと顔がぼやける（2026-12-18 試し作り t1218c）。脇役・小さめで",
   "meme": "rizz-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -645,6 +701,8 @@
   ],
   "note": "",
   "meme": "generic-m29",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 4.0,
@@ -669,6 +727,8 @@
   ],
   "note": "口を大きく開けて食べるので、コマで止まると叫んでいるように見える。食べる場面だけに使う（2026-12-18）",
   "meme": "generic-m33",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 13.8,
@@ -688,6 +748,8 @@
   ],
   "note": "笑う犬／右側がまっすぐ切れている素材。place の align:right で切り口を画面の右端に隠す（2026-12-17）",
   "meme": "smiling-dog",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "place": {
    "align": "right"
   },
@@ -715,6 +777,8 @@
   ],
   "note": "チャートを見る役",
   "meme": "dog-computer",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 4.0,
@@ -739,6 +803,8 @@
   ],
   "note": "",
   "meme": "generic-m36",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0.8,
    "dur": 5.1,
@@ -763,6 +829,8 @@
   ],
   "note": "",
   "meme": "huh-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0.2,
    "dur": 5.0,
@@ -787,6 +855,8 @@
   ],
   "note": "笑っている犬",
   "meme": "laughing-dog",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 4.8,
@@ -811,6 +881,8 @@
   ],
   "note": "",
   "meme": "generic-m39",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 4.0,
@@ -834,6 +906,8 @@
   ],
   "note": "",
   "meme": "sad-dog",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 4.0,
@@ -857,6 +931,8 @@
   ],
   "note": "",
   "meme": "generic-m41",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 13.7,
@@ -876,6 +952,8 @@
   ],
   "note": "曲入りの可能性／回る途中のコマはぶれて黒い塊に見える（2026-12-19 005 の1場面目）。1場面目・サムネイルには使わない",
   "meme": "oiiai-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0.2,
    "dur": 5.2,
@@ -899,6 +977,8 @@
   ],
   "note": "左がまっすぐ切れている（画面の左端に付ける）。「語り出す」「話しかける」場面に（2026-12-18）／会話の相手は m040 の右のキジトラ（region [0.55,1]・align right）。僕＝このオレンジ、友達＝キジトラで会話を再現できる（2026-12-19 ユーザー指摘）",
   "meme": "generic-m43",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "place": {
    "align": "left"
   },
@@ -925,6 +1005,8 @@
   ],
   "note": "左にオレンジ（m039 と同じ猫）、右にキジトラ。片方がしゃべる間、もう片方は止まった顔。オレンジ 0〜2.4秒・4.5〜8.0秒、キジトラ 2.5〜4.4秒・8.4〜11.7秒（動きで測定）。1匹だけ使うなら region（右のキジトラ＝[0.55,1.0]・align right）。2匹とも出すなら m039（左）と、このキジトラ（右）を別々に置き、聞き手は mute（2026-12-19）",
   "meme": "generic-m44",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 8.4,
    "dur": 3.3,
@@ -949,6 +1031,8 @@
   ],
   "note": "",
   "meme": "generic-m28",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -972,6 +1056,8 @@
   ],
   "note": "曲入りの可能性／元の映像で猫が小さく、上下に大きく跳ねるので、跳ねる範囲ごと切り抜くと画面では小さく映る（2026-12-18 試し作り t1218e・f）。大きく見せたい山場・1場面目には m070（ハムスター）・m034（舌を出す犬）・m002（帽子の猫）を。使うなら h 1300 以上の脇役で",
   "meme": "happy-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -995,6 +1081,8 @@
   ],
   "note": "",
   "meme": "huh-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 3.0,
    "dur": 3.8,
@@ -1019,6 +1107,8 @@
   ],
   "note": "",
   "meme": "hungry-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 4.6,
@@ -1042,6 +1132,8 @@
   ],
   "note": "とぼける",
   "meme": "generic-m48",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -1066,6 +1158,8 @@
   ],
   "note": "",
   "meme": "generic-m49",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -1089,6 +1183,8 @@
   ],
   "note": "曲入りの可能性／丸まった姿のまま回って踊る（曲入り）。止まったコマでは静かな丸まった猫に見え、表情は変わらない。のんきな楽しさ・ノリの場面に短く使う。強い喜び・興奮・1場面目・サムネイルには表情の強いミームを（2026-12-18 試し作りで単調になった）",
   "meme": "maxwell-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -1113,6 +1209,8 @@
   ],
   "note": "49秒・長い",
   "meme": "generic-m51",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 4.0,
@@ -1136,6 +1234,8 @@
   ],
   "note": "演出用",
   "meme": "generic-m52",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1920x1080",
   "show": {
    "ss": 0,
    "dur": 3.0,
@@ -1160,6 +1260,8 @@
   ],
   "note": "",
   "meme": "pop-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1270x720",
   "show": {
    "ss": 0.3,
    "dur": 4.2,
@@ -1183,6 +1285,8 @@
   ],
   "note": "",
   "meme": "generic-m54",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 4.0,
@@ -1207,6 +1311,8 @@
   ],
   "note": "",
   "meme": "generic-m55",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -1231,6 +1337,8 @@
   ],
   "note": "恐怖",
   "meme": "shivering-dog",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0.3,
    "dur": 4.6,
@@ -1254,6 +1362,8 @@
   ],
   "note": "銃の表現に注意",
   "meme": "generic-m57",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 4.9,
@@ -1272,6 +1382,8 @@
   ],
   "note": "緑を抜くと体が白く飛んで見える（2026-12-18 試し作りで差し替え）。使うなら place の sim を下げて確かめてから",
   "meme": "generic-m58",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 7.5,
@@ -1290,6 +1402,8 @@
   ],
   "note": "緑が暗い素材。place の sim:0.07 で抜く（既定の0.16だと猫が白い切れ端だけになる。2026-12-18）",
   "meme": "generic-m59",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "place": {
    "sim": 0.07
   },
@@ -1316,6 +1430,8 @@
   ],
   "note": "",
   "meme": "generic-m61",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0.3,
    "dur": 5.0,
@@ -1339,6 +1455,8 @@
   ],
   "note": "曲入りの可能性",
   "meme": "generic-m62",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "640x360",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -1363,6 +1481,8 @@
   ],
   "note": "2.0秒から左に体の切れ端が映る。place の until 1.95 でその手前のコマで止める。ss は 0〜1.0 で使う（2026-12-18）",
   "meme": "generic-m63",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "place": {
    "until": 1.95
   },
@@ -1390,6 +1510,8 @@
   ],
   "note": "不満・嫌悪",
   "meme": "generic-m66",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 2.0,
    "dur": 4.0,
@@ -1414,6 +1536,8 @@
   ],
   "note": "対立",
   "meme": "generic-m68",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -1437,6 +1561,8 @@
   ],
   "note": "",
   "meme": "generic-m69",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "640x360",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -1460,6 +1586,8 @@
   ],
   "note": "",
   "meme": "generic-m71",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -1483,6 +1611,8 @@
   ],
   "note": "曲入りの可能性",
   "meme": "generic-m20",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -1506,6 +1636,8 @@
   ],
   "note": "大きく置くと顔がぼやける（元の画質が低い。2026-12-18 試し作りで差し替え）。脇役・小さめで使う",
   "meme": "generic-m60",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 7.9,
@@ -1524,6 +1656,8 @@
   ],
   "note": "",
   "meme": "thurston-waffles",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 2.4,
@@ -1548,6 +1682,8 @@
   ],
   "note": "呆然",
   "meme": "generic-m70",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -1571,6 +1707,8 @@
   ],
   "note": "place の sim:0.24・despill:0・erode:2 で抜く（001・004 で調整した値。2026-12-18）",
   "meme": "banana-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x698",
   "place": {
    "sim": 0.24,
    "despill": 0,
@@ -1599,6 +1737,8 @@
   ],
   "note": "曲入りの可能性",
   "meme": "driftveil-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "640x360",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -1622,6 +1762,8 @@
   ],
   "note": "既存の曲入り",
   "meme": "dancing-hamster",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -1646,6 +1788,8 @@
   ],
   "note": "",
   "meme": "generic-m76",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -1670,6 +1814,8 @@
   ],
   "note": "嫌悪／元の映像で頭の上が切れていて画質も低い。大きく置くとぼやけて切り口が見える（2026-12-18 試し作り・12-19 の 009・010 で確認）。小さめの脇役で、嫌悪の場面だけに",
   "meme": "generic-m77",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 6.6,
@@ -1688,6 +1834,8 @@
   ],
   "note": "",
   "meme": "generic-m78",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "640x480",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -1711,6 +1859,8 @@
   ],
   "note": "窓口・税務署・銀行の役／声が出るのは 1.3〜3.3秒・7.0〜8.9秒・12.5〜14.1秒。ss 0 だと最初の1.2秒が無音（1場面目なら ss 1.2）（2026-12-18）",
   "meme": "customer-service-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "852x480",
   "show": {
    "ss": 0.9,
    "dur": 2.8,
@@ -1734,6 +1884,8 @@
   ],
   "note": "あざ笑う／素材の左右に黒い帯があり、大きく置くと帯が見える。新しい型では小さめか別のミームで（2026-12-18）",
   "meme": "pointing-laughing-cat",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "640x360",
   "freshness": "現役",
   "channels180": 13,
   "sec": 5.1,
@@ -1753,6 +1905,8 @@
   ],
   "note": "",
   "meme": "generic-m81",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1920x1080",
   "show": {
    "ss": 0,
    "dur": 4.6,
@@ -1777,6 +1931,8 @@
   ],
   "note": "参考チャンネルで多用／画面では小さく立っているだけで、叫びは音で伝わる。見た目で叫びを見せたい場面（山場・オチ）は叫ぶ猫 m006・m066 を使う（2026-12-18）",
   "meme": "screaming-marmot",
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "resolution": "1280x720",
   "show": {
    "ss": 2.2,
    "dur": 3.6,
@@ -1790,5 +1946,212 @@
   "source": "memesstyle",
   "peek": "p_3dd391ec62.jpg",
   "id": "m077"
+ },
+ {
+  "file": "raw/greenscreenmemes/Banana-cat-crying-meme-green-screen.mp4",
+  "name": "泣くバナナ猫",
+  "animal": "猫",
+  "emotions": [
+   "sad"
+  ],
+  "note": "バナナ猫が涙の滝。画面内の猫は小さい（実質約250px）。脇役・一瞬向き",
+  "meme": "banana-cat",
+  "source_url": "https://greenscreenmemes.com/banana-cat-crying-meme-green-screen/",
+  "resolution": "1920x1080（猫は小さい）",
+  "show": {
+   "ss": 0,
+   "dur": 6,
+   "what": "泣き続ける（全編ほぼ同じ動き。ネタの切り替えには6秒で十分）"
+  },
+  "freshness": "現役",
+  "channels180": 19,
+  "sec": 8.2,
+  "size": "1920x1080",
+  "audio": true,
+  "source": "greenscreenmemes",
+  "peek": "p_bb3f595203.jpg",
+  "id": "m078"
+ },
+ {
+  "file": "raw/greenscreenmemes/Black-Cat-Counting-Money-Green-Screen.mp4",
+  "name": "お金を数える黒猫",
+  "animal": "猫",
+  "emotions": [
+   "smug"
+  ],
+  "note": "札束を数える。お金ネタ向き。上半身で小さめ",
+  "meme": "counting-money-cat",
+  "source_url": "https://greenscreenmemes.com/black-cat-counting-money-green-screen/",
+  "resolution": "1080x1920",
+  "show": {
+   "ss": 3.4,
+   "dur": 5,
+   "what": "札を数え続ける（音が大きいのは3.4〜9秒）"
+  },
+  "freshness": "現役",
+  "channels180": 48,
+  "sec": 11.0,
+  "size": "1080x1920",
+  "audio": true,
+  "source": "greenscreenmemes",
+  "peek": "p_37b153312a.jpg",
+  "id": "m079"
+ },
+ {
+  "file": "raw/greenscreenmemes/Cat-begging-for-money-Green-Screen.mp4",
+  "name": "お金をねだる猫",
+  "animal": "猫",
+  "emotions": [
+   "sad",
+   "talk"
+  ],
+  "note": "財布を持って手を出す（おねだり・無心）",
+  "meme": "begging-money-cat",
+  "source_url": "https://greenscreenmemes.com/cat-begging-for-money-green-screen/",
+  "resolution": "1080x1972",
+  "show": {
+   "ss": 0,
+   "dur": 5,
+   "what": "財布を差し出して頼む（音は0〜2秒と5〜7秒）"
+  },
+  "freshness": "現役",
+  "channels180": 9,
+  "sec": 9.2,
+  "size": "1080x1972",
+  "audio": true,
+  "source": "greenscreenmemes",
+  "peek": "p_60684dc257.jpg",
+  "id": "m080"
+ },
+ {
+  "file": "raw/greenscreenmemes/Cat-counts-money-Green-Screen.mp4",
+  "name": "お金を数える茶トラ",
+  "animal": "猫",
+  "emotions": [
+   "smug"
+  ],
+  "note": "札束を数える",
+  "meme": "counting-money-cat",
+  "source_url": "https://greenscreenmemes.com/cat-counts-money-green-screen/",
+  "resolution": "1080x1920",
+  "show": {
+   "ss": 3.4,
+   "dur": 5,
+   "what": "札を数え続ける（音は4〜9秒）"
+  },
+  "freshness": "現役",
+  "channels180": 48,
+  "sec": 11.0,
+  "size": "1080x1920",
+  "audio": true,
+  "source": "greenscreenmemes",
+  "peek": "p_527742e804.jpg",
+  "id": "m081"
+ },
+ {
+  "file": "raw/greenscreenmemes/Cat-points-a-gun-then-starts-crying-Green-Screen.mp4",
+  "name": "銃を向けて泣き出す猫",
+  "animal": "猫",
+  "emotions": [
+   "anger",
+   "sad"
+  ],
+  "note": "銃を向けたあと泣く。左・下が画面端で切れている",
+  "meme": "gun-cry-cat",
+  "source_url": "https://greenscreenmemes.com/cat-points-a-gun-then-starts-crying-green-screen/",
+  "resolution": "1080x1920",
+  "place": {
+   "align": "left"
+  },
+  "show": {
+   "ss": 0,
+   "dur": 5,
+   "what": "銃を向けて泣く（全編同じ顔の動き）"
+  },
+  "freshness": "少ない",
+  "channels180": 1,
+  "sec": 10.8,
+  "size": "1080x1920",
+  "audio": true,
+  "source": "greenscreenmemes",
+  "peek": "p_687650aa42.jpg",
+  "id": "m082"
+ },
+ {
+  "file": "raw/greenscreenmemes/Christmas-Cat-Looking-at-Camera-Green-Screen.mp4",
+  "name": "サンタ帽の猫（クリスマス）",
+  "animal": "猫",
+  "emotions": [
+   "talk",
+   "joy"
+  ],
+  "note": "クリスマス・年末の場面用。12/24・12/25の話向き",
+  "meme": "christmas-cat",
+  "source_url": "https://greenscreenmemes.com/christmas-cat-looking-at-camera-meme-green-screen/",
+  "resolution": "1080x1920",
+  "show": {
+   "ss": 0,
+   "dur": 5,
+   "what": "サンタ帽でカメラを見る（音は一定）"
+  },
+  "freshness": "現役",
+  "channels180": 16,
+  "sec": 15.1,
+  "size": "1080x1920",
+  "audio": true,
+  "source": "greenscreenmemes",
+  "peek": "p_ad812c2e86.jpg",
+  "id": "m083"
+ },
+ {
+  "file": "raw/greenscreenmemes/Christmas-oooiiiaaa-cat-green-screen.mp4",
+  "name": "回るクリスマス猫（oiia）",
+  "animal": "猫",
+  "emotions": [
+   "joy"
+  ],
+  "note": "oiia猫のクリスマス版。猫は小さめ（4K素材なので実質は高め）",
+  "meme": "oiia-cat",
+  "source_url": "https://greenscreenmemes.com/christmas-oooiiiaaa-cat-green-screen/",
+  "resolution": "2160x3840",
+  "show": {
+   "ss": 0,
+   "dur": 6,
+   "what": "回る猫が小さいので脇役の一瞬だけ"
+  },
+  "freshness": "現役",
+  "channels180": 38,
+  "sec": 19.5,
+  "size": "2160x3840",
+  "audio": true,
+  "source": "greenscreenmemes",
+  "peek": "p_8883037d9a.jpg",
+  "id": "m084"
+ },
+ {
+  "file": "raw/greenscreenmemes/Shiba-Inu-dog-dancing.mp4",
+  "name": "踊る柴犬風の犬（大写し）",
+  "animal": "犬",
+  "emotions": [
+   "joy",
+   "smug"
+  ],
+  "note": "67秒の長い素材。見せ場を選んで使う",
+  "meme": "shiba-dance",
+  "source_url": "https://greenscreenmemes.com/shiba-inu-dog-dancing/",
+  "resolution": "1080x1920",
+  "show": {
+   "ss": 0,
+   "dur": 5,
+   "what": "顔の大写し。音は42〜63秒が大きい。冒頭は静かなので先頭から5秒で使う"
+  },
+  "freshness": "現役",
+  "channels180": 15,
+  "sec": 67.2,
+  "size": "1080x1920",
+  "audio": true,
+  "source": "greenscreenmemes",
+  "peek": "p_0c0d5c089a.jpg",
+  "id": "m085"
  }
 ]
