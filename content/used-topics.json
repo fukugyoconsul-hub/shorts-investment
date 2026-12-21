@@ -4247,5 +4247,22 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "YCjXRSQY-UA"
+  },
+  {
+    "title": "普通預金0.6％で100万円の利息は？",
+    "topics": [
+      "基礎:普通預金金利は政策金利など短期金利に遅れて連動する",
+      "仕組み:利息は預金額×年利で、年0.6％なら100万円で年6千円(税引前)",
+      "注意点:利息は税引前で約20.315％引かれ、物価上昇率と比べて実質で見る必要がある"
+    ],
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-23T23:00:00.000Z",
+    "videoId": "KkRArQxrnQ0",
+    "category": "統計",
+    "format": "kaisetsu",
+    "firstCardVariant": "new",
+    "chart": "IRSTCI01JPM156N",
+    "newsAngle": "日銀利上げで普通預金の金利アップ！年0.6％なら100万円の利息はいくら？(あるじゃん（All About マネー）)",
+    "relatedMainVideoId": "YCjXRSQY-UA"
   }
 ]
