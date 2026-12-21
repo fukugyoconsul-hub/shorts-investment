@@ -40,3 +40,5 @@ main-youtube-token.json
 main-sheets-token.json
 neko/assets/memes/raw/**/_source_rev.json
 neko/assets/memes/raw/**/_fetch_log*.json
+# greenscreenmemes の素材はクラウドが配布元から取る（make_short.py）。暗号化した写しは公開リポジトリに入れない（2026-12-22 誤って710本・2.6GBを暗号化したため）
+neko/assets/memes/enc/greenscreenmemes/

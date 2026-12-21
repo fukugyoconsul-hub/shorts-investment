@@ -52,7 +52,10 @@ if mode == "encrypt":
     for p in sorted(RAW.glob("*/*")):
         if p.suffix.lower() not in EXT:
             continue
-        rel = p.relative_to(RAW).as_posix(); h = sha(p); out = ENC / (rel + ".enc")
+        rel = p.relative_to(RAW).as_posix()
+        if rel.startswith("greenscreenmemes/"):  # 配布元からクラウドが取るので暗号化しない（2026-12-22、全部を暗号化して2.6GBになりかけた）
+            continue
+        h = sha(p); out = ENC / (rel + ".enc")
         if man.get(rel) == h and out.exists():
             continue
         out.parent.mkdir(parents=True, exist_ok=True)

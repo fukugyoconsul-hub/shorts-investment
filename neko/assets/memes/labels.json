@@ -14444,5 +14444,25 @@
    "dur": 6.2,
    "what": "0.4秒は静かに横目。1.2秒から目を細めて大口で「ヤパパ！」と何度も叫ぶ（6.8秒まで）。不満・嘆きを叫ぶ場面に（ユーザーのお気に入り）"
   }
+ },
+ "tiktok/screaming-bird-greenscreenmemes.mp4": {
+  "name": "叫ぶ青い鳥（大口で絶叫する灰青色の鳥）",
+  "animal": "鳥",
+  "emotions": [
+   "shock",
+   "anger"
+  ],
+  "meme": "screaming-bird",
+  "note": "TikTok @greenscreenmemes.com の Screaming bird meme green screen（7382981766878989610、2024-06-22）。配布サイトに無く、2026-12-22 ユーザーの許可で TikTok の再生用 720x1280 版を取り込み／2026-12-22 目で確認: 右と下がまっすぐ切れている（place で右下に付けて隠す）。驚き・絶叫・「えーーっ！」の場面に（ユーザーのお気に入り）",
+  "source_url": "https://www.tiktok.com/@greenscreenmemes.com/video/7382981766878989610",
+  "show": {
+   "ss": 0,
+   "dur": 4.9,
+   "what": "0〜4.9秒ずっとくちばしを大きく開けて絶叫（5.0秒で終わる）"
+  },
+  "place": {
+   "align": "right",
+   "bottom": 1920
+  }
  }
 }
