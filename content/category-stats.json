@@ -1,269 +1,269 @@
 {
   "株式": {
-    "totalViews": 5015,
-    "videoCount": 14,
+    "totalViews": 5038,
+    "videoCount": 15,
     "format": "ranking",
-    "avgViews": 358,
-    "avgRetentionPercentage": 40.7
+    "avgViews": 336,
+    "avgRetentionPercentage": 44
   },
   "世界情勢": {
-    "totalViews": 2516,
+    "totalViews": 2517,
     "videoCount": 10,
     "format": "qa",
     "avgViews": 252,
-    "avgRetentionPercentage": 47.9
+    "avgRetentionPercentage": 47.7
   },
   "FX": {
-    "totalViews": 2051,
-    "videoCount": 13,
+    "totalViews": 2482,
+    "videoCount": 14,
     "format": "kaisetsu",
-    "avgViews": 158,
-    "avgRetentionPercentage": 64
+    "avgViews": 177,
+    "avgRetentionPercentage": 64.4
   },
   "テクニカル": {
-    "totalViews": 850,
+    "totalViews": 1489,
     "videoCount": 11,
     "format": "kaisetsu",
-    "avgViews": 77,
-    "avgRetentionPercentage": 99.8
+    "avgViews": 135,
+    "avgRetentionPercentage": 94
   },
   "金融": {
-    "totalViews": 1282,
+    "totalViews": 1295,
     "videoCount": 9,
     "format": "qa",
-    "avgViews": 142,
-    "avgRetentionPercentage": 54.9
+    "avgViews": 144,
+    "avgRetentionPercentage": 54.1
   },
   "コモディティ": {
-    "totalViews": 3468,
-    "videoCount": 12,
+    "totalViews": 3643,
+    "videoCount": 13,
     "format": "ranking",
-    "avgViews": 289,
+    "avgViews": 280,
     "avgRetentionPercentage": 57.1
   },
   "ファンダメンタルズ": {
-    "totalViews": 1068,
-    "videoCount": 10,
-    "format": "kaisetsu",
-    "avgViews": 107,
-    "avgRetentionPercentage": 35.5
-  },
-  "CFD": {
-    "totalViews": 1840,
-    "videoCount": 10,
-    "format": "kaisetsu",
-    "avgViews": 184,
-    "avgRetentionPercentage": 53.2
-  },
-  "債券": {
-    "totalViews": 4022,
+    "totalViews": 1274,
     "videoCount": 11,
     "format": "kaisetsu",
-    "avgViews": 366,
-    "avgRetentionPercentage": 54.6
+    "avgViews": 116,
+    "avgRetentionPercentage": 48.7
+  },
+  "CFD": {
+    "totalViews": 1947,
+    "videoCount": 11,
+    "format": "kaisetsu",
+    "avgViews": 177,
+    "avgRetentionPercentage": 56.6
+  },
+  "債券": {
+    "totalViews": 4196,
+    "videoCount": 11,
+    "format": "kaisetsu",
+    "avgViews": 381,
+    "avgRetentionPercentage": 52.3
   },
   "不動産": {
-    "totalViews": 3086,
+    "totalViews": 3090,
     "videoCount": 9,
     "format": "qa",
     "avgViews": 343,
-    "avgRetentionPercentage": 53.2
+    "avgRetentionPercentage": 55.5
   },
   "経済史": {
-    "totalViews": 2249,
-    "videoCount": 11,
+    "totalViews": 2318,
+    "videoCount": 12,
     "format": "ranking",
-    "avgViews": 204,
-    "avgRetentionPercentage": 46.4
+    "avgViews": 193,
+    "avgRetentionPercentage": 41.6
   },
   "暗号資産": {
-    "totalViews": 1905,
-    "videoCount": 8,
-    "format": "kaisetsu",
-    "avgViews": 238,
-    "avgRetentionPercentage": 65.9
-  },
-  "日本経済": {
-    "totalViews": 5583,
+    "totalViews": 2374,
     "videoCount": 9,
-    "format": "qa",
-    "avgViews": 620,
+    "format": "kaisetsu",
+    "avgViews": 264,
     "avgRetentionPercentage": 67.9
   },
-  "保険": {
-    "totalViews": 1372,
-    "videoCount": 9,
-    "format": "kaisetsu",
-    "avgViews": 152,
-    "avgRetentionPercentage": 137.1
-  },
-  "年金": {
-    "totalViews": 2320,
-    "videoCount": 8,
-    "format": "kaisetsu",
-    "avgViews": 290,
-    "avgRetentionPercentage": 51.2
-  },
-  "行動経済学": {
-    "totalViews": 3618,
-    "videoCount": 8,
-    "format": "qa",
-    "avgViews": 452,
-    "avgRetentionPercentage": 55.9
-  },
-  "税金": {
-    "totalViews": 907,
-    "videoCount": 8,
-    "format": "kaisetsu",
-    "avgViews": 113,
-    "avgRetentionPercentage": 58.8
-  },
-  "中央銀行": {
-    "totalViews": 2531,
+  "日本経済": {
+    "totalViews": 5595,
     "videoCount": 10,
     "format": "qa",
-    "avgViews": 253,
-    "avgRetentionPercentage": 76.1
+    "avgViews": 560,
+    "avgRetentionPercentage": 70.3
+  },
+  "保険": {
+    "totalViews": 1402,
+    "videoCount": 9,
+    "format": "kaisetsu",
+    "avgViews": 156,
+    "avgRetentionPercentage": 184.2
+  },
+  "年金": {
+    "totalViews": 3268,
+    "videoCount": 9,
+    "format": "kaisetsu",
+    "avgViews": 363,
+    "avgRetentionPercentage": 53.7
+  },
+  "行動経済学": {
+    "totalViews": 3619,
+    "videoCount": 9,
+    "format": "qa",
+    "avgViews": 402,
+    "avgRetentionPercentage": 48.9
+  },
+  "税金": {
+    "totalViews": 913,
+    "videoCount": 9,
+    "format": "kaisetsu",
+    "avgViews": 101,
+    "avgRetentionPercentage": 54.9
+  },
+  "中央銀行": {
+    "totalViews": 2809,
+    "videoCount": 11,
+    "format": "qa",
+    "avgViews": 255,
+    "avgRetentionPercentage": 80.6
   },
   "経済指標": {
-    "totalViews": 2055,
-    "videoCount": 8,
+    "totalViews": 2056,
+    "videoCount": 9,
     "format": "kaisetsu",
-    "avgViews": 257,
+    "avgViews": 228,
     "avgRetentionPercentage": 75.5
   },
   "詐欺": {
-    "totalViews": 2116,
+    "totalViews": 2118,
     "videoCount": 9,
     "format": "qa",
     "avgViews": 235,
-    "avgRetentionPercentage": 80.9
+    "avgRetentionPercentage": 94.1
   },
   "決算": {
     "totalViews": 799,
     "videoCount": 6,
     "format": "kaisetsu",
     "avgViews": 133,
-    "avgRetentionPercentage": 42
+    "avgRetentionPercentage": 48
   },
   "貿易": {
-    "totalViews": 2005,
+    "totalViews": 2083,
     "videoCount": 6,
     "format": "qa",
-    "avgViews": 334,
-    "avgRetentionPercentage": 51.9
+    "avgViews": 347,
+    "avgRetentionPercentage": 46.7
   },
   "起業": {
-    "totalViews": 3146,
-    "videoCount": 5,
+    "totalViews": 4081,
+    "videoCount": 6,
     "format": "ranking",
-    "avgViews": 629,
-    "avgRetentionPercentage": 51.8
+    "avgViews": 680,
+    "avgRetentionPercentage": 50.3
   },
   "労働": {
     "totalViews": 213,
-    "videoCount": 5,
+    "videoCount": 6,
     "format": "qa",
-    "avgViews": 43,
-    "avgRetentionPercentage": 40.5
+    "avgViews": 36,
+    "avgRetentionPercentage": 25.3
   },
   "物価": {
-    "totalViews": 965,
+    "totalViews": 1279,
     "videoCount": 4,
     "format": "kaisetsu",
-    "avgViews": 241,
-    "avgRetentionPercentage": 35.7
+    "avgViews": 320,
+    "avgRetentionPercentage": 26.6
   },
   "家計": {
-    "totalViews": 438,
+    "totalViews": 1035,
     "videoCount": 4,
     "format": "qa",
-    "avgViews": 110,
-    "avgRetentionPercentage": 20.1
+    "avgViews": 259,
+    "avgRetentionPercentage": 26.3
   },
   "資産形成": {
     "totalViews": 747,
-    "videoCount": 3,
+    "videoCount": 4,
     "format": "kaisetsu",
-    "avgViews": 249,
-    "avgRetentionPercentage": 61.5
+    "avgViews": 187,
+    "avgRetentionPercentage": 41
   },
   "金融用語": {
-    "totalViews": 1039,
-    "videoCount": 3,
+    "totalViews": 1720,
+    "videoCount": 4,
     "format": "qa",
-    "avgViews": 346,
+    "avgViews": 430,
     "avgRetentionPercentage": 58.9
   },
   "為替介入": {
-    "totalViews": 1548,
-    "videoCount": 3,
+    "totalViews": 1823,
+    "videoCount": 4,
     "format": "kaisetsu",
-    "avgViews": 516,
-    "avgRetentionPercentage": 26.1
+    "avgViews": 456,
+    "avgRetentionPercentage": 51.3
   },
   "インフレ": {
-    "totalViews": 685,
+    "totalViews": 686,
     "videoCount": 3,
     "format": "qa",
-    "avgViews": 228,
-    "avgRetentionPercentage": 41.5
+    "avgViews": 229,
+    "avgRetentionPercentage": 38
   },
   "リスク": {
-    "totalViews": 123,
-    "videoCount": 2,
+    "totalViews": 131,
+    "videoCount": 3,
     "format": "kaisetsu",
-    "avgViews": 62,
-    "avgRetentionPercentage": 60.5
+    "avgViews": 44,
+    "avgRetentionPercentage": 44.5
   },
   "通貨": {
-    "totalViews": 577,
-    "videoCount": 2,
+    "totalViews": 580,
+    "videoCount": 3,
     "format": "ranking",
-    "avgViews": 289,
+    "avgViews": 193,
     "avgRetentionPercentage": 50.5
   },
   "人口": {
     "totalViews": 426,
-    "videoCount": 2,
+    "videoCount": 3,
     "format": "qa",
-    "avgViews": 213,
-    "avgRetentionPercentage": 75.2
+    "avgViews": 142,
+    "avgRetentionPercentage": 95.8
   },
   "決済": {
-    "totalViews": 896,
-    "videoCount": 2,
+    "totalViews": 897,
+    "videoCount": 3,
     "format": "kaisetsu",
-    "avgViews": 448,
-    "avgRetentionPercentage": 48.6
+    "avgViews": 299,
+    "avgRetentionPercentage": 48.5
   },
   "もしも": {
-    "totalViews": 932,
+    "totalViews": 1447,
     "videoCount": 2,
     "format": "simulation",
-    "avgViews": 466,
-    "avgRetentionPercentage": 52.4
+    "avgViews": 724,
+    "avgRetentionPercentage": 46.8
   },
   "相場格言": {
-    "totalViews": 474,
+    "totalViews": 781,
     "videoCount": 2,
     "format": "kaisetsu",
-    "avgViews": 237,
-    "avgRetentionPercentage": 58.3
+    "avgViews": 391,
+    "avgRetentionPercentage": 53.8
   },
   "金融詐欺": {
-    "totalViews": 23,
-    "videoCount": 1,
+    "totalViews": 144,
+    "videoCount": 2,
     "format": "kaisetsu",
-    "avgViews": 23,
-    "avgRetentionPercentage": 30.8
+    "avgViews": 72,
+    "avgRetentionPercentage": 411.8
   },
   "金利": {
-    "totalViews": 61,
-    "videoCount": 1,
+    "totalViews": 136,
+    "videoCount": 2,
     "format": "kaisetsu",
-    "avgViews": 61,
-    "avgRetentionPercentage": null
+    "avgViews": 68,
+    "avgRetentionPercentage": 27.2
   },
   "錯覚": {
     "totalViews": 232,
@@ -277,6 +277,27 @@
     "videoCount": 1,
     "format": "kaisetsu",
     "avgViews": 437,
-    "avgRetentionPercentage": 46.4
+    "avgRetentionPercentage": 45.6
+  },
+  "バブル": {
+    "totalViews": 608,
+    "videoCount": 1,
+    "format": "qa",
+    "avgViews": 608,
+    "avgRetentionPercentage": 142.1
+  },
+  "損失回避": {
+    "totalViews": 120,
+    "videoCount": 1,
+    "format": "kaisetsu",
+    "avgViews": 120,
+    "avgRetentionPercentage": 28.1
+  },
+  "猫ミーム": {
+    "totalViews": 5247,
+    "videoCount": 13,
+    "format": "段階・時系列",
+    "avgViews": 404,
+    "avgRetentionPercentage": 62.8
   }
 }
