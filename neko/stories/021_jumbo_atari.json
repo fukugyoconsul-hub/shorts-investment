@@ -1,0 +1,330 @@
+{
+ "id": "021_jumbo_atari",
+ "layout": "simple",
+ "format": "あるある",
+ "genre": "お金",
+ "ending": "オチ",
+ "title": [
+  "年末ジャンボ1等",
+  "7億円が当たった会社員"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/sneaky-snitch.mp3",
+  "credit": "Music: Sneaky Snitch by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "12/31 21:00",
+   "bg": "home_desk_night",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m561",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "当選番号\n一応見とくか…"
+    }
+   ]
+  },
+  {
+   "tag": "12/31 21:01",
+   "bg": "home_desk_night",
+   "dur": 4.2,
+   "actors": [
+    {
+     "id": "m646",
+     "ss": 0.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "…え？\n組も番号も同じ"
+    }
+   ]
+  },
+  {
+   "tag": "12/31 21:05",
+   "bg": "home_desk_night",
+   "dur": 4.4,
+   "actors": [
+    {
+     "id": "m395",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "10回\n見直した",
+     "pop": {
+      "text": "1等 7億円",
+      "color": "yellow"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "12/31 深夜",
+   "bg": "home_desk_night",
+   "dur": 4.2,
+   "actors": [
+    {
+     "id": "m660",
+     "ss": 2.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "7億円！？"
+    }
+   ],
+   "burst": "yellow"
+  },
+  {
+   "tag": "1/1 朝",
+   "bg": "bed_night",
+   "dur": 4.4,
+   "actors": [
+    {
+     "id": "m655",
+     "ss": 0,
+     "h": 1050,
+     "until": 5.5
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "一睡も\nできなかった"
+    }
+   ]
+  },
+  {
+   "tag": "1/2",
+   "bg": "living_room_day",
+   "dur": 3.3,
+   "actors": [
+    {
+     "id": "m365",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "誰にも言わないで\nおこう"
+    }
+   ]
+  },
+  {
+   "tag": "1/4 銀行",
+   "bg": "bank_counter",
+   "dur": 4.4,
+   "actors": [
+    {
+     "id": "m305",
+     "ss": 0,
+     "h": 1050,
+     "label": "銀行の人",
+     "label_color": "blue",
+     "bottom": 1920
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "受け取りは\n1週間ほどかかります"
+    }
+   ]
+  },
+  {
+   "tag": "1/5 出社",
+   "bg": "office_day",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m383",
+     "ss": 5.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "（顔が勝手に\nにやける）"
+    }
+   ]
+  },
+  {
+   "tag": "1/5 出社",
+   "bg": "office_day",
+   "dur": 3.6,
+   "actors": [
+    {
+     "id": "m724",
+     "ss": 4.0,
+     "h": 1050,
+     "label": "同僚",
+     "label_color": "blue",
+     "bottom": 1920
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "何かいいこと\nあった？"
+    }
+   ]
+  },
+  {
+   "tag": "1/5 出社",
+   "bg": "office_day",
+   "dur": 4.0,
+   "actors": [
+    {
+     "id": "m404",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "な、なにも\nないです…"
+    }
+   ]
+  },
+  {
+   "tag": "1/8",
+   "bg": "living_room_day",
+   "dur": 4.2,
+   "actors": [
+    {
+     "id": "m714",
+     "ss": 0,
+     "h": 1050,
+     "label": "親戚",
+     "label_color": "red"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "なぜか親戚から\n連絡が増えた"
+    }
+   ]
+  },
+  {
+   "tag": "1/12 受け取り",
+   "bg": "bank_counter",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m491",
+     "ss": 4.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "当選金は\n非課税で7億円",
+     "pop": {
+      "text": "+7億円",
+      "color": "green"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "1/12 夜",
+   "bg": "home_desk_night",
+   "dur": 4.4,
+   "actors": [
+    {
+     "id": "m725",
+     "ss": 1.0,
+     "h": 1050,
+     "until": 5.8
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "辞表を書いた\nでも怪しまれる…"
+    }
+   ]
+  },
+  {
+   "tag": "1/13 朝",
+   "bg": "train_crowded",
+   "dur": 5.0,
+   "actors": [
+    {
+     "id": "m244",
+     "ss": 3.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "7億円あるのに\n今日も満員電車"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "home_desk_night",
+  "actor": {
+   "id": "m491",
+   "ss": 6.0,
+   "h": 980
+  },
+  "top": [
+   "年末ジャンボ",
+   "当たった会社員"
+  ],
+  "big": [
+   "1等 7億円",
+   "その後…"
+  ],
+  "bottom": "誰にも言えない1週間"
+ },
+ "upload": {
+  "title": "年末ジャンボで1等7億円が当たった会社員のリアル #猫ミーム",
+  "hook": "大晦日の当選発表で、まさかの1等7億円。受け取りまでの1週間、誰にも言えない会社員の気持ちを猫ミームで。",
+  "tags": [
+   "宝くじ",
+   "年末ジャンボ",
+   "1等",
+   "7億円",
+   "会社員",
+   "あるある",
+   "お金"
+  ],
+  "hashtags": [
+   "#宝くじ",
+   "#年末ジャンボ",
+   "#お金"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-22 ユーザー案「実際に当たった人のバージョン」。14場面すべて別の素材、直前7本の使い回し上限も通過。暗い黒猫は明るい猫に差し替え。scenes・サムネ確認: オチ（満員電車）はサムネに出さない。事実: 2026年末ジャンボ1等7億円、当選発表12/31、100万円超は銀行で受け取り約1週間、当せん金は非課税（銀行名は出さない）"
+ }
+}
