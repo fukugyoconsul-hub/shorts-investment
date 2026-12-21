@@ -22,11 +22,11 @@
    "dur": 4.2,
    "actors": [
     {
-     "id": "m050",
-     "ss": 0.3,
      "h": 1050,
      "label": "彼",
-     "label_color": "blue"
+     "label_color": "blue",
+     "id": "m646",
+     "ss": 0.5
     }
    ],
    "phases": [
@@ -46,10 +46,10 @@
    "dur": 3.0,
    "actors": [
     {
-     "id": "m074",
-     "ss": 0.9,
      "h": 1050,
-     "label": "店員"
+     "label": "店員",
+     "id": "m074",
+     "ss": 0.9
     }
    ],
    "phases": [
@@ -65,11 +65,12 @@
    "dur": 4.2,
    "actors": [
     {
-     "id": "m067",
-     "ss": 0,
      "h": 1050,
      "label": "彼女",
-     "label_color": "red"
+     "label_color": "red",
+     "id": "m725",
+     "ss": 1.0,
+     "until": 5.8
     }
    ],
    "phases": [
@@ -85,11 +86,12 @@
    "dur": 5.1,
    "actors": [
     {
-     "id": "m032",
-     "ss": 0.8,
      "h": 1050,
      "label": "彼",
-     "label_color": "blue"
+     "label_color": "blue",
+     "id": "m362",
+     "ss": 0.6,
+     "bottom": 1920
     }
    ],
    "phases": [
@@ -102,14 +104,14 @@
   {
    "tag": "20:42 レジ前",
    "bg": "izakaya",
-   "dur": 4.6,
+   "dur": 4.2,
    "actors": [
     {
-     "id": "m002",
-     "ss": 0.3,
      "h": 1050,
      "label": "彼",
-     "label_color": "blue"
+     "label_color": "blue",
+     "id": "m262",
+     "ss": 0
     }
    ],
    "phases": [
@@ -126,11 +128,11 @@
    "dur": 5.4,
    "actors": [
     {
-     "id": "m068",
-     "ss": 0,
      "h": 1050,
      "label": "彼",
-     "label_color": "blue"
+     "label_color": "blue",
+     "id": "m505",
+     "ss": 0
     }
    ],
    "phases": [
@@ -150,11 +152,11 @@
    "dur": 4.4,
    "actors": [
     {
-     "id": "m071",
-     "ss": 0,
      "h": 1050,
      "label": "彼女",
-     "label_color": "red"
+     "label_color": "red",
+     "id": "m445",
+     "ss": 0
     }
    ],
    "phases": [
@@ -170,11 +172,11 @@
    "dur": 4.8,
    "actors": [
     {
-     "id": "m034",
-     "ss": 0,
      "h": 1050,
      "label": "彼女",
-     "label_color": "red"
+     "label_color": "red",
+     "id": "m497",
+     "ss": 0
     }
    ],
    "phases": [
@@ -194,11 +196,11 @@
    "dur": 4.0,
    "actors": [
     {
-     "id": "m031",
-     "ss": 0,
      "h": 1050,
      "label": "彼",
-     "label_color": "blue"
+     "label_color": "blue",
+     "id": "m345",
+     "ss": 0
     }
    ],
    "phases": [
@@ -214,11 +216,11 @@
    "dur": 3.8,
    "actors": [
     {
-     "id": "m043",
-     "ss": 3.0,
      "h": 1050,
      "label": "彼女",
-     "label_color": "red"
+     "label_color": "red",
+     "id": "m304",
+     "ss": 0.5
     }
    ],
    "phases": [
@@ -238,11 +240,13 @@
    "dur": 4.0,
    "actors": [
     {
-     "id": "m036",
-     "ss": 0,
      "h": 1050,
      "label": "彼女",
-     "label_color": "red"
+     "label_color": "red",
+     "id": "m374",
+     "ss": 0,
+     "align": "left",
+     "bottom": 1920
     }
    ],
    "phases": [
@@ -258,11 +262,11 @@
    "dur": 4.4,
    "actors": [
     {
-     "id": "m062",
-     "ss": 0,
      "h": 1050,
      "label": "彼女",
-     "label_color": "red"
+     "label_color": "red",
+     "id": "m417",
+     "ss": 4.5
     }
    ],
    "phases": [
@@ -278,11 +282,12 @@
    "dur": 5.2,
    "actors": [
     {
-     "id": "m063",
-     "ss": 0,
      "h": 1050,
      "label": "彼",
-     "label_color": "blue"
+     "label_color": "blue",
+     "id": "m583",
+     "ss": 0,
+     "bottom": 1920
     }
    ],
    "phases": [
@@ -296,8 +301,8 @@
  "thumb": {
   "bg": "izakaya",
   "actor": {
-   "id": "m050",
-   "ss": 1.0,
+   "id": "m505",
+   "ss": 4.0,
    "h": 980
   },
   "top": [
@@ -327,6 +332,6 @@
  },
  "qa": {
   "ok": true,
-  "note": "2026-12-20 採点8/10（4: あるある・金額は大半の場面）。メインのリメイク。同じミームの重複なし（m032の2回使いを解消）。snap・scenes・サムネ確認: 重なり・はみ出し・緑残りなし、オチ非表示"
+  "note": "2026-12-22 ミームを選び直し（ユーザー指摘: 同じ素材ばかり）。13場面すべて別の素材で、直前7本の使い回し上限も通過。scenes・サムネ確認: 切り口は画面の端に隠した（m362・m374・m583）、暗くて見づらい黒猫は差し替え、オチ非表示"
  }
 }
