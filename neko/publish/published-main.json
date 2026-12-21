@@ -430,6 +430,10 @@
       "m244"
     ],
     "uploadedAt": "2026-12-21T17:22:09.760Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "2e4dpvA3q5o"
   }
 }
