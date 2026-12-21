@@ -5,7 +5,8 @@
 // 守ること: 1行目は変えない／A列・C列はプルダウンの値だけ／投稿日の新しい順（上が新しい）／他のタブは触らない
 import { mainSheetsClient, MAIN_SHEET_ID, MAIN_SHEET_GID, jstLabel } from "./common.mjs";
 
-export async function upsertMainSheet({ videoId, date, status, title, description, tags }) {
+// replaceVideoId: 作り直して差し替えた動画のとき、旧版の行をそのまま新しい版に書き換える（行を増やさない。2026-12-22）
+export async function upsertMainSheet({ videoId, date, status, title, description, tags, replaceVideoId }) {
   if (!["公開", "公開予約", "限定公開", "非公開", "その他"].includes(status)) throw new Error(`ステータスの値が違います: ${status}`);
   const sheets = mainSheetsClient();
   const meta = await sheets.spreadsheets.get({ spreadsheetId: MAIN_SHEET_ID, fields: "sheets.properties(sheetId,title)" });
@@ -16,7 +17,8 @@ export async function upsertMainSheet({ videoId, date, status, title, descriptio
   const rows = (await sheets.spreadsheets.values.get({ spreadsheetId: MAIN_SHEET_ID, range: `${q}!A2:E` })).data.values ?? [];
   const vals = ["ショート", day, status, title, `https://www.youtube.com/shorts/${videoId}`, `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`,
                 description, (tags ?? []).join(",")];
-  const i = rows.findIndex((r) => (r[4] ?? "").includes(videoId));
+  let i = rows.findIndex((r) => (r[4] ?? "").includes(videoId));
+  if (i < 0 && replaceVideoId) i = rows.findIndex((r) => (r[4] ?? "").includes(replaceVideoId));
   if (i >= 0) {
     await sheets.spreadsheets.values.update({ spreadsheetId: MAIN_SHEET_ID, range: `${q}!A${i + 2}:H${i + 2}`, valueInputOption: "USER_ENTERED", requestBody: { values: [vals] } });
     return `${i + 2}行目を更新`;

@@ -3,7 +3,7 @@ import { youtubeClient, readJson, writeJson, PUBLISHED, TARGET } from "./common.
 import { upsertMainSheet } from "./mainsheet.mjs";
 if (TARGET !== "main") process.exit(0);
 const pub = readJson(PUBLISHED, {});
-const recs = Object.values(pub).filter((r) => r.videoId && !r.deleted);
+const recs = Object.values(pub).filter((r) => r.videoId && !r.deleted && !r.replaced);  // 差し替えた旧版はシートの行を新しい版に譲ったので見ない
 if (!recs.length) process.exit(0);
 const { youtube } = await youtubeClient();
 const label = { public: "公開", unlisted: "限定公開", private: "非公開" };

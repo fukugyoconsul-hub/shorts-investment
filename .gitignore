@@ -38,3 +38,5 @@ neko/research/20*/memesstyle/
 neko/publish/node_modules/
 main-youtube-token.json
 main-sheets-token.json
+neko/assets/memes/raw/**/_source_rev.json
+neko/assets/memes/raw/**/_fetch_log*.json

@@ -21,6 +21,27 @@ story_path = pathlib.Path(sys.argv[1]); story = json.load(open(story_path, encod
 _ids = [a.get("id") for _b in story.get("beats", []) for a in _b.get("actors", []) if a.get("id")]
 _dup = sorted({i for i in _ids if _ids.count(i) > 1})
 if _dup: sys.exit(f"止めました: 同じミームを2回以上使っています（{', '.join(_dup)}）。1本の中では1回まで")
+# 2026-12-22 ユーザー「なんか同じ素材ばかりな気がする。使い回しはしてもいいんだけど、もっと他にもたくさんの素材があったでしょ？」
+# （8本で「は？」の猫・泣くバナナ猫が8本とも出ていた）→ 直前の7本（publish/published-main.json の公開日時の順）のうち2本以上で使ったミームは止める
+def _recent_memes():
+    import json as _j
+    pp = ROOT / "publish/published-main.json"
+    if not pp.exists(): return []
+    rec = sorted(((r.get("publishAt") or "", k, r) for k, r in _j.load(open(pp, encoding="utf-8")).items()), key=lambda x: x[0])
+    me = next((i for i, (_, k, _r) in enumerate(rec) if k == story.get("id") or k == story.get("replaces")), None)
+    prev = rec[:me][-7:] if me is not None else rec[-7:]
+    out = []
+    for _, k, r in prev:
+        ms = r.get("memes")
+        if not ms:
+            sp = ROOT / "stories" / f"{k}.json"
+            ms = [x.get("id") for b in (_j.load(open(sp, encoding="utf-8")).get("beats", []) if sp.exists() else []) for x in b.get("actors", [])]
+        out.append((k, set(m for m in ms if m)))
+    return out
+_rc = _recent_memes()
+_over = sorted({i for i in set(_ids) if sum(i in ms for _, ms in _rc) >= 2})
+if _over and "--allow-reuse" not in sys.argv:
+    sys.exit("止めました: 直前の7本のうち2本以上で使ったミームがあります（" + ", ".join(f"{i}: " + "・".join(k for k, ms in _rc if i in ms) for i in _over) + "）。まだ使っていない素材から、場面の気持ち・声に合うものを選ぶ")
 for _n, _b in enumerate(story.get("beats", []), 1):
     if _b.get("actors") and float(_b.get("dur", 0)) < 3.0: print(f"注意: 場面{_n} が {_b.get('dur')}秒と短い（ミームを細切れにしない。見せ場をフルで、目安3秒以上）")
 SID = story["id"]; WORK = ROOT / "build" / SID; WORK.mkdir(parents=True, exist_ok=True); (ROOT / "renders").mkdir(exist_ok=True)
@@ -52,6 +73,13 @@ def resolve(a):
         a["file"] = it["file"].removeprefix("raw/")
         for k, v in (it.get("place") or {}).items(): a.setdefault(k, v)  # 素材ごとの置き方（切り口の向きなど。catalog の place）
     f = a["file"].removeprefix("raw/")
+    if not (ROOT / "assets/memes/raw" / f).exists():  # 2026-12-22: greenscreenmemes の素材はリポジトリに入れず、要る分だけ配布元から取る
+        _sj = ROOT / "assets/memes/raw" / f.split("/")[0] / "_source.json"
+        _u = (json.load(open(_sj, encoding="utf-8")).get("files", {}).get(f.split("/")[-1], "") if _sj.exists() else "")
+        if " | " in _u:
+            import urllib.request
+            (ROOT / "assets/memes/raw" / f).write_bytes(urllib.request.urlopen(urllib.request.Request(_u.split(" | ")[1], headers={"User-Agent": "Mozilla/5.0"}), timeout=90).read())
+            print("  素材を配布元から取得:", f)
     if not (ROOT / "assets/memes/raw" / f).exists():
         k = unicodedata.normalize("NFKC", f).replace(" ", "").lower()
         if k not in _NORM: raise SystemExit(f"素材ファイルが見つかりません: {f}")

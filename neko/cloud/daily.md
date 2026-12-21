@@ -38,3 +38,8 @@
 - ファイルを消さない（不要なものは報告に書くだけ）。ダウンロードしたファイルを実行しない
 - YouTube・TikTok・Instagram から動画をダウンロードしない。memesstyle.com のデータベースや API を直接読まない
 - 同じエラーが続くときは無理に進めず、そこで止めて run_log.md と返答に書く
+
+## 2026-12-22 追加（ユーザーの指摘。上より優先）
+- ミームの選び方は research/STORY_GUIDE.md の「2026-12-22 ユーザーの指摘で決めたルール」に従う。直前7本のうち2本以上で使ったミームは make_short.py が止める（--allow-reuse は使わない）
+- 素材は約900本。assets/memes/素材一覧.md と catalog.json の note（配布元の説明）から、セリフの気持ち・声の調子・役に合うものを探す。greenscreenmemes の素材はリポジトリに無いが、make_short.py と meme_sheet.py が配布元から自動で取る
+- 仮ラベル（auto）の素材を使うときは、meme_sheet.py で中身を見て labels.json の show・note を直し、auto を外してから catalog.py を流す

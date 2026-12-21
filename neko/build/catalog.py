@@ -17,7 +17,16 @@ for key, x in sorted(info.items(), key=lambda kv: (not kv[0].startswith("memesst
     f = fresh.get(lb.get("meme"), {})
     cat.append({"file": "raw/" + key, **{k: lb.get(k) for k in ("name", "animal", "emotions", "note", "meme", "source_url", "resolution")}, **({"place": lb["place"]} if lb.get("place") else {}), **({"show": lb["show"]} if lb.get("show") else {}), "freshness": f.get("status", "未確認"),
                 "channels180": max(f.get("n180", 0), f.get("seen180", 0)), "sec": x["sec"], "size": f"{x['w']}x{x['h']}", "audio": x["audio"], "source": key.split("/")[0], "peek": x["peek"]})
-for j, c in enumerate(cat): c["id"] = f"m{j:03d}"
+# 番号は一度付けたら変えない（台本が id で素材を指すため）。2026-12-22 素材を大きく増やしたときに、並び順で番号がずれないようにした
+_old = {}
+try: _old = {c["file"]: c["id"] for c in json.load(open(ROOT / "assets/memes/catalog.json", encoding="utf-8"))}
+except Exception: pass
+_next = max([int(v[1:]) for v in _old.values()] + [-1]) + 1
+for c in cat:
+    if c["file"] in _old: c["id"] = _old[c["file"]]
+for c in cat:
+    if "id" not in c: c["id"] = f"m{_next:03d}"; _next += 1
+cat.sort(key=lambda c: c["id"])
 json.dump(cat, open(ROOT / "assets/memes/catalog.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 EMO = [("joy", "喜び・浮かれる"), ("smug", "ドヤ・余裕・あざ笑う"), ("shock", "驚き・困惑"), ("anger", "怒り・絶叫"), ("sad", "悲しみ・絶望"), ("tired", "放心・疲れ・眠い"), ("talk", "会話・説明・仕事"), ("misc", "その他")]
 RANK = {"現役": 0, "下火": 1, "未確認": 2, "少ない": 3}

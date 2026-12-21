@@ -115,7 +115,7 @@ if (!rec.repo) {
 if (!rec.sheet && TARGET === "main") {
   try {
     const tags = ["猫ミーム", "動物ミーム", ...(up.tags ?? [])].slice(0, 15);
-    console.log("OK: 投稿動画一覧シート", await upsertMainSheet({ videoId: rec.videoId, date: rec.publishAt, status: rec.hold ? "非公開" : "公開予約", title: rec.title, description, tags }));
+    console.log("OK: 投稿動画一覧シート", await upsertMainSheet({ videoId: rec.videoId, date: rec.publishAt, status: rec.hold ? "非公開" : "公開予約", title: rec.title, description, tags, replaceVideoId: Object.entries(readJson(PUBLISHED, {})).filter(([k, r]) => k.startsWith(`${story.id}@`) && r.replaced).sort((x, y) => String(x[1].replacedAt ?? "").localeCompare(String(y[1].replacedAt ?? ""))).at(-1)?.[1].videoId }));
     rec.sheet = true; rec.sheetStatus = rec.hold ? "非公開" : "公開予約"; writeJson(PUBLISHED, pub);
   } catch (e) { console.error("投稿動画一覧シートの記入に失敗（あとで同じコマンドでやり直せます）:", e.message); }
 }
