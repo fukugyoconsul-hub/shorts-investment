@@ -4088,19 +4088,19 @@
  },
  {
   "file": "raw/greenscreenmemes/cat-dancing-chippi-chippi-green-screen.mp4",
-  "name": "Cat dancing chippi chippi",
+  "name": "チピチピチャパチャパの曲で踊る猫",
   "animal": "猫",
   "emotions": [
    "joy"
   ],
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-22 目で確認。立って手足を振って踊る白茶の猫。曲は m015（チピチピ猫の元の曲）とほぼ同じ（音の形の比較で確認）。頭が切れていないので、チピチピを使うときはこれ（ユーザーのお気に入り）",
   "meme": "cat-dancing-chippi-chippi-green-screen",
   "source_url": "https://greenscreenmemes.com/cat-dancing-chippi-chippi-green-screen/",
   "resolution": "1080x1920",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 5.6,
+   "what": "曲が続く。どこを切っても良い"
   },
   "freshness": "未確認",
   "channels180": 0,
@@ -7658,12 +7658,12 @@
  },
  {
   "file": "raw/greenscreenmemes/chipi-chipi-chapa-chapa-cat-green-screen.mp4",
-  "name": "Chipi Chipi Chapa Chapa Cat",
+  "name": "チピチピチャパチャパ猫（顔の大写し）",
   "animal": "猫",
   "emotions": [
-   "misc"
+   "joy"
   ],
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "元の動画から頭の上が切れている。今の画面の型では切り口が見えるので使わない。チピチピは m162 を使う",
   "meme": "chipi-chipi-chapa-chapa-cat-green-screen",
   "source_url": "https://greenscreenmemes.com/chipi-chipi-chapa-chapa-cat-green-screen/",
   "resolution": "1080x1920",
@@ -7672,6 +7672,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ng": "頭の上がまっすぐ切れている（元の動画がそう撮られている）。チピチピは m162 を使う",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 12.7,
@@ -13738,19 +13739,19 @@
  },
  {
   "file": "raw/greenscreenmemes/maxwell-the-cat-dancing-green-screen.mp4",
-  "name": "Maxwell The Cat Dancing",
+  "name": "横揺れダンスの黒猫（マックスウェル・高画質版）",
   "animal": "猫",
   "emotions": [
    "joy"
   ],
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-22 目で確認。丸まった黒猫が曲に合わせて左右に大きく揺れる。浮かれている・ルンルン・ごきげんの場面に（ユーザーのお気に入り）。黒いので明るい背景に置く",
   "meme": "maxwell-the-cat-dancing-green-screen",
   "source_url": "https://greenscreenmemes.com/maxwell-the-cat-dancing-green-screen/",
   "resolution": "1920x1080",
   "show": {
    "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 5.6,
+   "what": "曲が続く。どこを切っても良い（1080p。m047 は同じ猫の720p）"
   },
   "freshness": "未確認",
   "channels180": 0,
@@ -18448,7 +18449,8 @@
   "animal": "鳥",
   "emotions": [
    "shock",
-   "anger"
+   "anger",
+   "joy"
   ],
   "note": "TikTok @greenscreenmemes.com の Screaming bird meme green screen（7382981766878989610、2024-06-22）。配布サイトに無く、2026-12-22 ユーザーの許可で TikTok の再生用 720x1280 版を取り込み／2026-12-22 目で確認: 右と下がまっすぐ切れている（place で右下に付けて隠す）。驚き・絶叫・「えーーっ！」の場面に（ユーザーのお気に入り）",
   "meme": "screaming-bird",
@@ -18456,12 +18458,13 @@
   "resolution": null,
   "place": {
    "align": "right",
-   "bottom": 1920
+   "bottom": 1920,
+   "min_ss": 0.1
   },
   "show": {
-   "ss": 0,
+   "ss": 0.1,
    "dur": 4.9,
-   "what": "0〜4.9秒ずっとくちばしを大きく開けて絶叫（5.0秒で終わる）"
+   "what": "0.1〜5.0秒ずっとくちばしを大きく開けて絶叫（最初の2コマは配布元のタイトル画面なので使わない）"
   },
   "freshness": "現役",
   "channels180": 33,

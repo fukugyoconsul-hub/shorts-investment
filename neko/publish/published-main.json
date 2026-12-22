@@ -932,6 +932,10 @@
       "m244"
     ],
     "uploadedAt": "2026-12-22T12:31:16.316Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "3dCIwgYLS_4"
   }
 }

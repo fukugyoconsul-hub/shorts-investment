@@ -80,6 +80,7 @@ def resolve(a):
         if it.get("ng"): raise SystemExit(f"止めました: {a['id']}（{it.get('name')}）は使わない素材です: {it['ng']}")  # 映ってはいけない物がある素材（labels.json の ng。2026-12-22）
         a["file"] = it["file"].removeprefix("raw/")
         for k, v in (it.get("place") or {}).items(): a.setdefault(k, v)  # 素材ごとの置き方（切り口の向きなど。catalog の place）
+        if a.get("min_ss"): a["ss"] = max(a.get("ss", 0), a["min_ss"])  # 頭に配布元のタイトルなどが映る素材は、その後の秒から使う（叫ぶ鳥 m727 の最初の2コマ。2026-12-22）
     f = a["file"].removeprefix("raw/")
     if not (ROOT / "assets/memes/raw" / f).exists():  # 2026-12-22: greenscreenmemes の素材はリポジトリに入れず、要る分だけ配布元から取る
         _sj = ROOT / "assets/memes/raw" / f.split("/")[0] / "_source.json"
@@ -139,6 +140,14 @@ def analyze(file, ss, dur, region=None):
         gr = (f[:, :, 1] > f[:, :, 0] + 40) & (f[:, :, 1] > f[:, :, 2] + 25)
         dark = f.sum(axis=2) < 40  # 素材の頭の黒いコマ
         fg |= (d > 120) & ~gr & ~dark
+    # 12コマだけだと、一定の速さで揺れる素材のいちばん端のコマを取りこぼして頭が切れる（マックスウェル m542 の横揺れ。2026-12-22）→ 毎秒15コマを小さくして全部見る
+    sw = 480; sh = max(int(h * sw / w) // 2 * 2, 2)
+    raw = subprocess.run([FF, "-v", "error", "-ss", f"{ss:.2f}", "-t", f"{span + 0.05:.2f}", "-i", src, "-vf", f"fps=15,scale={sw}:{sh}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+    if len(raw) >= sw * sh * 3:
+        q = np.frombuffer(raw, np.uint8)[: len(raw) // (sw * sh * 3) * sw * sh * 3].reshape(-1, sh, sw, 3).astype(int)
+        r_, g_, b_ = q[..., 0], q[..., 1], q[..., 2]
+        big = ((np.abs(q - key).sum(axis=3) > 120) & ~((g_ > r_ + 40) & (g_ > b_ + 25)) & ~(q.sum(axis=3) < 40)).any(axis=0)
+        fg |= np.asarray(Image.fromarray(big.astype(np.uint8) * 255).resize((w, h), Image.NEAREST)) > 0
     if region:  # 素材の横の一部だけ使う（[左の割合, 右の割合]）。2匹が両端にいる素材から1匹だけ切り出す（しゃべる2匹の猫 m040 の右＝会話の相手。2026-12-19）
         fg[:, :int(region[0] * w)] = False; fg[:, int(region[1] * w):] = False
     rows = np.where(fg.sum(axis=1) > w * 0.01)[0]; cols = np.where(fg.sum(axis=0) > h * 0.01)[0]
