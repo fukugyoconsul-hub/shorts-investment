@@ -1,0 +1,264 @@
+{
+ "id": "025_oomisoka",
+ "layout": "simple",
+ "format": "1日の流れ",
+ "genre": "FX",
+ "ending": "オチ",
+ "event": "2026-12-31",
+ "title": [
+  "大晦日に",
+  "1年分の損益を見た人"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/sneaky-snitch.mp3",
+  "credit": "Music: Sneaky Snitch by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "12/31 18:00",
+   "bg": "kotatsu_night",
+   "dur": 4.1,
+   "actors": [
+    {
+     "id": "m652",
+     "ss": 2.6,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "こたつ最高〜\n今年もおつかれ俺"
+    }
+   ]
+  },
+  {
+   "tag": "18:30 年越しそば",
+   "bg": "kotatsu_night",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m044",
+     "ss": 0.4,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "そばまだ〜？\nえび天2本ね！"
+    }
+   ]
+  },
+  {
+   "tag": "19:00",
+   "bg": "home_desk_night",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m383",
+     "ss": 5.4,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今年のFX\nけっこう勝ったよな"
+    }
+   ]
+  },
+  {
+   "tag": "1〜4月の成績",
+   "bg": "trading_desk",
+   "dur": 4.3,
+   "actors": [
+    {
+     "id": "m437",
+     "ss": 2.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "春の俺\n天才じゃん！",
+     "pop": {
+      "text": "+110,000円",
+      "color": "green"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "8月の成績",
+   "bg": "trading_desk",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m006",
+     "ss": 0.5,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "夏の俺\n何してんの！？",
+     "pop": {
+      "text": "−150,000円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "1年の合計",
+   "bg": "home_desk_night",
+   "dur": 5.0,
+   "actors": [
+    {
+     "id": "m374",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "1年がんばって\nこれか…",
+     "pop": {
+      "text": "−40,000円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "20:00",
+   "bg": "home_desk_night",
+   "dur": 5.0,
+   "actors": [
+    {
+     "id": "m128",
+     "ss": 2.8,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "1,000時間も\nチャート見たのに",
+     "pop": {
+      "text": "時給 −40円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "23:45 除夜の鐘",
+   "bg": "temple_night",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m631",
+     "ss": 9.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "もうFXは\nやりません…",
+     "pop": {
+      "text": "煩悩よ さらば",
+      "color": "yellow"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "0:00 新年",
+   "bg": "kotatsu_night",
+   "dur": 4.8,
+   "actors": [
+    {
+     "id": "m485",
+     "ss": 0.6,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "あけおめ！\nチャート見よっと♪"
+    }
+   ]
+  },
+  {
+   "tag": "0:01",
+   "bg": "trading_desk",
+   "dur": 4.8,
+   "actors": [
+    {
+     "id": "m034",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "鐘を108回聞いても\n消えない煩悩",
+     "pop": {
+      "text": "誓い 15分で終了",
+      "color": "red"
+     }
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "kotatsu_night",
+  "actor": {
+   "id": "m006",
+   "ss": 0.4,
+   "h": 900
+  },
+  "top": [
+   "大晦日の夜",
+   "1年の成績を見た"
+  ],
+  "big": [
+   "FXの損益",
+   "まさかの…"
+  ],
+  "bottom": "見なきゃよかった"
+ },
+ "upload": {
+  "title": "大晦日に1年分のFXの損益を見てしまったトレーダー #猫ミーム",
+  "hook": "こたつで年越しそばを待つ大晦日。ふと、今年のFXの成績が気になって…。トレーダーの年越しを猫ミームで。",
+  "tags": [
+   "大晦日",
+   "年越し",
+   "年越しそば",
+   "除夜の鐘",
+   "FX",
+   "トレーダー",
+   "あるある"
+  ],
+  "hashtags": [
+   "#大晦日",
+   "#年越し",
+   "#FX"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "9/10。大晦日の夜に1年の損益を見てしまう共感→除夜の鐘で誓って15分で終わるオチ。数字は 110,000−150,000＝−40,000、÷1,000時間＝−40円で確認。素材の切り口・音量を目と数値で確認（2026-12-23）"
+ }
+}
