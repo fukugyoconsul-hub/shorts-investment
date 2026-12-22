@@ -1186,7 +1186,8 @@
     "swapOf": "FQiIyZVNVZ0",
     "replaced": true,
     "replacedAt": "2026-12-22T22:42:54.999Z",
-    "slot": "2026-12-24T03:00:00.000Z"
+    "slot": "2026-12-24T03:00:00.000Z",
+    "deletedAt": "2026-12-22T22:49:47.741Z"
   },
   "019_xmas_bocchi": {
     "videoId": "P_jCp6dXp8Y",
@@ -1242,7 +1243,8 @@
     "thumb": true,
     "replaced": true,
     "replacedAt": "2026-12-22T22:43:18.919Z",
-    "slot": "2026-12-31T03:00:00.000Z"
+    "slot": "2026-12-31T03:00:00.000Z",
+    "deletedAt": "2026-12-22T22:49:48.938Z"
   },
   "025_oomisoka": {
     "videoId": "adaUvf3Zdbg",
