@@ -555,34 +555,6 @@
     "slot": "2026-12-24T03:00:00.000Z",
     "deletedAt": "2026-12-22T12:14:47.863Z"
   },
-  "019_xmas_bocchi": {
-    "videoId": "FQiIyZVNVZ0",
-    "publishAt": "2026-12-24T03:00:00.000Z",
-    "title": "クリスマスなのにFXをするぼっちトレーダーの生き様 #猫ミーム",
-    "format": "1日の流れ",
-    "genre": "FX",
-    "memes": [
-      "m241",
-      "m188",
-      "m003",
-      "m385",
-      "m151",
-      "m257",
-      "m654",
-      "m645",
-      "m083",
-      "m727",
-      "m635",
-      "m260",
-      "m298"
-    ],
-    "uploadedAt": "2026-12-22T12:08:32.124Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true,
-    "sheetStatus": "公開予約",
-    "swapOf": "Fgq06lwmc28"
-  },
   "020_xmas_bakushi@SxqVbvD-2-c": {
     "videoId": "SxqVbvD-2-c",
     "publishAt": "2026-12-25T03:00:00.000Z",
@@ -870,6 +842,41 @@
       "m583"
     ],
     "uploadedAt": "2026-12-22T12:30:23.525Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "W_qQaVUcbHY"
+  },
+  "019_xmas_bocchi@FQiIyZVNVZ0": {
+    "videoId": "FQiIyZVNVZ0",
+    "publishAt": "2026-12-24T03:00:00.000Z",
+    "title": "クリスマスなのにFXをするぼっちトレーダーの生き様 #猫ミーム",
+    "format": "1日の流れ",
+    "genre": "FX",
+    "memes": [
+      "m241",
+      "m188",
+      "m003",
+      "m385",
+      "m151",
+      "m257",
+      "m654",
+      "m645",
+      "m083",
+      "m727",
+      "m635",
+      "m260",
+      "m298"
+    ],
+    "uploadedAt": "2026-12-22T12:08:32.124Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "Fgq06lwmc28",
+    "replaced": true,
+    "replacedAt": "2026-12-22T12:30:47.390Z",
+    "slot": "2026-12-24T03:00:00.000Z"
   }
 }
