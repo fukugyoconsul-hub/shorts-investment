@@ -916,7 +916,8 @@
     "swapOf": "3dCIwgYLS_4",
     "replaced": true,
     "replacedAt": "2026-12-22T12:52:56.161Z",
-    "slot": "2026-12-31T03:00:00.000Z"
+    "slot": "2026-12-31T03:00:00.000Z",
+    "deletedAt": "2026-12-22T12:59:47.323Z"
   },
   "021_jumbo_atari": {
     "videoId": "TKkY6hS7bwM",
@@ -973,7 +974,8 @@
     "swapOf": "W_qQaVUcbHY",
     "replaced": true,
     "replacedAt": "2026-12-22T12:57:59.209Z",
-    "slot": "2026-12-23T03:00:00.000Z"
+    "slot": "2026-12-23T03:00:00.000Z",
+    "deletedAt": "2026-12-22T12:58:55.325Z"
   },
   "016_waribkan": {
     "videoId": "fcbyR6N5g00",
