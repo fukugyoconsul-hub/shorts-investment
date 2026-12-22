@@ -1023,7 +1023,8 @@
     "sheetStatus": "公開予約",
     "replaced": true,
     "replacedAt": "2026-12-22T17:14:35.633Z",
-    "slot": "2026-12-29T03:00:00.000Z"
+    "slot": "2026-12-29T03:00:00.000Z",
+    "deletedAt": "2026-12-22T17:22:03.295Z"
   },
   "022_takasugiru": {
     "videoId": "kHBdSgLw8yU",
@@ -1073,7 +1074,8 @@
     "sheetStatus": "公開予約",
     "replaced": true,
     "replacedAt": "2026-12-22T17:15:00.803Z",
-    "slot": "2027-01-05T03:00:00.000Z"
+    "slot": "2027-01-05T03:00:00.000Z",
+    "deletedAt": "2026-12-22T17:22:04.677Z"
   },
   "023_katta_tsugi": {
     "videoId": "-npq5vwAPKI",
@@ -1129,7 +1131,8 @@
     "sheetStatus": "公開予約",
     "replaced": true,
     "replacedAt": "2026-12-22T17:19:48.565Z",
-    "slot": "2026-12-28T03:00:00.000Z"
+    "slot": "2026-12-28T03:00:00.000Z",
+    "deletedAt": "2026-12-22T17:22:05.971Z"
   },
   "024_shigoto_osame": {
     "videoId": "HlZC9p1bFUY",
