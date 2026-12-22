@@ -1133,30 +1133,6 @@
     "sheetStatus": "公開予約",
     "swapOf": "NVB7qzc4nf0"
   },
-  "025_oomisoka": {
-    "videoId": "ziuHGEHCmKQ",
-    "publishAt": "2026-12-31T03:00:00.000Z",
-    "title": "大晦日に1年分のFXの損益を見てしまったトレーダー #猫ミーム",
-    "format": "1日の流れ",
-    "genre": "FX",
-    "memes": [
-      "m652",
-      "m044",
-      "m383",
-      "m437",
-      "m006",
-      "m374",
-      "m128",
-      "m631",
-      "m485",
-      "m034"
-    ],
-    "uploadedAt": "2026-12-22T17:49:31.900Z",
-    "repo": true,
-    "sheet": true,
-    "sheetStatus": "公開予約",
-    "thumb": true
-  },
   "026_ganjitsu": {
     "videoId": "BiaBQFLJ6UY",
     "publishAt": "2027-01-01T03:00:00.000Z",
@@ -1235,6 +1211,37 @@
       "m340"
     ],
     "uploadedAt": "2026-12-22T22:43:01.314Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "1a5NPt6wI44"
+  },
+  "025_oomisoka@ziuHGEHCmKQ": {
+    "videoId": "ziuHGEHCmKQ",
+    "publishAt": "2026-12-31T03:00:00.000Z",
+    "title": "大晦日に1年分のFXの損益を見てしまったトレーダー #猫ミーム",
+    "format": "1日の流れ",
+    "genre": "FX",
+    "memes": [
+      "m652",
+      "m044",
+      "m383",
+      "m437",
+      "m006",
+      "m374",
+      "m128",
+      "m631",
+      "m485",
+      "m034"
+    ],
+    "uploadedAt": "2026-12-22T17:49:31.900Z",
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "thumb": true,
+    "replaced": true,
+    "replacedAt": "2026-12-22T22:43:18.919Z",
+    "slot": "2026-12-31T03:00:00.000Z"
   }
 }
