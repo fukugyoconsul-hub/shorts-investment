@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/halloween_street.png",
+  "prompt": "photo of city street at night on halloween, many carved glowing jack o lantern pumpkins, orange and purple string lights, light fog, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 326,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+}

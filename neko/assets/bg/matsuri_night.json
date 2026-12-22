@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/matsuri_night.png",
+  "prompt": "photo of japanese summer festival street at night, rows of food stalls with striped roofs, many glowing red paper lanterns, warm light, wet pavement, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 321,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+}

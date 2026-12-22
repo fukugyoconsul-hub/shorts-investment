@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/highway_jam.png",
+  "prompt": "photo of view of a japanese highway completely jammed with cars in several lanes under a blue sky, brake lights, green mountains in the distance, holiday traffic, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 319,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+}

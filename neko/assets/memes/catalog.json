@@ -162,6 +162,10 @@
   "meme": "screaming-cat",
   "source_url": "https://www.memesstyle.com/cat-meme-list",
   "resolution": "360x640",
+  "place": {
+   "align": "right",
+   "bottom": 1920
+  },
   "show": {
    "ss": 0,
    "dur": 3.2,
@@ -752,7 +756,7 @@
    "joy",
    "smug"
   ],
-  "note": "笑う犬／右側がまっすぐ切れている素材。place の align:right で切り口を画面の右端に隠す（2026-12-17）",
+  "note": "笑う犬／右側がまっすぐ切れている素材。place の align:right で切り口を画面の右端に隠す（2026-12-17）／向きを変えると左側もまっすぐ切れて見える（2026-12-23 差し替え）。使うなら右向きの間（0〜1.3秒）だけ、か脇役で",
   "meme": "smiling-dog",
   "source_url": "https://www.memesstyle.com/cat-meme-list",
   "resolution": "1280x720",
@@ -1269,6 +1273,10 @@
   "meme": "pop-cat",
   "source_url": "https://www.memesstyle.com/cat-meme-list",
   "resolution": "1270x720",
+  "place": {
+   "align": "right",
+   "bottom": 1920
+  },
   "show": {
    "ss": 0.3,
    "dur": 4.2,
@@ -1342,10 +1350,13 @@
    "sad",
    "shock"
   ],
-  "note": "恐怖",
+  "note": "恐怖／0〜3.7秒は頭の上がまっすぐ切れて見える（2026-12-23 差し替え）",
   "meme": "shivering-dog",
   "source_url": "https://www.memesstyle.com/cat-meme-list",
   "resolution": "1280x720",
+  "place": {
+   "bottom": 1920
+  },
   "show": {
    "ss": 0.3,
    "dur": 4.6,
@@ -3054,19 +3065,20 @@
  },
  {
   "file": "raw/greenscreenmemes/begging-cat-meme-green-screen.mp4",
-  "name": "Begging cat",
+  "name": "前足を合わせて拝む白猫",
   "animal": "猫",
   "emotions": [
+   "talk",
    "sad"
   ],
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-23 目で確認。立って前足を合わせる動きが「お願いします」に見える",
   "meme": "begging-cat-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/begging-cat-meme-green-screen/",
   "resolution": "1080x1920",
   "show": {
-   "ss": 0,
+   "ss": 2.0,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "立ち上がって前足を合わせ、拝む・ねだる（2〜9.5秒）。初詣・お願いに"
   },
   "freshness": "未確認",
   "channels180": 0,
@@ -3231,19 +3243,20 @@
  },
  {
   "file": "raw/greenscreenmemes/black-cat-eww-whats-that-brother-green-screen.mp4",
-  "name": "Black Cat Eww, What’s That, Brother",
+  "name": "手を広げて「なにそれ」の黒猫",
   "animal": "猫",
   "emotions": [
-   "shock"
+   "shock",
+   "anger"
   ],
-  "note": "配布元の説明: Green Screen Meme Template of a black cat making a disgusted expression while audio plays of Sheikh Ahsan Hanif reciting \"Eww, brother, eww! What's that, brother?\" Originating from viral TikTok cat edits combining animated felines with the famous viral audio, this template depicts extreme disgust an",
+  "note": "配布元の説明: Green Screen Meme Template of a black cat making a disgusted expression while audio plays of Sheikh Ahsan Hanif reciting \"Eww, brother, eww! What's that, brother?\" Originating from viral TikTok cat edits combining animated felines with the famous viral audio, this template depicts extreme disgust an／2026-12-23 目で確認。3.0秒と5.6〜6.5秒に声。手を広げてあきれる。納得いかない・引くに",
   "meme": "black-cat-eww-whats-that-brother-green-screen",
   "source_url": "https://greenscreenmemes.com/black-cat-eww-whats-that-brother-green-screen/",
   "resolution": "704x1280",
   "show": {
-   "ss": 0,
+   "ss": 2.8,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "3.0秒と5.6〜6.5秒に声。手を広げてあきれる。納得いかない・引くに"
   },
   "ai": "mild",
   "freshness": "現役",
@@ -3898,19 +3911,20 @@
  },
  {
   "file": "raw/greenscreenmemes/cat-claps-green-screen.mp4",
-  "name": "Cat claps",
+  "name": "拍手する黒猫（首をかしげる）",
   "animal": "猫",
   "emotions": [
-   "joy"
+   "joy",
+   "smug"
   ],
-  "note": "配布元の説明: Green Screen Meme Template of a black cat standing on its hind legs and clapping endlessly[cite: 4]. Originating from viral social media edits featuring animated and CGI-manipulated felines, this clip became a popular reaction overlay used across TikTok and YouTube to signal sarcastic applause, genu",
+  "note": "配布元の説明: Green Screen Meme Template of a black cat standing on its hind legs and clapping endlessly[cite: 4]. Originating from viral social media edits featuring animated and CGI-manipulated felines, this clip became a popular reaction overlay used across TikTok and YouTube to signal sarcastic applause, genu／2026-12-23 目で確認。0.6〜5.5秒に拍手。お祝い・皮肉の拍手に",
   "meme": "cat-claps-green-screen",
   "source_url": "https://greenscreenmemes.com/cat-claps-green-screen/",
   "resolution": "1080x1920",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 0.6,
+   "dur": 4.8,
+   "what": "0.6〜5.5秒に拍手。お祝い・皮肉の拍手に"
   },
   "ai": "mild",
   "freshness": "現役",
@@ -6666,6 +6680,9 @@
   "meme": "cat-thumbs-up-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/cat-thumbs-up-meme-green-screen/",
   "resolution": "1080x1920",
+  "place": {
+   "bottom": 1920
+  },
   "show": {
    "ss": 0,
    "dur": 4.2,
@@ -7168,19 +7185,24 @@
  },
  {
   "file": "raw/greenscreenmemes/cat-zoning-off-green-screen-meme.mp4",
-  "name": "Cat zoning off",
+  "name": "口を開けてぼーっとする猫",
   "animal": "猫",
   "emotions": [
+   "tired",
    "misc"
   ],
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-23 目で確認。ずっと上を向いてぼーっとしている。考えごと・妄想に",
   "meme": "cat-zoning-off-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/cat-zoning-off-green-screen-meme/",
   "resolution": "1080x1920",
+  "place": {
+   "align": "left",
+   "bottom": 1920
+  },
   "show": {
    "ss": 0,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "ずっと上を向いてぼーっとしている。考えごと・妄想に"
   },
   "freshness": "現役",
   "channels180": 0,
@@ -9210,6 +9232,10 @@
   "meme": "dog-giving-awkward-side-eye-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/dog-giving-awkward-side-eye-green-screen-meme/",
   "resolution": "1080x1920",
+  "place": {
+   "align": "right",
+   "bottom": 1920
+  },
   "show": {
    "ss": 0.6,
    "dur": 5,
@@ -9226,19 +9252,23 @@
  },
  {
   "file": "raw/greenscreenmemes/dog-giving-judging-look-green-screen-meme.mp4",
-  "name": "Dog giving judging look",
+  "name": "きょろきょろして正面を向く犬",
   "animal": "犬",
   "emotions": [
+   "shock",
    "misc"
   ],
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-23 目で確認。3.2〜5.8秒は横を見て、6.6秒に正面を向く。あぜん・気まずいに",
   "meme": "dog-giving-judging-look-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/dog-giving-judging-look-green-screen-meme/",
   "resolution": "2160x3840",
+  "place": {
+   "bottom": 1920
+  },
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 3.2,
+   "dur": 4.3,
+   "what": "3.2〜5.8秒は横を見て、6.6秒に正面を向く。あぜん・気まずいに"
   },
   "freshness": "現役",
   "channels180": 0,
@@ -9512,6 +9542,10 @@
   "meme": "dog-looking-up-guilty-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/dog-looking-up-guilty-green-screen-meme/",
   "resolution": "1080x1920",
+  "place": {
+   "align": "right",
+   "bottom": 1920
+  },
   "show": {
    "ss": 0,
    "dur": 6,
@@ -9741,6 +9775,9 @@
   "meme": "dog-smiles-evilly-green-screen",
   "source_url": "https://greenscreenmemes.com/dog-smiles-evilly-green-screen/",
   "resolution": "1080x1920",
+  "place": {
+   "bottom": 1920
+  },
   "show": {
    "ss": 5.5,
    "dur": 4.5,
@@ -11102,19 +11139,20 @@
  },
  {
   "file": "raw/greenscreenmemes/gorilla-dancing-green-screen-2.mp4",
-  "name": "Gorilla dancing",
+  "name": "おなかを出して踊るゴリラ",
   "animal": "サル",
   "emotions": [
-   "joy"
+   "joy",
+   "smug"
   ],
-  "note": "配布元の説明: Green Screen Meme Template of a 3D animated gorilla performing an energetic hip-hop dance routine with chest thumps and rhythmic footwork. Popularized across TikTok and YouTube Shorts, this CGI clip is widely used as a hype reaction to celebrate major victories, flex achievements, or express uninhib",
+  "note": "配布元の説明: Green Screen Meme Template of a 3D animated gorilla performing an energetic hip-hop dance routine with chest thumps and rhythmic footwork. Popularized across TikTok and YouTube Shorts, this CGI clip is widely used as a hype reaction to celebrate major victories, flex achievements, or express uninhib／2026-12-23 目で確認。2.3〜6.6秒は全身が入って踊る（1.9秒と7秒は頭が切れる）。大勝ち・調子に乗る場面に",
   "meme": "gorilla-dancing-green-screen-2",
   "source_url": "https://greenscreenmemes.com/gorilla-dancing-green-screen-2/",
   "resolution": "2160x3840",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 2.3,
+   "dur": 4.3,
+   "what": "2.3〜6.6秒は全身が入って踊る（1.9秒と7秒は頭が切れる）。大勝ち・調子に乗る場面に"
   },
   "freshness": "現役",
   "channels180": 0,
@@ -12189,19 +12227,19 @@
  },
  {
   "file": "raw/greenscreenmemes/jimothy-dancing-raccoon-meme-green-screen-template.mp4",
-  "name": "Jimothy Dancing Raccoon",
+  "name": "足ぶみして踊るアライグマ",
   "animal": "アライグマ",
   "emotions": [
    "joy"
   ],
-  "note": "配布元の説明: The Jimothy dancing Meme Green Screen shows Jimothy the raccoon — the short, round-bodied raccoon from Seattle's Ballard neighborhood who went mega-viral in July 2026 — bobbing and dancing on a green screen. Jimothy, whose unusually short spine makes him look like he has almost no neck, became an in",
+  "note": "配布元の説明: The Jimothy dancing Meme Green Screen shows Jimothy the raccoon — the short, round-bodied raccoon from Seattle's Ballard neighborhood who went mega-viral in July 2026 — bobbing and dancing on a green screen. Jimothy, whose unusually short spine makes him look like he has almost no neck, became an in／2026-12-23 目で確認。ずっと足ぶみダンス（曲入り）。こっそり楽しい・調子に乗るに",
   "meme": "jimothy-dancing-raccoon-meme-green-screen-template",
   "source_url": "https://greenscreenmemes.com/jimothy-dancing-raccoon-meme-green-screen-template/",
   "resolution": "1080x1920",
   "show": {
    "ss": 0,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "ずっと足ぶみダンス（曲入り）。こっそり楽しい・調子に乗るに"
   },
   "freshness": "現役",
   "channels180": 0,
@@ -12316,19 +12354,19 @@
  },
  {
   "file": "raw/greenscreenmemes/kitten-dancing-green-screen.mp4",
-  "name": "Kitten Dancing",
+  "name": "ひざを上げて踊る子猫",
   "animal": "猫",
   "emotions": [
    "joy"
   ],
-  "note": "配布元の説明: Green Screen Meme Template of an adorable brown-and-white kitten standing upright and dancing energetically. This viral animal animation trend features a small cat swaying from side to side with its paws up, often paired with upbeat tracks or hip-hop beats. Creators use this template to showcase lig",
+  "note": "配布元の説明: Green Screen Meme Template of an adorable brown-and-white kitten standing upright and dancing energetically. This viral animal animation trend features a small cat swaying from side to side with its paws up, often paired with upbeat tracks or hip-hop beats. Creators use this template to showcase lig／2026-12-23 目で確認。ずっとひざを上げて踊る（小さめの曲）。うきうきに",
   "meme": "kitten-dancing-green-screen",
   "source_url": "https://greenscreenmemes.com/kitten-dancing-green-screen/",
   "resolution": "720x1280",
   "show": {
-   "ss": 0,
+   "ss": 0.6,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "ずっとひざを上げて踊る（小さめの曲）。うきうきに"
   },
   "freshness": "現役",
   "channels180": 0,
@@ -15153,19 +15191,22 @@
  },
  {
   "file": "raw/greenscreenmemes/orange-cat-sleeping-green-screen-meme.mp4",
-  "name": "Orange cat sleeping",
+  "name": "足を広げて寝る茶トラ",
   "animal": "猫",
   "emotions": [
    "tired"
   ],
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-23 目で確認。2〜6秒、あおむけで寝ている。だらける・動けないに",
   "meme": "orange-cat-sleeping-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/orange-cat-sleeping-green-screen-meme/",
   "resolution": "1080x1920",
+  "place": {
+   "bottom": 1920
+  },
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 2.0,
+   "dur": 3.9,
+   "what": "2〜6秒、あおむけで寝ている。だらける・動けないに"
   },
   "freshness": "未確認",
   "channels180": 0,
@@ -15839,19 +15880,24 @@
  },
  {
   "file": "raw/greenscreenmemes/relaxing-cat-meme-green-screen.mp4",
-  "name": "Relaxing cat",
+  "name": "首飾りの白猫（ゆっくり寄る）",
   "animal": "猫",
   "emotions": [
-   "misc"
+   "smug",
+   "shock"
   ],
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-23 目で確認。音なし。2.2秒で顔が大写しになる。はっと気づく場面に",
   "meme": "relaxing-cat-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/relaxing-cat-meme-green-screen/",
   "resolution": "1920x1080",
+  "place": {
+   "align": "right",
+   "bottom": 1920
+  },
   "show": {
    "ss": 0,
-   "dur": 4.4,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 4.3,
+   "what": "音なし。2.2秒で顔が大写しになる。はっと気づく場面に"
   },
   "freshness": "未確認",
   "channels180": 0,
@@ -16051,6 +16097,10 @@
   "meme": "sad-cat-green-screen-2",
   "source_url": "https://greenscreenmemes.com/sad-cat-green-screen-2/",
   "resolution": "1080x1920",
+  "place": {
+   "align": "right",
+   "bottom": 1920
+  },
   "show": {
    "ss": 9.0,
    "dur": 3.8,
@@ -16574,19 +16624,20 @@
  },
  {
   "file": "raw/greenscreenmemes/sleeping-cat-meme-green-screen-2.mp4",
-  "name": "Sleeping cat",
+  "name": "あおむけでだらける灰色の猫",
   "animal": "猫",
   "emotions": [
-   "tired"
+   "tired",
+   "joy"
   ],
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-23 目で確認。2.6秒からあおむけの全身が大きく映る。だらけ・満腹・こたつに",
   "meme": "sleeping-cat-meme-green-screen-2",
   "source_url": "https://greenscreenmemes.com/sleeping-cat-meme-green-screen-2/",
   "resolution": "1920x1080",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 2.6,
+   "dur": 4.1,
+   "what": "2.6秒からあおむけの全身が大きく映る。だらけ・満腹・こたつに"
   },
   "freshness": "未確認",
   "channels180": 0,

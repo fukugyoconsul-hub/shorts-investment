@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/tanabata_night.png",
+  "prompt": "photo of bamboo branches decorated with many colorful paper strips for tanabata, night sky with the milky way, wooden japanese veranda, warm lantern, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 320,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+}

@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/tsukimi_night.png",
+  "prompt": "photo of japanese wooden veranda at night with a huge full moon in the sky, white dango rice dumplings stacked on a wooden stand, silver grass in a vase, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 325,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+}

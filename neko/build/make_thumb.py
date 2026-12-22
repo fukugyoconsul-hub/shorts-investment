@@ -43,7 +43,10 @@ bb = Image.fromarray(alpha).getbbox(); act = rgba.crop(bb); k = a.get("h", 950) 
 # 緑のふちを消す（緑が赤・青より強いところを抑える）
 _a = np.asarray(act).astype(int); _a[:, :, 1] = np.minimum(_a[:, :, 1], np.maximum(_a[:, :, 0], _a[:, :, 2]) + 12); act = Image.fromarray(_a.astype(np.uint8), "RGBA")
 # 下の赤帯（y 1030〜1150）に頭がかからない位置に置く（下は切れてよい）
-img.paste(act, ((W - act.width) // 2, max(H - act.height + 40, 1170)), act)
+# 端がまっすぐ切れた素材（labels.json の place.align）は、切り口を画面の端に隠す（2026-12-23）
+_al = a.get("align") or next(((c.get("place") or {}).get("align") for c in (lambda j: j.get("memes", j) if isinstance(j, dict) else j)(json.load(open(ROOT / "assets/memes/catalog.json", encoding="utf-8"))) if c["file"].removeprefix("raw/") == a["file"]), None)
+_ax = W - act.width + 6 if _al == "right" else -6 if _al == "left" else (W - act.width) // 2
+img.paste(act, (_ax, max(H - act.height + 40, 1170)), act)
 dr = ImageDraw.Draw(img)
 def put(text, f, cy, fill, sw=0, sf=None):
     """文字の見た目（字形の外枠）の中心を (横の真ん中, cy) に置く。書体によって字の上下の余白が違うので、決まった y に置くとずれる

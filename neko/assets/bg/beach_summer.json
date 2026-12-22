@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/beach_summer.png",
+  "prompt": "photo of wide white sand beach in japan in midsummer, calm turquoise sea, big white cumulonimbus clouds, blue sky, striped beach parasol, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 322,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+}

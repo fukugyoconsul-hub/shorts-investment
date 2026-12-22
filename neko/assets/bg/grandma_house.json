@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/grandma_house.png",
+  "prompt": "photo of old japanese countryside house in summer, wooden engawa veranda, sliced watermelon on a plate, wind chime, green rice fields and mountains, bright sunlight, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 324,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+}

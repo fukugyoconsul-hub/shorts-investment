@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/yakiniku_table.png",
+  "prompt": "photo of japanese yakiniku barbecue restaurant table, charcoal grill in the center with sizzling beef slices, plates of raw marbled beef, warm light, smoke, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 327,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+}
