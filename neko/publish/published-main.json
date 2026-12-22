@@ -765,34 +765,6 @@
     "slot": "2026-12-31T03:00:00.000Z",
     "deletedAt": "2026-12-22T12:14:54.224Z"
   },
-  "021_jumbo_atari": {
-    "videoId": "3dCIwgYLS_4",
-    "publishAt": "2026-12-31T03:00:00.000Z",
-    "title": "年末ジャンボで1等7億円が当たった会社員のリアル #猫ミーム",
-    "format": "あるある",
-    "genre": "お金",
-    "memes": [
-      "m385",
-      "m646",
-      "m345",
-      "m727",
-      "m655",
-      "m361",
-      "m305",
-      "m659",
-      "m679",
-      "m678",
-      "m463",
-      "m725",
-      "m244"
-    ],
-    "uploadedAt": "2026-12-22T12:13:17.886Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true,
-    "sheetStatus": "公開予約",
-    "swapOf": "pnWd_x5plMM"
-  },
   "016_waribkan@W_qQaVUcbHY": {
     "videoId": "W_qQaVUcbHY",
     "publishAt": "2026-12-23T03:00:00.000Z",
@@ -901,6 +873,41 @@
       "m298"
     ],
     "uploadedAt": "2026-12-22T12:30:53.573Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "FQiIyZVNVZ0"
+  },
+  "021_jumbo_atari@3dCIwgYLS_4": {
+    "videoId": "3dCIwgYLS_4",
+    "publishAt": "2026-12-31T03:00:00.000Z",
+    "title": "年末ジャンボで1等7億円が当たった会社員のリアル #猫ミーム",
+    "format": "あるある",
+    "genre": "お金",
+    "memes": [
+      "m385",
+      "m646",
+      "m345",
+      "m727",
+      "m655",
+      "m361",
+      "m305",
+      "m659",
+      "m679",
+      "m678",
+      "m463",
+      "m725",
+      "m244"
+    ],
+    "uploadedAt": "2026-12-22T12:13:17.886Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "pnWd_x5plMM",
+    "replaced": true,
+    "replacedAt": "2026-12-22T12:31:09.258Z",
+    "slot": "2026-12-31T03:00:00.000Z"
   }
 }
