@@ -1003,29 +1003,6 @@
     "sheetStatus": "公開予約",
     "swapOf": "N9xLi0-J7Vk"
   },
-  "023_katta_tsugi": {
-    "videoId": "dsDXae6_mfQ",
-    "publishAt": "2027-01-05T03:00:00.000Z",
-    "title": "FXで3万円勝った次の日の会社員、だいたいこんな感じ #猫ミーム",
-    "format": "質問と返事のくり返し→逆転",
-    "genre": "FX",
-    "memes": [
-      "m256",
-      "m516",
-      "m453",
-      "m313",
-      "m709",
-      "m514",
-      "m732",
-      "m728",
-      "m502"
-    ],
-    "uploadedAt": "2026-12-22T16:50:13.635Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true,
-    "sheetStatus": "公開予約"
-  },
   "024_shigoto_osame": {
     "videoId": "NVB7qzc4nf0",
     "publishAt": "2026-12-28T03:00:00.000Z",
@@ -1092,6 +1069,36 @@
       "m727"
     ],
     "uploadedAt": "2026-12-22T17:14:42.989Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "67SRIyF94Zs"
+  },
+  "023_katta_tsugi@dsDXae6_mfQ": {
+    "videoId": "dsDXae6_mfQ",
+    "publishAt": "2027-01-05T03:00:00.000Z",
+    "title": "FXで3万円勝った次の日の会社員、だいたいこんな感じ #猫ミーム",
+    "format": "質問と返事のくり返し→逆転",
+    "genre": "FX",
+    "memes": [
+      "m256",
+      "m516",
+      "m453",
+      "m313",
+      "m709",
+      "m514",
+      "m732",
+      "m728",
+      "m502"
+    ],
+    "uploadedAt": "2026-12-22T16:50:13.635Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "replaced": true,
+    "replacedAt": "2026-12-22T17:15:00.803Z",
+    "slot": "2027-01-05T03:00:00.000Z"
   }
 }
