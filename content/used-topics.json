@@ -4296,5 +4296,22 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "OTgvxJso05Y"
+  },
+  {
+    "title": "債券の利率2％、そのまま増える？",
+    "topics": [
+      "利率は額面に対する利子の割合",
+      "市場で売買される債券は価格が額面とずれる",
+      "額面より高く買うと利回りは利率を下回る"
+    ],
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-25T07:00:00.000Z",
+    "videoId": "iG8snXYkcag",
+    "category": "債券",
+    "format": "kaisetsu",
+    "firstCardVariant": "old",
+    "chart": null,
+    "newsAngle": null,
+    "relatedMainVideoId": "TccCwwJwlQY"
   }
 ]
