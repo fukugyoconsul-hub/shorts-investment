@@ -4279,5 +4279,22 @@
     "chart": null,
     "newsAngle": null,
     "relatedMainVideoId": "Rt2SeJvaGek"
+  },
+  {
+    "title": "サイコロジカルラインとは？75％の罠",
+    "topics": [
+      "基礎:サイコロジカルラインは直近の上昇日の割合を示す指標",
+      "仕組み:上昇日数÷12×100で算出し、75％以上と25％以下が目安",
+      "注意点:値幅を数えないため、75％でも期間全体では値下がりすることがある"
+    ],
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-24T23:00:00.000Z",
+    "videoId": "WrppAwtzM9w",
+    "category": "テクニカル",
+    "format": "kaisetsu",
+    "firstCardVariant": "new",
+    "chart": null,
+    "newsAngle": null,
+    "relatedMainVideoId": "OTgvxJso05Y"
   }
 ]
