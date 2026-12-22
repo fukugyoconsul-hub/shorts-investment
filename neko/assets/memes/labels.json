@@ -186,7 +186,8 @@
    "what": "曲・声が続く。どこを切っても良い"
   },
   "resolution": "1280x720",
-  "source_url": "https://www.memesstyle.com/cat-meme-list"
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "ng": "切り抜くと猫が白くつぶれる（2026-12-22 020 で見つけた）"
  },
  "memesstyle/Cat mukbang corn green screen 猫ミーム素材mp4.mp4": {
   "name": "とうもろこしを食べる猫",
@@ -721,7 +722,7 @@
    "joy",
    "shock"
   ],
-  "note": "曲入りの可能性／回る途中のコマはぶれて黒い塊に見える（2026-12-19 005 の1場面目）。1場面目・サムネイルには使わない",
+  "note": "同じ回る猫なら高画質の m594（正面10.2秒〜・回る11.5秒〜）を使う。曲入りの可能性／回る途中のコマはぶれて黒い塊に見える（2026-12-19 005 の1場面目）。1場面目・サムネイルには使わない",
   "meme": "oiiai-cat",
   "q": "oiiai cat",
   "must": [
@@ -1263,7 +1264,8 @@
    "what": "曲・声が続く。どこを切っても良い"
   },
   "resolution": "640x360",
-  "source_url": "https://www.memesstyle.com/cat-meme-list"
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "ai": "strong"
  },
  "memesstyle/中国猫ミーム（男性バージョン) 洗操歌.mp4": {
   "name": "踊るハムスター（洗操歌）",
@@ -1301,7 +1303,8 @@
    "what": "曲・声が続く。どこを切っても良い"
   },
   "resolution": "1280x720",
-  "source_url": "https://www.memesstyle.com/cat-meme-list"
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "ai": "mild"
  },
  "memesstyle/嫌いな顔をする猫.mp4": {
   "name": "嫌な顔をする猫",
@@ -1425,7 +1428,8 @@
    "ss": 3.4,
    "dur": 5,
    "what": "札を数え続ける（音が大きいのは3.4〜9秒）"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/Cat-counts-money-Green-Screen.mp4": {
   "name": "お金を数える茶トラ",
@@ -1445,7 +1449,8 @@
    "ss": 3.4,
    "dur": 5,
    "what": "札を数え続ける（音は4〜9秒）"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/Cat-begging-for-money-Green-Screen.mp4": {
   "name": "お金をねだる猫",
@@ -1466,7 +1471,8 @@
    "ss": 0,
    "dur": 5,
    "what": "財布を差し出して頼む（音は0〜2秒と5〜7秒）"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/Banana-cat-crying-meme-green-screen.mp4": {
   "name": "泣くバナナ猫",
@@ -1677,7 +1683,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/3-d0b5-d181d0b5d0bdd182d18fd0b1d180d18f-d0bdd0be-d18dd182d0be-oiia-cat-green-screen.mp4": {
   "name": "3-е сентября, но это Oiia Cat",
@@ -1768,7 +1775,8 @@
    "ss": 0,
    "dur": 4.6,
    "what": "スマホを見ていて、3秒で隠して布団にもぐる（隠しごと）"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/ai-pig-dancing-green-screen-meme.mp4": {
   "name": "AI Pig dancing",
@@ -1786,7 +1794,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/alphabet-lore-but-transformed-from-cats-green-screen.mp4": {
   "name": "Alphabet Lore but transformed from Cats",
@@ -2096,7 +2105,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/awkward-cat-meme-green-screen.mp4": {
   "name": "気まずそうな白猫",
@@ -2369,7 +2379,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/begging-cat-meme-green-screen.mp4": {
   "name": "Begging cat",
@@ -2424,7 +2435,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/big-bird-opens-door-green-screen.mp4": {
   "name": "Big Bird Opens Door",
@@ -2533,7 +2545,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/black-cat-zoning-out-green-screen-meme.mp4": {
   "name": "Black Cat Zoning Out",
@@ -2569,7 +2582,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/blue-dress-monkey-on-the-phone-green-screen-meme.mp4": {
   "name": "電話するサル（青い服）",
@@ -2586,7 +2600,8 @@
    "ss": 0,
    "dur": 6,
    "what": "金髪・青い服のサルが電話（0〜1秒・3.3〜3.9秒にしゃべる）"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/boo-scared-dont-be-afraid-cat-meme-green-screen.mp4": {
   "name": "boo scared don’t be afraid cat",
@@ -2641,7 +2656,8 @@
    "ss": 0,
    "dur": 5,
    "what": "ボロボロの服で踊る（金欠なのに陽気）"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/bunny-and-fox-dancing-meme-zootopia-green-screen.mp4": {
   "name": "Bunny and fox dancing meme Zootopia",
@@ -2695,7 +2711,8 @@
    "ss": 1.5,
    "dur": 5.4,
    "what": "かばんを持つウサギの横に、3.4秒で書類の山（11秒からいなくなる）"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/bunny-jumping-in-trash-can-green-screen.mp4": {
   "name": "Bunny Jumping in Trash Can",
@@ -2786,7 +2803,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cartoon-cat-green-screen.mp4": {
   "name": "Cartoon Cat",
@@ -2823,7 +2841,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-and-dog-meme-green-screen.mp4": {
   "name": "Cat and Dog",
@@ -2913,7 +2932,8 @@
    "ss": 0,
    "dur": 5.5,
    "what": "立ち上がってパンチ（やる気・決意）"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-boxing-meme-green-screen.mp4": {
   "name": "Cat boxing",
@@ -3002,7 +3022,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-clapping-green-screen.mp4": {
   "name": "拍手する黒猫",
@@ -3019,7 +3040,8 @@
    "ss": 0,
    "dur": 3,
    "what": "にっこり拍手。3秒から小さく動き回るので until 3.0"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-claps-green-screen.mp4": {
   "name": "Cat claps",
@@ -3037,7 +3059,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-cleaning-himself-green-screen-meme.mp4": {
   "name": "Cat cleaning himself",
@@ -3073,7 +3096,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-crazy-dance-green-screen-meme.mp4": {
   "name": "Cat crazy dance",
@@ -3254,7 +3278,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-dancing-green-screen-meme.mp4": {
   "name": "Cat Dancing",
@@ -3326,7 +3351,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-dancing-meme-green-screen-3.mp4": {
   "name": "Cat dancing",
@@ -3344,7 +3370,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-dancing-meme-green-screen.mp4": {
   "name": "Cat Dancing",
@@ -3362,7 +3389,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-dancing-phonk-green-screen-meme.mp4": {
   "name": "Cat dancing phonk",
@@ -3416,7 +3444,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-disappears-green-screen.mp4": {
   "name": "Cat disappears",
@@ -3434,7 +3463,8 @@
    "ss": 0,
    "dur": 3.8,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-diva-dance-green-screen-meme.mp4": {
   "name": "Cat diva Dance",
@@ -3471,7 +3501,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-doing-horn-dancing-green-screen-meme.mp4": {
   "name": "Cat doing horn dancing",
@@ -3525,7 +3556,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-eats-cheesecake-meme-green-screen.mp4": {
   "name": "Cat eats cheesecake",
@@ -3544,7 +3576,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-falling-asleep-green-screen-meme.mp4": {
   "name": "社員証の猫（メガネ）",
@@ -3561,7 +3594,8 @@
    "ss": 0,
    "dur": 6,
    "what": "メガネと社員証で上を見上げる（会社員・ぼんやり）"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-fight-green-screen-meme.mp4": {
   "name": "Cat fight",
@@ -3615,7 +3649,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-gang-green-screen.mp4": {
   "name": "Cat gang",
@@ -3633,7 +3668,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-getting-wrapped-up-like-a-present-green-screen.mp4": {
   "name": "Cat Getting Wrapped Up Like a Present",
@@ -3777,7 +3813,8 @@
    "ss": 0,
    "dur": 5,
    "what": "スマホを持って何かをたくらむ・張り切る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-i-like-that-long-hair-big-bond-dance-green-screen.mp4": {
   "name": "Cat i like that long hair big bond dance",
@@ -3795,7 +3832,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-in-a-dress-dancing-green-screen-meme.mp4": {
   "name": "Cat in a dress dancing",
@@ -3813,7 +3851,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-in-glasses-driving-green-screen-meme.mp4": {
   "name": "Cat in glasses driving",
@@ -3831,7 +3870,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-in-the-hat-belt-meme-green-screen.mp4": {
   "name": "Cat in the hat Belt",
@@ -4102,7 +4142,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-meme-dance-opera-song-green-screen.mp4": {
   "name": "Cat Meme Dance Opera Song",
@@ -4174,7 +4215,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-on-phone-eating-chips-green-screen.mp4": {
   "name": "布団でスマホの子猫（着信でびっくり）",
@@ -4191,7 +4233,8 @@
    "ss": 3.0,
    "dur": 4.6,
    "what": "ポテチを食べながらスマホ。5.6秒で驚いて鳴く"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-playing-bagpipe-green-screen.mp4": {
   "name": "Cat playing bagpipe",
@@ -4209,7 +4252,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-playing-bagpipe-meme.mp4": {
   "name": "Cat playing bagpipe meme",
@@ -4246,7 +4290,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-playing-friends-green-screen.mp4": {
   "name": "Cat playing Friends",
@@ -4264,7 +4309,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-playing-guitar-green-screen-meme.mp4": {
   "name": "Cat playing guitar",
@@ -4282,7 +4328,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-playing-guitar-on-beach-green-screen.mp4": {
   "name": "Cat playing guitar on beach",
@@ -4300,7 +4347,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-playing-video-game-green-screen-meme.mp4": {
   "name": "Cat playing video game",
@@ -4318,7 +4366,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-plays-banjo-green-screen.mp4": {
   "name": "Cat plays banjo",
@@ -4391,7 +4440,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-rizz-meme-green-screen.mp4": {
   "name": "Cat Rizz",
@@ -4445,7 +4495,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-saying-huh-meme-green-screen.mp4": {
   "name": "cat saying huh",
@@ -4553,7 +4604,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-shows-middle-finger-green-screen-2.mp4": {
   "name": "Cat shows middle finger",
@@ -4608,7 +4660,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-singing-in-shower-green-screen-meme.mp4": {
   "name": "Cat singing in shower",
@@ -4626,7 +4679,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-singing-opera-green-screen-meme.mp4": {
   "name": "Cat singing opera",
@@ -4644,7 +4698,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-sitting-bored-meme-green-screen.mp4": {
   "name": "しらけ顔の猫",
@@ -4698,7 +4753,8 @@
    "dur": 5,
    "what": "ピンクのパソコンで必死に打つ"
   },
-  "ng": "モニターの左上に元動画の字幕の残り（…ibes / n）がずっと映る（2026-12-22 018 で見つけた）。キーボードをたたく猫は m717（茶トラの魔法使い猫、字幕なし）を使う"
+  "ng": "モニターの左上に元動画の字幕の残り（…ibes / n）がずっと映る（2026-12-22 018 で見つけた）",
+  "ai": "strong"
  },
  "greenscreenmemes/cat-smirking-meme-green-screen.mp4": {
   "name": "したり顔の猫",
@@ -4733,7 +4789,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-smoking-green-screen-2.mp4": {
   "name": "Cat smoking",
@@ -4752,7 +4809,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-smoking-green-screen.mp4": {
   "name": "Cat smoking",
@@ -4770,7 +4828,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-sniffs-his-finger-green-screen.mp4": {
   "name": "cat sniffs his finger",
@@ -4969,7 +5028,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-throwing-a-brick-green-screen.mp4": {
   "name": "Cat throwing a brick",
@@ -5060,7 +5120,8 @@
    "ss": 0,
    "dur": 4.2,
    "what": "にやっと笑い、2.4秒から親指を立てる（4.3秒しかない）"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-typing-fast-on-keyboard-green-screen-meme.mp4": {
   "name": "Cat typing fast on keyboard",
@@ -5095,7 +5156,8 @@
    "ss": 0,
    "dur": 5.6,
    "what": "コーヒーを横にキーボードを打つ（音なし）"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-typing-meowmeow-green-screen.mp4": {
   "name": "Cat Typing Meowmeow",
@@ -5132,7 +5194,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-vibing-meme-green-screen.mp4": {
   "name": "Cat Vibing",
@@ -5276,7 +5339,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-with-a-drill-green-screen-meme.mp4": {
   "name": "Cat with a drill",
@@ -5294,7 +5358,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cat-with-chinese-hat-green-screen.mp4": {
   "name": "Cat with Chinese hat",
@@ -5331,7 +5396,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-with-phone-listening-to-justibe-bueber-green-screen-meme.mp4": {
   "name": "Cat with phone listening to justibe bueber",
@@ -5369,7 +5435,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cat-with-very-long-meooow-meme-green-screen.mp4": {
   "name": "Cat With Very Long Meooow",
@@ -5460,7 +5527,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cats-dancing-to-dirty-laundry-green-screen.mp4": {
   "name": "Cats dancing to dirty laundry",
@@ -5478,7 +5546,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cats-dancing-to-ela-desce-ela-sobe-meme-green-screen.mp4": {
   "name": "Cats Dancing to Ela desce, ela sobe",
@@ -5551,7 +5620,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cats-making-videos-green-screen.mp4": {
   "name": "Cats Making Videos",
@@ -5570,7 +5640,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cats-on-phones-green-screen-meme.mp4": {
   "name": "Cats on phones",
@@ -5588,7 +5659,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cats-rapping-green-screen.mp4": {
   "name": "Cats rapping",
@@ -5606,7 +5678,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/cats-slap-the-duck-green-screen.mp4": {
   "name": "cats slap the duck",
@@ -5698,7 +5771,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cats-whispering-green-screen-meme.mp4": {
   "name": "Cats whispering",
@@ -6118,7 +6192,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/crazy-dog-you-drive-me-crazy-meme-green-screen.mp4": {
   "name": "Crazy Dog You Drive Me Crazy",
@@ -6172,7 +6247,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/crunchy-cat-meme-green-screen.mp4": {
   "name": "crunchy cat",
@@ -6263,7 +6339,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cute-cat-counts-cash-green-screen.mp4": {
   "name": "Cute cat counts cash",
@@ -6281,7 +6358,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cute-kitten-dance-green-screen-meme.mp4": {
   "name": "サングラスで踊る子猫",
@@ -6299,7 +6377,8 @@
    "ss": 0,
    "dur": 5,
    "what": "派手な服で得意げに踊る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cute-kitten-firing-ak-green-screen.mp4": {
   "name": "Cute kitten firing AK",
@@ -6317,7 +6396,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/cute-kitten-smiling-meme-green-screen.mp4": {
   "name": "目を細めるにっこり子猫",
@@ -6479,7 +6559,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/dancing-kitten-green-screen.mp4": {
   "name": "Dancing kitten",
@@ -6551,7 +6632,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/dancing-polish-cow-meme-green-screen.mp4": {
   "name": "Dancing polish cow",
@@ -6643,7 +6725,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/dancing-squirrel-tik-tok-green-screen.mp4": {
   "name": "Dancing Squirrel Tik Tok",
@@ -6788,7 +6871,8 @@
    "ss": 9.6,
    "dur": 3.8,
    "what": "画面中を動き回る。9.6秒からは真ん中でパンチ（やる気・決意）"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/dog-counting-green-screen.mp4": {
   "name": "指折り数える犬",
@@ -7004,7 +7088,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/dog-dancing-to-turn-the-lights-off-green-screen-meme.mp4": {
   "name": "Dog Dancing to “Turn the Lights Off”",
@@ -7058,7 +7143,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/dog-eating-food-green-screen.mp4": {
   "name": "Dog eating food",
@@ -7076,7 +7162,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/dog-evil-smile-green-screen-meme.mp4": {
   "name": "Dog evil smile",
@@ -7165,7 +7252,8 @@
    "ss": 2.0,
    "dur": 4.6,
    "what": "スマホを見ていて、5秒から布団に隠れる"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/dog-hides-phone-green-screen.mp4": {
   "name": "スマホを背中に隠す犬",
@@ -7182,7 +7270,8 @@
    "ss": 0,
    "dur": 3.3,
    "what": "立ってスマホを見て、さっと背中に隠す（3.3秒しかない・音なし）"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/dog-hitting-pan-meme-green-screen.mp4": {
   "name": "Dog hitting pan",
@@ -7380,7 +7469,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/dog-on-a-bike-revving-green-screen.mp4": {
   "name": "Dog on a bike revving",
@@ -7398,7 +7488,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/dog-scuba-dance-green-screen.mp4": {
   "name": "Dog Scuba dance",
@@ -7524,7 +7615,8 @@
    "ss": 5.5,
    "dur": 4.5,
    "what": "真顔から6.8〜9.4秒にかけてにやーっと笑う（オーケストラの曲）"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/dog-snacking-on-couch-green-screen.mp4": {
   "name": "Dog snacking on couch",
@@ -7542,7 +7634,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/dog-staring-at-computer-meme-green-screen.mp4": {
   "name": "パソコンを見つめるパグ",
@@ -7596,7 +7689,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/dog-talking-into-microphone-green-screen.mp4": {
   "name": "Dog talking into microphone",
@@ -7741,7 +7835,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/dogs-counting-green-screen.mp4": {
   "name": "指折り数える2匹の犬",
@@ -7758,7 +7853,8 @@
    "ss": 0,
    "dur": 5,
    "what": "茶色の犬が楊枝をくわえて指折り数える（確かめる・計算）"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/dogs-echo-sounds-meme.mp4": {
   "name": "Dogs Echo sounds meme",
@@ -7796,7 +7892,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/doja-cat-evil-laugh-green-screen-meme.mp4": {
   "name": "Doja Cat Evil Laugh",
@@ -8214,7 +8311,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/floppa-cube-green-screen.mp4": {
   "name": "Floppa cube",
@@ -8250,7 +8348,8 @@
    "ss": 4.5,
    "dur": 4.5,
    "what": "跳ね回り、5.6秒でバンザイ（力こぶ）。得意げ・張り切る場面に"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/fluffy-puppy-meme-green-screen.mp4": {
   "name": "Fluffy Puppy",
@@ -8342,7 +8441,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/frog-in-the-rain-green-screen.mp4": {
   "name": "Frog in the rain",
@@ -8397,7 +8497,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/funny-dog-dance-meme-green-screen.mp4": {
   "name": "Funny Dog Dance",
@@ -8451,7 +8552,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/ginger-cat-sitting-meme-green-screen.mp4": {
   "name": "Ginger Cat sitting",
@@ -8523,7 +8625,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/goat-chewing-green-screen-meme.mp4": {
   "name": "Goat chewing",
@@ -8559,7 +8662,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/goat-if-you-grab-me-imma-bite-you-green-screen-meme.mp4": {
   "name": "Goat if you grab me imma bite you",
@@ -8577,7 +8681,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/goose-rapping-to-busta-rhymes-meme-green-screen.mp4": {
   "name": "Goose rapping to busta rhymes",
@@ -8936,7 +9041,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/ha-hee-cat-meme-green-screen.mp4": {
   "name": "ha hee cat",
@@ -8990,7 +9096,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/hamster-dancing-green-screen-meme-2.mp4": {
   "name": "Hamster dancing",
@@ -9008,7 +9115,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/hamster-dancing-green-screen-meme.mp4": {
   "name": "Hamster dancing",
@@ -9026,7 +9134,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/hamster-dancing-to-make-it-move-x-ride-it-green-screen.mp4": {
   "name": "Hamster Dancing to “Make It Move! × Ride It",
@@ -9044,7 +9153,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/hamster-dancing-to-mine-song-green-screen-meme.mp4": {
   "name": "Hamster Dancing to Mine Song",
@@ -9062,7 +9172,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/hamster-hits-keyboard-green-screen.mp4": {
   "name": "キーボードをたたくハムスター",
@@ -9079,7 +9190,8 @@
    "ss": 0,
    "dur": 5,
    "what": "青い服で必死にキーボードを打つ（ゲーム・課金）"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/hamster-pointing-a-gun-emotionally-green-screen.mp4": {
   "name": "Hamster pointing a gun emotionally",
@@ -9369,7 +9481,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/husky-dancing-trend-green-screen-meme.mp4": {
   "name": "Husky Dancing Trend",
@@ -9387,7 +9500,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/hysterical-monkey-green-screen.mp4": {
   "name": "Hysterical Monkey",
@@ -9443,7 +9557,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/if-you-see-these-dogs-in-your-front-yard-green-screen-2.mp4": {
   "name": "If You See These Dogs in Your Front Yard",
@@ -9625,7 +9740,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kid-shows-the-bird-green-screen-meme.mp4": {
   "name": "Kid shows the bird",
@@ -9643,7 +9759,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kitten-dancing-green-screen.mp4": {
   "name": "Kitten Dancing",
@@ -9715,7 +9832,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kitten-in-the-hat-taking-a-bath-meme-green-screen.mp4": {
   "name": "Kitten in the hat taking a bath",
@@ -9751,7 +9869,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kitten-laughs-with-money-green-screen.mp4": {
   "name": "札束で笑う子猫",
@@ -9769,7 +9888,8 @@
    "ss": 4.0,
    "dur": 4.6,
    "what": "札束を持って4.7〜8.8秒に大笑い"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kitten-licks-green-screen.mp4": {
   "name": "Kitten licks",
@@ -9805,7 +9925,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kitten-pulls-out-a-pew-pew-green-screen.mp4": {
   "name": "Kitten pulls out a pew pew",
@@ -9859,7 +9980,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kitten-singing-meow-meow-green-screen.mp4": {
   "name": "マイクで歌う子猫",
@@ -9877,7 +9999,8 @@
    "ss": 0,
    "dur": 6,
    "what": "マイクを持ってニャーニャー歌う。明るい場面に（猫は小さめ）"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kitten-sipping-milk-green-screen.mp4": {
   "name": "Kitten sipping milk",
@@ -9895,7 +10018,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kitten-stealing-green-screen.mp4": {
   "name": "Kitten stealing",
@@ -9931,7 +10055,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kitten-throwing-a-fit-green-screen.mp4": {
   "name": "腕を組んでぷいっとする子猫",
@@ -9984,7 +10109,8 @@
    "ss": 0,
    "dur": 5,
    "what": "立って踊る（音が大きめ）"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kitten-with-a-machine-gun-green-screen.mp4": {
   "name": "Kitten with a machine gun",
@@ -10002,7 +10128,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kitten-with-empty-wallet-cry-green-screen.mp4": {
   "name": "空の財布で泣く子猫",
@@ -10019,7 +10146,8 @@
    "ss": 0,
    "dur": 6,
    "what": "空の財布を見せて泣く。お金がない場面に"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kitty-cat-snap-it-green-screen-meme.mp4": {
   "name": "Kitty cat snap it",
@@ -10037,7 +10165,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kitty-dancing-green-screen-2.mp4": {
   "name": "Kitty dancing",
@@ -10055,7 +10184,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/kung-fu-cat-dancing-green-screen.mp4": {
   "name": "Kung Fu Cat dancing",
@@ -10199,7 +10329,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/laughing-dog-meme-2.mp4": {
   "name": "Laughing dog meme",
@@ -10291,7 +10422,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/lion-green-screen-video.mp4": {
   "name": "Lion",
@@ -10416,7 +10548,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/lizard-lizard-green-screen.mp4": {
   "name": "Lizard Lizard Lizard Elio Post-Credit Scene",
@@ -10489,7 +10622,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/lizard-tom-going-crazy-green-screen-meme.mp4": {
   "name": "Lizard tom going crazy",
@@ -10672,7 +10806,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/man-of-steel-squirrel-waving-green-screen.mp4": {
   "name": "Man of steel squirrel waving",
@@ -10855,7 +10990,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/mexican-ninja-turtle-meme-green-screen.mp4": {
   "name": "Mexican Ninja Turtle",
@@ -10928,7 +11064,9 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong",
+  "ng": "右下に編集アプリの透かし（Revive）"
  },
  "greenscreenmemes/monday-left-me-broken-cat-green-screen.mp4": {
   "name": "Monday Left Me Broken Cat",
@@ -10946,7 +11084,9 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong",
+  "ng": "右下に編集アプリの透かし（Revive）"
  },
  "greenscreenmemes/monkey-bare-minimum-green-screen-meme.mp4": {
   "name": "Monkey Bare Minimum",
@@ -10999,7 +11139,8 @@
    "ss": 0,
    "dur": 5,
    "what": "麦わら帽でドリンクを飲んでくつろぐ"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/monkey-chilling-green-screen.mp4": {
   "name": "Monkey chilling",
@@ -11090,7 +11231,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/monkey-cymbal-jolly-chimp-green-screen.mp4": {
   "name": "Monkey Cymbal Jolly Chimp",
@@ -11126,7 +11268,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/monkey-dont-hide-green-screen-meme.mp4": {
   "name": "Monkey dont hide",
@@ -11144,7 +11287,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/monkey-doom-scrolling-green-screen.mp4": {
   "name": "タオルを巻いてスマホを見るサル",
@@ -11162,7 +11306,8 @@
    "ss": 0,
    "dur": 4.6,
    "what": "お風呂上がりにだらっとスマホ（0〜4.5秒は静か）。5.7秒で大笑い"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/monkey-drinking-from-straw-green-screen.mp4": {
   "name": "Monkey drinking from straw",
@@ -11180,7 +11325,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/monkey-driving-golf-cart-green-screen.mp4": {
   "name": "Monkey driving golf cart",
@@ -11234,7 +11380,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/monkey-in-shorts-dancing-green-screen-meme.mp4": {
   "name": "Monkey in shorts dancing",
@@ -11252,7 +11399,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/monkey-laughing-green-screen.mp4": {
   "name": "monkey laughing",
@@ -11288,7 +11436,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/monkey-on-the-phone-green-screen-meme.mp4": {
   "name": "電話するサル（金髪）",
@@ -11305,7 +11454,8 @@
    "ss": 0,
    "dur": 5.6,
    "what": "金髪のサルが電話でしゃべる（0〜1.4秒・3.1〜4.2秒）"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/monkey-reading-paper-green-screen.mp4": {
   "name": "Monkey reading paper",
@@ -11323,7 +11473,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/monkey-shows-middle-finger-meme-green-screen.mp4": {
   "name": "Monkey shows middle finger",
@@ -11341,7 +11492,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/monkey-side-eye-fnaf-2-ambience-green-screen.mp4": {
   "name": "monkey side eye FNAF 2 ambience",
@@ -11394,7 +11546,8 @@
    "ss": 4.0,
    "dur": 3.3,
    "what": "4.5〜7.3秒に激しくたたく。7.5秒から緑のにじみが出るので until 7.3"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/monkey-snoring-green-screen.mp4": {
   "name": "Monkey snoring",
@@ -11412,7 +11565,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/monkey-teasing-dog-green-screen.mp4": {
   "name": "Monkey teasing dog",
@@ -11503,7 +11657,8 @@
    "ss": 0,
    "dur": 5,
    "what": "スーツでパソコンに向かい、マグをすする"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/monsters-inc-kitty-has-to-go-green-screen.mp4": {
   "name": "Monsters inc “ Kitty has to go”",
@@ -11649,7 +11804,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/navy-dolphin-spawn-side-view-green-screen.mp4": {
   "name": "Navy Dolphin Spawn Side View",
@@ -11740,7 +11896,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/numa-numa-cat-meme-green-screen.mp4": {
   "name": "Numa numa cat",
@@ -11831,7 +11988,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/orange-cat-sleeping-green-screen-meme.mp4": {
   "name": "Orange cat sleeping",
@@ -12011,7 +12169,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/pig-drinking-bear-green-screen.mp4": {
   "name": "Pig drinking bear",
@@ -12029,7 +12188,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/pig-laughing-spinning-green-screen.mp4": {
   "name": "pig laughing spinning",
@@ -12066,7 +12226,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/pigeon-king-nasir-green-screen.mp4": {
   "name": "Pigeon king nasir",
@@ -12084,7 +12245,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/pigeon-shooting-up-the-block-green-screen.mp4": {
   "name": "Pigeon shooting up the block",
@@ -12175,7 +12337,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/pug-dancing-green-screen.mp4": {
   "name": "Pug dancing",
@@ -12212,7 +12375,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/puppy-chomping-on-a-cucumber-green-screen-meme.mp4": {
   "name": "Puppy Chomping on a Cucumber",
@@ -12248,7 +12412,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/pussy-pussy-cat-green-screen.mp4": {
   "name": "Pussy pussy cat",
@@ -12284,7 +12449,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/realizing-cat-green-screen.mp4": {
   "name": "Realizing cat",
@@ -12339,7 +12505,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/red-dog-showing-middle-fingefingerr-green-screen-meme.mp4": {
   "name": "Red dog showing middle fingefingerr",
@@ -12357,7 +12524,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/red-parrot-laughing-green-screen-meme.mp4": {
   "name": "Red parrot laughing",
@@ -12466,7 +12634,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/rocky-rakoon-sad-cat-dance-green-screen.mp4": {
   "name": "rocky rakoon sad cat dance",
@@ -12649,7 +12818,8 @@
    "ss": 0,
    "dur": 6,
    "what": "ラテを前にしみじみ考える（左下が切れている）"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/sad-hamster-cotton-eye-joe.mp4": {
   "name": "Sad Hamster Cotton Eye Joe",
@@ -12703,7 +12873,8 @@
    "ss": 5.0,
    "dur": 5,
    "what": "前半は遠くて小さい。5秒から近づいてしょんぼり歩く"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/sad-monkey-meme-green-screen.mp4": {
   "name": "ぬいぐるみを抱くサル",
@@ -12934,7 +13105,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/sims-cat-break-dancing-green-screen.mp4": {
   "name": "Sims Cat Break Dancing",
@@ -13129,7 +13301,8 @@
    "ss": 2.5,
    "dur": 4.2,
    "what": "にやっとしてから3.5〜6.4秒に大口で笑う"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/snoring-cat-green-screen-meme.mp4": {
   "name": "Snoring cat",
@@ -13165,7 +13338,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/sombrero-cat-playing-guitar-green-screen.mp4": {
   "name": "Sombrero Cat playing guitar",
@@ -13183,7 +13357,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/somebody-stop-those-barking-dogs-better-call-saul-mike-ehrmantraut-green-screen.mp4": {
   "name": "Somebody Stop Those Barking Dogs Better Call Saul Mike Ehrmantraut",
@@ -13400,7 +13575,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/sus-chicken-green-screen.mp4": {
   "name": "Sus chicken",
@@ -13454,7 +13630,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/talking-cat-green-screen-meme.mp4": {
   "name": "Talking Cat",
@@ -13726,7 +13903,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/thurston-the-cat-green-screen.mp4": {
   "name": "Thurston The Cat",
@@ -13814,7 +13992,8 @@
    "ss": 0,
    "dur": 5,
    "what": "まくらで顔を覆い、ぐったり"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/tired-monkey-green-screen.mp4": {
   "name": "Tired monkey",
@@ -13886,7 +14065,8 @@
    "ss": 0,
    "dur": 4.5,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/trumps-shows-the-bird-green-screen-meme.mp4": {
   "name": "Trumps shows the bird",
@@ -13922,7 +14102,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/tung-tung-sahur-hound-dog-meme-green-screen.mp4": {
   "name": "Tung Tung sahur hound dog",
@@ -13940,7 +14121,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/tung-tung-sahur-says-send-this-to-someone-whos-the-goat-green-screen.mp4": {
   "name": "Tung Tung Sahur says “send this to someone who’s the GOAT",
@@ -13958,7 +14140,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/turtle-dancing-green-screen-2.mp4": {
   "name": "Turtle Dancing",
@@ -13976,7 +14159,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/turtle-dancing-green-screen.mp4": {
   "name": "Turtle dancing",
@@ -14102,7 +14286,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/upset-dog-talking-meme-green-screen.mp4": {
   "name": "Upset dog talking",
@@ -14192,7 +14377,8 @@
    "ss": 3.0,
    "dur": 5,
    "what": "ノートにペンで書く（目標・メモ）。3秒から明るく映る"
-  }
+  },
+  "ai": "mild"
  },
  "greenscreenmemes/wizard-cat-calling-meme-green-screen.mp4": {
   "name": "電話する魔法使い猫",
@@ -14210,7 +14396,8 @@
    "ss": 0,
    "dur": 6.6,
    "what": "ピンクの電話でまくしたてる"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/wizard-cat-eating-pizza-green-screen.mp4": {
   "name": "Wizard cat eating pizza",
@@ -14228,7 +14415,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/wizard-cat-eating-pizza-meme-green-screen.mp4": {
   "name": "Wizard Cat Eating Pizza",
@@ -14246,7 +14434,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/wizard-cat-slams-keyboard-green-screen.mp4": {
   "name": "Wizard cat slams keyboard",
@@ -14264,7 +14453,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/wizard-cat-stealing-money-magic-trick-meme-green-screen.mp4": {
   "name": "Wizard Cat Stealing Money Magic Trick",
@@ -14282,7 +14472,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/wizard-cat-with-a-rose.mp4": {
   "name": "Wizard Cat with a Rose",
@@ -14319,7 +14510,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/wizard-cats-dancing-i-got-that-feeling-green-screen.mp4": {
   "name": "Wizard cats dancing i got that feeling",
@@ -14337,7 +14529,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/wizard-kitty-green-screen.mp4": {
   "name": "Wizard kitty",
@@ -14355,7 +14548,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/woah-turtle-green-screen-meme.mp4": {
   "name": "Woah turtle",
@@ -14392,7 +14586,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/working-bear-sideeye-green-screen.mp4": {
   "name": "社員証のクマの横目",
@@ -14409,7 +14604,8 @@
    "ss": 1.0,
    "dur": 5,
    "what": "社員証を下げた子グマが横目でじっと見る"
-  }
+  },
+  "ai": "strong"
  },
  "greenscreenmemes/worried-cat-green-screen.mp4": {
   "name": "不安そうな白猫",

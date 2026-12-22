@@ -42,4 +42,6 @@
 ## 2026-12-22 追加（ユーザーの指摘。上より優先）
 - ミームの選び方は research/STORY_GUIDE.md の「2026-12-22 ユーザーの指摘で決めたルール」に従う。直前7本のうち2本以上で使ったミームは make_short.py が止める（--allow-reuse は使わない）
 - 素材は約900本。assets/memes/素材一覧.md と catalog.json の note（配布元の説明）から、セリフの気持ち・声の調子・役に合うものを探す。greenscreenmemes の素材はリポジトリに無いが、make_short.py と meme_sheet.py が配布元から自動で取る
+- AIで作ったような見た目の素材（つるつるの毛並みで小道具や服を持つ・3Dアニメ調など）は使わない（ユーザー「デザインがAI感満載の素材はなるべく使わない方向性で」）。labels.json の ai: strong は make_short.py が止める。印のない素材でも、見てAIっぽければ使わずに `"ai": "strong"` を書いて catalog.py を流す。allow_ai は使わない
+- seasonal.json に plot があれば、その流れを土台に台本を書く
 - 仮ラベル（auto）の素材を使うときは、meme_sheet.py で中身を見て labels.json の show・note を直し、auto を外してから catalog.py を流す

@@ -15,7 +15,7 @@ for key, x in sorted(info.items(), key=lambda kv: (not kv[0].startswith("memesst
     if lb and lb.get("skip"): continue
     if not lb: todo.append((key, x)); continue
     f = fresh.get(lb.get("meme"), {})
-    cat.append({"file": "raw/" + key, **{k: lb.get(k) for k in ("name", "animal", "emotions", "note", "meme", "source_url", "resolution")}, **({"place": lb["place"]} if lb.get("place") else {}), **({"show": lb["show"]} if lb.get("show") else {}), **({"ng": lb["ng"]} if lb.get("ng") else {}), "freshness": f.get("status", "未確認"),
+    cat.append({"file": "raw/" + key, **{k: lb.get(k) for k in ("name", "animal", "emotions", "note", "meme", "source_url", "resolution")}, **({"place": lb["place"]} if lb.get("place") else {}), **({"show": lb["show"]} if lb.get("show") else {}), **({"ng": lb["ng"]} if lb.get("ng") else {}), **({"ai": lb["ai"]} if lb.get("ai") else {}), "freshness": f.get("status", "未確認"),
                 "channels180": max(f.get("n180", 0), f.get("seen180", 0)), "sec": x["sec"], "size": f"{x['w']}x{x['h']}", "audio": x["audio"], "source": key.split("/")[0], "peek": x["peek"]})
 # 番号は一度付けたら変えない（台本が id で素材を指すため）。2026-12-22 素材を大きく増やしたときに、並び順で番号がずれないようにした
 _old = {}
@@ -35,7 +35,7 @@ groups.append(("未分類（ラベルを付ける）", [{"id": "?", "name": k.sp
 md = ["# 動物ミーム素材の台帳（感情ごと・鮮度順）", "", f"全{len(cat)}本（未分類 {len(todo)}本）。番号は catalog.json の id。ラベルは labels.json、鮮度は research/freshness.json。",
       "", "鮮度: 現役＝主役OK／下火＝脇役・一瞬だけ／未確認＝背景・脇役だけ／少ない＝使わない（直近180日に投稿した別々のチャンネル数で判定）", ""]
 for lab, it in groups:
-    md += [f"## {lab}（{len(it)}本）", ""] + [f"- {c['id']}【{c['freshness']}】{c['name']}" + (f"（{c['animal']}・{c['sec']}秒・直近180日 {c['channels180']}ch）" if c.get("animal") else "") + (f" … {c['note']}" if c.get("note") else "") + (f" ／見せ場 ss {c['show']['ss']}・{c['show']['dur']}秒（{c['show']['what']}）" if c.get("show") else "") for c in it] + [""]
+    md += [f"## {lab}（{len(it)}本）", ""] + [f"- {c['id']}【{c['freshness']}】{c['name']}" + (f"（{c['animal']}・{c['sec']}秒・直近180日 {c['channels180']}ch）" if c.get("animal") else "") + ({"strong": "【AIっぽい・使わない】", "mild": "【少しAIっぽい】"}.get(c.get("ai"), "")) + (f" … {c['note']}" if c.get("note") else "") + (f" ／見せ場 ss {c['show']['ss']}・{c['show']['dur']}秒（{c['show']['what']}）" if c.get("show") else "") for c in it] + [""]
 (ROOT / "assets/memes/素材一覧.md").write_text("\n".join(md), encoding="utf-8")
 import sys as _s; _s.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from env import FONT_LABEL
 font = ImageFont.truetype(FONT_LABEL, 14); fb = ImageFont.truetype(FONT_LABEL, 22); S = 150

@@ -41,6 +41,9 @@ for p in sorted(RAW.glob("*.mp4")):
     if pr.get("w") and min(pr["w"], pr["h"]) < 480: sk.append(f"画質が低い（{pr['w']}x{pr['h']}）")
     if pr.get("sec") and pr["sec"] > 120: sk.append(f"長すぎる（{pr['sec']}秒）")
     if sk: lb["skip"] = "／".join(sk); skipped += 1
+    # AIで作ったような見た目の素材は使わない（2026-12-22 ユーザー）。前に付けた印（ai・ng・place）は引き継ぎ、新しい素材は説明文から仮に付ける（label_sheets で目で見て直す）
+    lb.update({k: labels[key][k] for k in ("ai", "ng", "place") if labels.get(key, {}).get(k)})
+    if key not in labels and re.search(r"ai[- ]generated|ai[- ]animated|\bai (?:animal|video|cat|edit)|3d[- ]animat|viral 3d|\bcgi\b", text): lb["ai"] = "strong"
     labels[key] = lb; added += 1
     if (x.get("date") or "") >= cut and p.stem not in fresh:
         fresh[p.stem] = {"checked": datetime.date.today().isoformat(), "status": "現役", "basis": f"greenscreenmemes 掲載 {x['date']}（直近1年に配布元が載せた＝流行った素材）", "n180": 0}

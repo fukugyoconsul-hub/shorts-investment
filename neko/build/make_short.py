@@ -93,6 +93,14 @@ def resolve(a):
         if k not in _NORM: raise SystemExit(f"素材ファイルが見つかりません: {f}")
         f = _NORM[k]
     a["file"] = f
+# AIで作ったような見た目の素材は使わない（2026-12-22 ユーザー「デザインがAI感満載の素材はなるべく使わない方向性で」）。labels.json の ai: strong＝止める／mild（少しAIっぽい加工）＝1本に2つまで
+# どうしても要るときだけ、台本に "allow_ai": {"m000": "使う理由"} を書く
+_AI = {c["id"]: c for c in _CAT if c.get("ai")}
+_used = {a.get("id") for _b in story["beats"] for a in _b["actors"]} | {(story.get("thumb", {}).get("actor") or {}).get("id")}
+_strong = sorted(i for i in _used if i in _AI and _AI[i]["ai"] == "strong" and i not in story.get("allow_ai", {}))
+if _strong: sys.exit("止めました: AIで作ったような見た目の素材です（" + ", ".join(f"{i} {_AI[i]['name'][:14]}" for i in _strong) + "）。実写の動物の素材に替える")
+_mild = sorted(i for i in _used if i in _AI and _AI[i]["ai"] == "mild")
+if len(_mild) > 2: print("注意: 少しAIっぽい素材が " + str(len(_mild)) + "つ（" + ", ".join(_mild) + "）。1本に2つまでにする")
 for _b in story["beats"]:
     for _a in _b["actors"]: resolve(_a)
 if story.get("thumb", {}).get("actor"): resolve(story["thumb"]["actor"])

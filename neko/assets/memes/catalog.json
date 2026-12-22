@@ -303,6 +303,7 @@
    "dur": 5.0,
    "what": "曲・声が続く。どこを切っても良い"
   },
+  "ng": "切り抜くと猫が白くつぶれる（2026-12-22 020 で見つけた）",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 12.0,
@@ -950,7 +951,7 @@
    "joy",
    "shock"
   ],
-  "note": "曲入りの可能性／回る途中のコマはぶれて黒い塊に見える（2026-12-19 005 の1場面目）。1場面目・サムネイルには使わない",
+  "note": "同じ回る猫なら高画質の m594（正面10.2秒〜・回る11.5秒〜）を使う。曲入りの可能性／回る途中のコマはぶれて黒い塊に見える（2026-12-19 005 の1場面目）。1場面目・サムネイルには使わない",
   "meme": "oiiai-cat",
   "source_url": "https://www.memesstyle.com/cat-meme-list",
   "resolution": "1280x720",
@@ -1744,6 +1745,7 @@
    "dur": 5.0,
    "what": "曲・声が続く。どこを切っても良い"
   },
+  "ai": "strong",
   "freshness": "下火",
   "channels180": 3,
   "sec": 13.5,
@@ -1795,6 +1797,7 @@
    "dur": 5.0,
    "what": "曲・声が続く。どこを切っても良い"
   },
+  "ai": "mild",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 19.6,
@@ -1988,6 +1991,7 @@
    "dur": 5,
    "what": "札を数え続ける（音が大きいのは3.4〜9秒）"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 48,
   "sec": 11.0,
@@ -2014,6 +2018,7 @@
    "dur": 5,
    "what": "財布を差し出して頼む（音は0〜2秒と5〜7秒）"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 9,
   "sec": 9.2,
@@ -2039,6 +2044,7 @@
    "dur": 5,
    "what": "札を数え続ける（音は4〜9秒）"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 48,
   "sec": 11.0,
@@ -2245,6 +2251,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.6,
@@ -2346,6 +2353,7 @@
    "dur": 4.6,
    "what": "スマホを見ていて、3秒で隠して布団にもぐる（隠しごと）"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 6.6,
@@ -2371,6 +2379,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.9,
@@ -2748,6 +2757,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.2,
@@ -3023,6 +3033,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 10.4,
@@ -3099,6 +3110,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 6.1,
@@ -3224,6 +3236,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 8.6,
@@ -3274,6 +3287,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 11.9,
@@ -3299,6 +3313,7 @@
    "dur": 6,
    "what": "金髪・青い服のサルが電話（0〜1秒・3.3〜3.9秒にしゃべる）"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 6.0,
@@ -3376,6 +3391,7 @@
    "dur": 5,
    "what": "ボロボロの服で踊る（金欠なのに陽気）"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 13.7,
@@ -3452,6 +3468,7 @@
    "dur": 5.4,
    "what": "かばんを持つウサギの横に、3.4秒で書類の山（11秒からいなくなる）"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 13.4,
@@ -3552,6 +3569,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 15.7,
@@ -3577,6 +3595,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.6,
@@ -3703,6 +3722,7 @@
    "dur": 5.5,
    "what": "立ち上がってパンチ（やる気・決意）"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 5.8,
@@ -3828,6 +3848,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 8.2,
@@ -3853,6 +3874,7 @@
    "dur": 3,
    "what": "にっこり拍手。3秒から小さく動き回るので until 3.0"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 7.0,
@@ -3878,6 +3900,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 6.2,
@@ -3928,6 +3951,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 9.4,
@@ -4153,6 +4177,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 15.5,
@@ -4253,6 +4278,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.9,
@@ -4278,6 +4304,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.1,
@@ -4303,6 +4330,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 13.8,
@@ -4378,6 +4406,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 9.1,
@@ -4403,6 +4432,7 @@
    "dur": 3.8,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 3.8,
@@ -4454,6 +4484,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.4,
@@ -4529,6 +4560,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 6.8,
@@ -4555,6 +4587,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 11.6,
@@ -4580,6 +4613,7 @@
    "dur": 6,
    "what": "メガネと社員証で上を見上げる（会社員・ぼんやり）"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 6.4,
@@ -4655,6 +4689,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 5.3,
@@ -4680,6 +4715,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 14.1,
@@ -4882,6 +4918,7 @@
    "dur": 5,
    "what": "スマホを持って何かをたくらむ・張り切る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 12.0,
@@ -4907,6 +4944,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 13.2,
@@ -4932,6 +4970,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 9.7,
@@ -4957,6 +4996,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 10.1,
@@ -5307,6 +5347,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 5.0,
@@ -5407,6 +5448,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 8.9,
@@ -5432,6 +5474,7 @@
    "dur": 4.6,
    "what": "ポテチを食べながらスマホ。5.6秒で驚いて鳴く"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.1,
@@ -5457,6 +5500,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 20.1,
@@ -5482,6 +5526,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 10.9,
@@ -5507,6 +5552,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 11.5,
@@ -5532,6 +5578,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 11.9,
@@ -5557,6 +5604,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 20.0,
@@ -5582,6 +5630,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 6.1,
@@ -5683,6 +5732,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 15.0,
@@ -5758,6 +5808,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.1,
@@ -5909,6 +5960,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 7.6,
@@ -5985,6 +6037,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 12.0,
@@ -6010,6 +6063,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 7.9,
@@ -6035,6 +6089,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 13.3,
@@ -6111,7 +6166,8 @@
    "dur": 5,
    "what": "ピンクのパソコンで必死に打つ"
   },
-  "ng": "モニターの左上に元動画の字幕の残り（…ibes / n）がずっと映る（2026-12-22 018 で見つけた）。キーボードをたたく猫は m717（茶トラの魔法使い猫、字幕なし）を使う",
+  "ng": "モニターの左上に元動画の字幕の残り（…ibes / n）がずっと映る（2026-12-22 018 で見つけた）",
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 7.3,
@@ -6162,6 +6218,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.6,
@@ -6188,6 +6245,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 11.1,
@@ -6213,6 +6271,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.5,
@@ -6463,6 +6522,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.2,
@@ -6590,6 +6650,7 @@
    "dur": 4.2,
    "what": "にやっと笑い、2.4秒から親指を立てる（4.3秒しかない）"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 4.3,
@@ -6640,6 +6701,7 @@
    "dur": 5.6,
    "what": "コーヒーを横にキーボードを打つ（音なし）"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 5.6,
@@ -6691,6 +6753,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 10.9,
@@ -6891,6 +6954,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 7.3,
@@ -6916,6 +6980,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 7.0,
@@ -6967,6 +7032,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.0,
@@ -6993,6 +7059,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.9,
@@ -7119,6 +7186,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 15.1,
@@ -7144,6 +7212,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.9,
@@ -7245,6 +7314,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 8.9,
@@ -7271,6 +7341,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 11.6,
@@ -7296,6 +7367,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 7.5,
@@ -7321,6 +7393,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 16.3,
@@ -7396,6 +7469,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 5.1,
@@ -7823,6 +7897,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 13.5,
@@ -7898,6 +7973,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 12.1,
@@ -7998,6 +8074,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.4,
@@ -8023,6 +8100,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.1,
@@ -8049,6 +8127,7 @@
    "dur": 5,
    "what": "派手な服で得意げに踊る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.0,
@@ -8074,6 +8153,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 12.2,
@@ -8300,6 +8380,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 10.9,
@@ -8400,6 +8481,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 12.0,
@@ -8475,6 +8557,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 11.2,
@@ -8651,6 +8734,7 @@
    "dur": 3.8,
    "what": "画面中を動き回る。9.6秒からは真ん中でパンチ（やる気・決意）"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 13.8,
@@ -8926,6 +9010,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.7,
@@ -9001,6 +9086,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 7.2,
@@ -9026,6 +9112,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 13.1,
@@ -9152,6 +9239,7 @@
    "dur": 4.6,
    "what": "スマホを見ていて、5秒から布団に隠れる"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.0,
@@ -9177,6 +9265,7 @@
    "dur": 3.3,
    "what": "立ってスマホを見て、さっと背中に隠す（3.3秒しかない・音なし）"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 3.3,
@@ -9427,6 +9516,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.1,
@@ -9452,6 +9542,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 8.8,
@@ -9629,6 +9720,7 @@
    "dur": 4.5,
    "what": "真顔から6.8〜9.4秒にかけてにやーっと笑う（オーケストラの曲）"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.4,
@@ -9654,6 +9746,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.2,
@@ -9730,6 +9823,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 13.8,
@@ -9905,6 +9999,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.4,
@@ -9930,6 +10025,7 @@
    "dur": 5,
    "what": "茶色の犬が楊枝をくわえて指折り数える（確かめる・計算）"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.1,
@@ -9956,6 +10052,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 15.1,
@@ -10433,6 +10530,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 7.0,
@@ -10484,6 +10582,7 @@
    "dur": 4.5,
    "what": "跳ね回り、5.6秒でバンザイ（力こぶ）。得意げ・張り切る場面に"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 15.9,
@@ -10559,6 +10658,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 8.9,
@@ -10635,6 +10735,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 13.8,
@@ -10710,6 +10811,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.5,
@@ -10810,6 +10912,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 13.7,
@@ -10860,6 +10963,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.8,
@@ -10885,6 +10989,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.6,
@@ -11361,6 +11466,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 14.4,
@@ -11436,6 +11542,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 14.8,
@@ -11461,6 +11568,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 14.8,
@@ -11486,6 +11594,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 8.7,
@@ -11511,6 +11620,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.2,
@@ -11536,6 +11646,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.7,
@@ -11561,6 +11672,7 @@
    "dur": 5,
    "what": "青い服で必死にキーボードを打つ（ゲーム・課金）"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 7.1,
@@ -11886,6 +11998,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 9.3,
@@ -11911,6 +12024,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 8.9,
@@ -11962,6 +12076,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.4,
@@ -12137,6 +12252,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 5.1,
@@ -12162,6 +12278,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 6.7,
@@ -12262,6 +12379,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 12.6,
@@ -12312,6 +12430,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 12.0,
@@ -12338,6 +12457,7 @@
    "dur": 4.6,
    "what": "札束を持って4.7〜8.8秒に大笑い"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.4,
@@ -12388,6 +12508,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.0,
@@ -12463,6 +12584,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.1,
@@ -12489,6 +12611,7 @@
    "dur": 6,
    "what": "マイクを持ってニャーニャー歌う。明るい場面に（猫は小さめ）"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 11.1,
@@ -12514,6 +12637,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 7.2,
@@ -12564,6 +12688,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.9,
@@ -12640,6 +12765,7 @@
    "dur": 5,
    "what": "立って踊る（音が大きめ）"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.1,
@@ -12665,6 +12791,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.1,
@@ -12690,6 +12817,7 @@
    "dur": 6,
    "what": "空の財布を見せて泣く。お金がない場面に"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.9,
@@ -12715,6 +12843,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.8,
@@ -12740,6 +12869,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.2,
@@ -12940,6 +13070,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.0,
@@ -13015,6 +13146,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.1,
@@ -13190,6 +13322,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 19.0,
@@ -13265,6 +13398,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.2,
@@ -13492,6 +13626,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 6.9,
@@ -13720,6 +13855,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 14.0,
@@ -13795,6 +13931,8 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ng": "右下に編集アプリの透かし（Revive）",
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 15.3,
@@ -13820,6 +13958,8 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ng": "右下に編集アプリの透かし（Revive）",
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 15.3,
@@ -13896,6 +14036,7 @@
    "dur": 5,
    "what": "麦わら帽でドリンクを飲んでくつろぐ"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 8.1,
@@ -13996,6 +14137,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.1,
@@ -14046,6 +14188,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 13.1,
@@ -14071,6 +14214,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 8.1,
@@ -14097,6 +14241,7 @@
    "dur": 4.6,
    "what": "お風呂上がりにだらっとスマホ（0〜4.5秒は静か）。5.7秒で大笑い"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.4,
@@ -14122,6 +14267,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 10.0,
@@ -14197,6 +14343,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 8.3,
@@ -14222,6 +14369,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 13.9,
@@ -14272,6 +14420,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.1,
@@ -14297,6 +14446,7 @@
    "dur": 5.6,
    "what": "金髪のサルが電話でしゃべる（0〜1.4秒・3.1〜4.2秒）"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 5.6,
@@ -14322,6 +14472,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.0,
@@ -14347,6 +14498,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 5.6,
@@ -14422,6 +14574,7 @@
    "dur": 3.3,
    "what": "4.5〜7.3秒に激しくたたく。7.5秒から緑のにじみが出るので until 7.3"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.1,
@@ -14447,6 +14600,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 5.0,
@@ -14548,6 +14702,7 @@
    "dur": 5,
    "what": "スーツでパソコンに向かい、マグをすする"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.1,
@@ -14725,6 +14880,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 9.1,
@@ -14825,6 +14981,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 15.7,
@@ -14952,6 +15109,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.0,
@@ -15202,6 +15360,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 8.9,
@@ -15227,6 +15386,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 6.0,
@@ -15278,6 +15438,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 8.1,
@@ -15303,6 +15464,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 11.4,
@@ -15403,6 +15565,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 8.3,
@@ -15428,6 +15591,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 11.8,
@@ -15478,6 +15642,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "mild",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 6.6,
@@ -15528,6 +15693,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.2,
@@ -15578,6 +15744,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 17.7,
@@ -15603,6 +15770,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 13.0,
@@ -15728,6 +15896,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 11.7,
@@ -15930,6 +16099,7 @@
    "dur": 6,
    "what": "ラテを前にしみじみ考える（左下が切れている）"
   },
+  "ai": "mild",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 12.1,
@@ -15980,6 +16150,7 @@
    "dur": 5,
    "what": "前半は遠くて小さい。5秒から近づいてしょんぼり歩く"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 13.7,
@@ -16305,6 +16476,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.8,
@@ -16581,6 +16753,7 @@
    "dur": 4.2,
    "what": "にやっとしてから3.5〜6.4秒に大口で笑う"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.9,
@@ -16631,6 +16804,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 12.6,
@@ -16656,6 +16830,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 19.6,
@@ -16906,6 +17081,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 15.9,
@@ -16981,6 +17157,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 15.8,
@@ -17281,6 +17458,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.4,
@@ -17407,6 +17585,7 @@
    "dur": 5,
    "what": "まくらで顔を覆い、ぐったり"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.5,
@@ -17507,6 +17686,7 @@
    "dur": 4.5,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 4.5,
@@ -17557,6 +17737,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 5.6,
@@ -17582,6 +17763,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 7.5,
@@ -17607,6 +17789,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.6,
@@ -17632,6 +17815,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 7.8,
@@ -17782,6 +17966,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 12.6,
@@ -17908,6 +18093,7 @@
    "dur": 5,
    "what": "ノートにペンで書く（目標・メモ）。3秒から明るく映る"
   },
+  "ai": "mild",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.3,
@@ -17934,6 +18120,7 @@
    "dur": 6.6,
    "what": "ピンクの電話でまくしたてる"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 6.6,
@@ -17959,6 +18146,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 6.2,
@@ -17984,6 +18172,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 8.1,
@@ -18009,6 +18198,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 7.1,
@@ -18034,6 +18224,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 10.5,
@@ -18059,6 +18250,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 7.3,
@@ -18084,6 +18276,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 8.4,
@@ -18109,6 +18302,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "未確認",
   "channels180": 0,
   "sec": 8.4,
@@ -18160,6 +18354,7 @@
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 12.4,
@@ -18185,6 +18380,7 @@
    "dur": 5,
    "what": "社員証を下げた子グマが横目でじっと見る"
   },
+  "ai": "strong",
   "freshness": "現役",
   "channels180": 0,
   "sec": 9.3,
