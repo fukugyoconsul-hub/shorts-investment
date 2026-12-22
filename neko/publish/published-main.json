@@ -1266,6 +1266,10 @@
       "m067"
     ],
     "uploadedAt": "2026-12-22T22:43:25.519Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "ziuHGEHCmKQ"
   }
 }

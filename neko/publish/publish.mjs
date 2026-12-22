@@ -75,7 +75,7 @@ if (!rec) {
     },
     media: { body: fs.createReadStream(video) },
   });
-  rec = { videoId: res.data.id, publishAt: slotArg, title: up.title, format: story.format ?? null, genre: story.genre ?? null,
+  rec = { videoId: res.data.id, publishAt: slotArg, title: up.title, format: story.format ?? null, genre: story.genre ?? null, ending: story.ending ?? null,
           memes: [...new Set(story.beats.flatMap((b) => b.actors.map((a) => a.file ?? a.id)))], uploadedAt: new Date().toISOString(), ...(HOLD ? { hold: true } : {}) };
   pub[SID] = rec; writeJson(PUBLISHED, pub);
   if (markEventUsed(story, slotArg)) console.log("OK: seasonal.json の used に記録");

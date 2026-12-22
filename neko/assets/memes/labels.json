@@ -5496,22 +5496,27 @@
   }
  },
  "greenscreenmemes/cat-work-work-work-meme-green-screen.mp4": {
-  "name": "Cat Work Work Work",
+  "name": "まゆ毛の濃い、熱く語る猫",
   "animal": "猫",
   "emotions": [
+   "anger",
    "smug",
    "talk"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "cat-work-work-work-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/cat-work-work-work-meme-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-10-15",
-  "note": "配布元の説明: Green Screen Meme Template of a cat with drawn-on eyebrows talking about working hard to attain extreme wealth.This viral video format overlays animated cat visuals with motivational audio of entrepreneur Iman Gadzhi detailing how endless effort will eventually earn you luxury cars, jets, and fame",
+  "note": "配布元の説明: Green Screen Meme Template of a cat with drawn-on eyebrows talking about working hard to attain extreme wealth.This viral video format overlays animated cat visuals with motivational audio of entrepreneur Iman Gadzhi detailing how endless effort will eventually earn you luxury cars, jets, and fame／2026-12-23 目で確認。太いまゆ毛の猫が強い声で語る（働いて金持ちになるという話の音声）。決意・見返してやる・意識の高い発言に。4.4秒から口を大きく開ける。右と下が切れているので右下にそろえる（025）",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 4.4,
+   "dur": 4.4,
+   "what": "口を大きく開けて力強く語る"
+  },
+  "place": {
+   "align": "right",
+   "bottom": 1920
   }
  },
  "greenscreenmemes/cat-yelling-meme-green-screen.mp4": {
@@ -6830,21 +6835,26 @@
   }
  },
  "greenscreenmemes/depressed-cat-green-screen-meme.mp4": {
-  "name": "Depressed cat",
+  "name": "うしろ姿でたそがれる茶トラ",
   "animal": "猫",
   "emotions": [
-   "sad"
+   "sad",
+   "tired"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "depressed-cat-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/depressed-cat-green-screen-meme/",
   "resolution": "1080x1920",
   "site_date": "2025-10-14",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-23 目で確認。ずっと悲しい曲。座ってうしろを向いたまま。孤独・落ちこみに。左がまっすぐ切れているので左下にそろえる（019）",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 0.2,
+   "dur": 5,
+   "what": "うしろ姿でじっとしている"
+  },
+  "place": {
+   "align": "left",
+   "bottom": 1920
   }
  },
  "greenscreenmemes/depressed-rat-green-screen-meme.mp4": {
@@ -13251,21 +13261,22 @@
   }
  },
  "greenscreenmemes/sleeping-cat-meme-green-screen.mp4": {
-  "name": "Sleeping Cat",
+  "name": "寝ていて急に目がぱっちり開く猫",
   "animal": "猫",
   "emotions": [
-   "tired"
+   "tired",
+   "shock"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "sleeping-cat-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/sleeping-cat-meme-green-screen/",
   "resolution": "1920x1080",
   "site_date": "2024-01-30",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-23 目で確認。4.6秒から顔の大写しで寝ていて、8.2秒ごろ目がぱっちり開く。眠れない・不安・思い出したに。左右とも切れているので、actor に h 1840・maxw 1150・bottom 1920・cut_max 0.4 を付けて画面いっぱいに広げる（025）",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 4.6,
+   "dur": 7.6,
+   "what": "寝ている→3.6秒後に目が開いてこちらを見る"
   }
  },
  "greenscreenmemes/sleepy-cat-meme-green-screen-2.mp4": {

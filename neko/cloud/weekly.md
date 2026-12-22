@@ -38,3 +38,4 @@
 - 2026-12-22 ユーザー「デザインがAI感満載の素材はなるべく使わない」→ 新しく集めた素材は一覧画像（label_sheets.py）で必ず見て、AIで作ったような見た目なら labels.json に `"ai": "strong"`、少し加工っぽいものは `"ai": "mild"` を書いて catalog.py を流す。探すのは実写の動物・昔からある有名なミームを優先する
 - 2026-12-22 ユーザー「もっと他にもたくさんの素材があったでしょ？全部ダウンロードしてないの？」→ 1回10本の上限はやめる。毎週 build/gsm_index.py で greenscreenmemes の動物ミームの一覧を作り直し、新しく載ったものはすべて fetch_greenscreenmemes.py → label_sheets.py → fetch_gsm_descriptions.py → autolabel_gsm.py → inspect_memes.py → catalog.py で台帳に入れる（生ファイルはリポジトリに入れない。_source.json に配布元の URL が残る）
 - ミームの使われ方のリサーチ: 伸びている動物ミームのショートで「どのセリフ・どの役に、どのミームを、どの声のタイミングで使っているか」を research/formats.md の表に足す。配布元の説明文（research/gsm_descriptions.json）の「creators overlay this video to …」も使い方の手がかりにする
+- 2026-12-23 ユーザー: オチは「どんでん返し」だけでなく「共感」も大切。孤独や見栄と戦う「人間くさい主人公」が会社員にも刺さるか試したい → performance.md の「オチの型ごと」を毎週見て、共感型とどんでん返し型のどちらが伸びたか（再生・平均視聴率・登録）を report.md に書き、本数の割合を決める（公開2日未満と、どちらかが3本未満のうちは決めない）

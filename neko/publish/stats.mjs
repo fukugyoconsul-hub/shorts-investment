@@ -9,7 +9,7 @@ const pub = readJson(PUBLISHED, {});
 const live = Object.entries(pub).filter(([, p]) => p.videoId && !p.replaced && new Date(p.publishAt).getTime() < Date.now());  // replaced＝差し替えた旧版（非公開）
 // 台本の長さ（秒）と採点（qa.note の「採点9/10」）。長さ・採点と伸び方の関係を週次リサーチで見る（2026-12-18 追加）
 const storyInfo = (sid) => { try { const s = readJson(path.join(ROOT, "stories", `${sid}.json`)); const m = /採点\s*(\d+)\s*\/\s*10/.exec(s.qa?.note ?? "");
-  return { sec: Math.round(s.beats.reduce((t, b) => t + b.dur, 0)), score: m ? Number(m[1]) : null }; } catch { return { sec: null, score: null }; } };
+  return { sec: Math.round(s.beats.reduce((t, b) => t + b.dur, 0)), score: m ? Number(m[1]) : null, ending: s.ending ?? null }; } catch { return { sec: null, score: null, ending: null }; } };
 const band = (sec) => sec == null ? "不明" : sec < 40 ? "40秒未満" : sec < 55 ? "40〜55秒" : sec <= 65 ? "55〜65秒" : "65秒超";
 const { youtube, auth } = await youtubeClient();
 const stats = new Map();
@@ -76,6 +76,9 @@ const md = [
   "",
   "## ジャンルごと",
   "| ジャンル | 本数 | 1日あたり |", "|---|---|---|", group("genre"),
+  "",
+  "## オチの型ごと（共感／どんでん返し／ループ。2026-12-23 から記録。それより前の「オチ」は区別なし）",
+  "| オチの型 | 本数 | 1日あたり |", "|---|---|---|", group("ending"),
   "",
   "## 長さごと（2026-12-18 から約60秒に変更。それまでは20〜31秒）",
   "| 長さ | 本数 | 1日あたり |", "|---|---|---|", group("band"),

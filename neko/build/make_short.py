@@ -385,7 +385,7 @@ for bi, beat in enumerate(story["beats"], 1):
         li = line_image(a["line"], a.get("line_color", "white")) if a.get("line") else None
         if li: top_limit += li.height - 30
         if y < top_limit and not a.get("overlap_ok") and not a.get("behind_bubble"):
-            cut = 0.18 if info["touch_bottom"] else 0.10  # 下にはみ出してよい割合（ショートの下は文字が重なる所）
+            cut = a.get("cut_max", 0.18 if info["touch_bottom"] else 0.10)  # 下にはみ出してよい割合（ショートの下は文字が重なる所）。左右とも切れている素材は cut_max で画面いっぱいに広げて切り口を隠す（m653。2026-12-23）
             if (top_limit + h) - H <= cut * h: y = top_limit
             else:
                 h2 = int((H - top_limit) / (1 - cut)) // 2 * 2; w = int(w * h2 / h) // 2 * 2; sc = sc * h2 / h; h = h2; y = top_limit
