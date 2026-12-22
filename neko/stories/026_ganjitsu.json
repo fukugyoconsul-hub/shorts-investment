@@ -1,0 +1,257 @@
+{
+ "id": "026_ganjitsu",
+ "layout": "simple",
+ "format": "1日の流れ",
+ "genre": "FX",
+ "ending": "オチ",
+ "event": "2027-01-01",
+ "title": [
+  "相場が休みの元日",
+  "トレーダーの1日"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/monkeys-spinning-monkeys.mp3",
+  "credit": "Music: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "tag": "1/1 8:00",
+   "bg": "shougatsu_room",
+   "dur": 4.6,
+   "actors": [
+    {
+     "id": "m154",
+     "ss": 0.6,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "あけまして\nおめでとう！"
+    }
+   ]
+  },
+  {
+   "tag": "8:05",
+   "bg": "trading_desk",
+   "dur": 4.5,
+   "actors": [
+    {
+     "id": "m050",
+     "ss": 0.3,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "さて、チャート…\n動いてない！？"
+    }
+   ]
+  },
+  {
+   "tag": "8:06",
+   "bg": "home_desk_day",
+   "dur": 4.3,
+   "actors": [
+    {
+     "id": "m363",
+     "ss": 3.2,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "元日は\nFXもお休み",
+     "pop": {
+      "text": "再開は1/4",
+      "color": "yellow"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "10:00 おせち",
+   "bg": "shougatsu_room",
+   "dur": 5.0,
+   "actors": [
+    {
+     "id": "m282",
+     "ss": 0.6,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "紅白かまぼこが\nローソク足に見える"
+    }
+   ]
+  },
+  {
+   "tag": "13:00 初詣",
+   "bg": "shrine_newyear",
+   "dur": 4.8,
+   "actors": [
+    {
+     "id": "m121",
+     "ss": 2.0,
+     "h": 1150
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "神様！\n今年は勝たせて！"
+    }
+   ]
+  },
+  {
+   "tag": "13:10 おみくじ",
+   "bg": "shrine_newyear",
+   "dur": 4.8,
+   "actors": [
+    {
+     "id": "m362",
+     "ss": 0.6,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "「相場」の欄に\n「待て」",
+     "pop": {
+      "text": "末吉",
+      "color": "yellow"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "17:30",
+   "bg": "kotatsu_night",
+   "dur": 3.9,
+   "actors": [
+    {
+     "id": "m596",
+     "ss": 2.0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "みかん5個目\nもう動けない…"
+    }
+   ]
+  },
+  {
+   "tag": "18:00",
+   "bg": "trading_desk",
+   "dur": 4.8,
+   "actors": [
+    {
+     "id": "m480",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "去年のチャートで\nエア取引",
+     "pop": {
+      "text": "+500,000円（妄想）",
+      "color": "green"
+     }
+    }
+   ]
+  },
+  {
+   "tag": "21:00",
+   "bg": "shougatsu_room",
+   "dur": 4.3,
+   "actors": [
+    {
+     "id": "m623",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "あれ…？今日\n1円も減ってない"
+    }
+   ]
+  },
+  {
+   "tag": "22:00",
+   "bg": "shougatsu_room",
+   "dur": 4.2,
+   "actors": [
+    {
+     "id": "m262",
+     "ss": 0,
+     "h": 1050
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "何もしない日が\nいちばん優秀",
+     "pop": {
+      "text": "今日の損失 0円",
+      "color": "yellow"
+     }
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "shougatsu_room",
+  "actor": {
+   "id": "m050",
+   "ss": 0.8,
+   "h": 900
+  },
+  "top": [
+   "元日のトレーダー",
+   "相場はお休み"
+  ],
+  "big": [
+   "やることが",
+   "なさすぎる"
+  ],
+  "bottom": "夜、気づいたこと…"
+ },
+ "upload": {
+  "title": "元日、相場が休みでやることがないトレーダーの1日 #猫ミーム",
+  "hook": "あけましておめでとうございます。元日はFXもお休み。おせち、初詣、こたつ…チャートのない1日を猫ミームで。",
+  "tags": [
+   "元日",
+   "正月",
+   "お正月",
+   "初詣",
+   "おみくじ",
+   "FX",
+   "トレーダー",
+   "あるある"
+  ],
+  "hashtags": [
+   "#正月",
+   "#元日",
+   "#FX"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "8/10。元日はFXが休み（再開は1/4月曜）。やることがない1日→「何もしない日がいちばん優秀」。地震・津波を思わせる場面なし。素材の切り口・音量を確認（2026-12-23）"
+ }
+}
