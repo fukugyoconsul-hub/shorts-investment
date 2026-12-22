@@ -2863,21 +2863,24 @@
   }
  },
  "greenscreenmemes/cat-asking-for-food-meme-green-screen.mp4": {
-  "name": "Cat asking for food",
+  "name": "鍋を置く猫（ごはんの催促）",
   "animal": "猫",
   "emotions": [
    "talk"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "cat-asking-for-food-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/cat-asking-for-food-meme-green-screen/",
   "resolution": "1920x1080",
   "site_date": "2024-05-22",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-22 目で確認。前足で金属の鍋を持ち上げて置く。台所の母・ごはんの場面に（021）。鍋が画面の下に出ないよう bottom 1850",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 4.6,
+   "dur": 4.8,
+   "what": "鍋を置く→持ち上げるをくり返す（どこを切っても良い）"
+  },
+  "place": {
+   "bottom": 1850
   }
  },
  "greenscreenmemes/cat-attack-whip-green-screen.mp4": {
@@ -10956,22 +10959,22 @@
   }
  },
  "greenscreenmemes/meme-green-screen-2.mp4": {
-  "name": "Confused and Smiling Dogs",
+  "name": "戸惑う黒い犬と、にっこりコーギー",
   "animal": "犬",
   "emotions": [
-   "joy",
-   "shock"
+   "shock",
+   "talk"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "meme-green-screen-2",
   "source_url": "https://greenscreenmemes.com/meme-green-screen-2/",
   "resolution": "1920x1080",
   "site_date": "2023-12-19",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-22 目で確認。左＝こちらを見て戸惑う・疑う黒い犬 region [0,0.36]、右＝にっこり笑うコーギー region [0.5,1.0]。笑顔で誘う人と、疑う自分に（021）",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 1.5,
+   "dur": 4.4,
+   "what": "1.5〜4.3秒で使い until 4.3 で止める（1.4秒まではコーギーの左、4.4〜5.0秒は黒い犬の耳がまっすぐ切れる）"
   }
  },
  "greenscreenmemes/merlin-the-duck-world-cup-2026-superstar-green-screen.mp4": {
@@ -13598,21 +13601,25 @@
   }
  },
  "greenscreenmemes/suspicious-dog-looking-meme-green-screen.mp4": {
-  "name": "Suspicious dog looking",
+  "name": "疑いの目で見る白い犬",
   "animal": "犬",
   "emotions": [
-   "misc"
+   "shock",
+   "anger"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "suspicious-dog-looking-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/suspicious-dog-looking-meme-green-screen/",
   "resolution": "3840x2160",
   "site_date": "2024-05-16",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-22 目で確認。眉をひそめて疑う・にらむ。2.3秒から右耳が画面の端で切れるので align right で画面の右端に寄せて隠す（021）",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 0.2,
+   "dur": 4.2,
+   "what": "0.2〜4.5秒。じっと疑う顔に2回寄る"
+  },
+  "place": {
+   "align": "right"
   }
  },
  "greenscreenmemes/sword-cat-takes-out-a-sword-green-screen.mp4": {
