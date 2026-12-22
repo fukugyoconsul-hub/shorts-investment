@@ -6908,11 +6908,14 @@
   "source_url": "https://greenscreenmemes.com/dog-counting-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-06-17",
-  "note": "配布元の説明: Green Screen Meme Template of a brown mixed-breed dog looking down intensely while pointing at its paw digits one by one as if counting or calculating on its fingers. This viral internet clip is widely used as a reaction video to represent someone doing math, budgeting finances, listing out argument／2026-12-22 目で確認",
+  "note": "配布元の説明: Green Screen Meme Template of a brown mixed-breed dog looking down intensely while pointing at its paw digits one by one as if counting or calculating on its fingers. This viral internet clip is widely used as a reaction video to represent someone doing math, budgeting finances, listing out argument／2026-12-22 目で確認／2026-12-23 下がまっすぐ切れているので画面の下にそろえる",
   "show": {
    "ss": 0,
    "dur": 5.8,
    "what": "前足で指折り数える・計算する（音なし）"
+  },
+  "place": {
+   "bottom": 1920
   }
  },
  "greenscreenmemes/dog-creepin-green-screen.mp4": {
@@ -10506,21 +10509,24 @@
   }
  },
  "greenscreenmemes/little-dog-sad-green-screen-meme.mp4": {
-  "name": "Little dog sad",
+  "name": "しょんぼりする白茶の小さい犬",
   "animal": "犬",
   "emotions": [
    "sad"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "little-dog-sad-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/little-dog-sad-green-screen-meme/",
   "resolution": "2160x3840",
   "site_date": "2025-11-06",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-23 目で確認。3.3秒から体の下が画面の下で切れる向き。4.6〜9秒はしょんぼり・気まずそうな顔が続く。後悔・言い訳に",
   "show": {
-   "ss": 0,
-   "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "ss": 4.6,
+   "dur": 4.4,
+   "what": "3.3秒から体の下が画面の下で切れる向き。4.6〜9秒はしょんぼり・気まずそうな顔が続く。後悔・言い訳に"
+  },
+  "place": {
+   "bottom": 1920
   }
  },
  "greenscreenmemes/little-monkey-driving-green-screen-meme.mp4": {
@@ -11772,7 +11778,7 @@
   "source_url": "https://greenscreenmemes.com/mr-fresh-cat-side-eye-green-screen/",
   "resolution": "1920x1080",
   "site_date": "2024-01-23",
-  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認／2026-12-23 頭の上がまっすぐ切れて平らに見える（024 で見つけた）。悲しい場面は m522・m633 を先に選ぶ",
   "show": {
    "ss": 0,
    "dur": 6,
@@ -14675,11 +14681,14 @@
   "source_url": "https://greenscreenmemes.com/yapapa-cat-meme-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2025-11-13",
-  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-22 目で確認／2026-12-23 下がまっすぐ切れているので画面の下にそろえる",
   "show": {
    "ss": 1.0,
    "dur": 6.2,
    "what": "0.4秒は静かに横目。1.2秒から目を細めて大口で「ヤパパ！」と何度も叫ぶ（6.8秒まで）。不満・嘆きを叫ぶ場面に（ユーザーのお気に入り）"
+  },
+  "place": {
+   "bottom": 1920
   }
  },
  "tiktok/screaming-bird-greenscreenmemes.mp4": {
