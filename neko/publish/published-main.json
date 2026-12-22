@@ -1044,5 +1044,28 @@
     "repo": true,
     "sheet": true,
     "sheetStatus": "公開予約"
+  },
+  "024_shigoto_osame": {
+    "videoId": "NVB7qzc4nf0",
+    "publishAt": "2026-12-28T03:00:00.000Z",
+    "title": "仕事納めの日、「今年中にやる」が全部残ってる会社員 #猫ミーム",
+    "format": "段階・時系列",
+    "genre": "会社員の日常",
+    "memes": [
+      "m727",
+      "m345",
+      "m032",
+      "m583",
+      "m478",
+      "m655",
+      "m725",
+      "m679",
+      "m726",
+      "m162",
+      "m659",
+      "m043"
+    ],
+    "uploadedAt": "2026-12-22T17:10:28.776Z",
+    "thumb": true
   }
 }
