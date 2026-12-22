@@ -15,10 +15,16 @@
   "emotions": [
    "smug"
   ],
-  "note": "キャラのコスプレ",
+  "note": "キャラのコスプレ／2026-12-23 目で確認。5〜10秒に腕を組む。最強気取り・調子に乗る場面に",
   "meme": "generic-m02",
   "resolution": "1280x720",
-  "source_url": "https://www.memesstyle.com/cat-meme-list"
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "auto": false,
+  "show": {
+   "ss": 4.6,
+   "dur": 5.0,
+   "what": "5〜10秒に腕を組む。最強気取り・調子に乗る場面に"
+  }
  },
  "memesstyle/Angry cat green screen 猫ミーム素材 .mp4": {
   "name": "怒る猫",
@@ -360,7 +366,7 @@
    "smug",
    "joy"
   ],
-  "note": "曲入りの可能性／新しい型で大きく置くと体の切れ端が残って形がくずれる。使わない（2026-12-18）",
+  "note": "曲入りの可能性／新しい型で大きく置くと体の切れ端が残って形がくずれる。使わない（2026-12-18）／2026-12-23 頭の上と左の端がまっすぐ切れている。使うときは左に寄せ、頭の切れ目に注意",
   "meme": "dj-cat",
   "q": "dj cat meme",
   "must": [
@@ -7128,21 +7134,21 @@
   }
  },
  "greenscreenmemes/dog-drinking-water-meme.mp4": {
-  "name": "Dog drinking water meme",
+  "name": "バケツの水を飲む犬",
   "animal": "犬",
   "emotions": [
    "misc"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "dog-drinking-water-meme",
   "source_url": "https://greenscreenmemes.com/dog-drinking-water-meme/",
   "resolution": "1920x1080",
   "site_date": "2024-05-25",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-23 目で確認。ずっと水を飲む。「水でいいです」など節約に",
   "show": {
-   "ss": 0,
+   "ss": 1.0,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "ずっと水を飲む。「水でいいです」など節約に"
   }
  },
  "greenscreenmemes/dog-eating-chips-and-shows-middle-finger-meme-green-screen.mp4": {
@@ -7600,21 +7606,21 @@
   }
  },
  "greenscreenmemes/dog-slow-clap-green-screen.mp4": {
-  "name": "Dog slow clap",
+  "name": "拍手して敬礼するチワワ",
   "animal": "犬",
   "emotions": [
    "joy"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "dog-slow-clap-green-screen",
   "source_url": "https://greenscreenmemes.com/dog-slow-clap-green-screen/",
   "resolution": "720x1280",
   "site_date": "2026-09-16",
-  "note": "配布元の説明: Green Screen Meme Template of a white chihuahua standing upright on its hind legs while slowly, sarcastically clapping. Originating from viral TikTok and social media videos featuring trained dogs, this clip is frequently used to mock underwhelming efforts, sarcastic praise, or unimpressive accompli",
+  "note": "2026-12-23 目で確認。0.5〜2.0秒に拍手、2.6秒から敬礼（3.5秒まで）。「何でもやります！」「承知しました！」に",
   "show": {
    "ss": 0,
-   "dur": 3.6,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 3.5,
+   "what": "0.5〜2.0秒に拍手、2.6秒から敬礼（3.5秒まで）。「何でもやります！」「承知しました！」に"
   }
  },
  "greenscreenmemes/dog-smiles-evilly-green-screen.mp4": {
@@ -8839,7 +8845,7 @@
   "source_url": "https://greenscreenmemes.com/gorilla-thinking-green-screen-2/",
   "resolution": "720x1300",
   "site_date": "2025-07-22",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "配布元の説明なし（題名から仮に分類）／2026-12-23 素材の途中から右の端がまっすぐ切れ、体に横線が入る。7.5〜12秒以外は使わない",
   "show": {
    "ss": 0,
    "dur": 5.0,
@@ -12807,21 +12813,25 @@
   }
  },
  "greenscreenmemes/sad-dog-green-screen.mp4": {
-  "name": "Sad dog",
+  "name": "うつろな目の黒い子犬",
   "animal": "犬",
   "emotions": [
-   "sad"
+   "sad",
+   "tired"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "sad-dog-green-screen",
   "source_url": "https://greenscreenmemes.com/sad-dog-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2023-11-23",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-23 目で確認。悲しい曲がずっと続く。後悔・反省に。右端が切れているので右に寄せる",
   "show": {
-   "ss": 0,
+   "ss": 0.4,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "悲しい曲がずっと続く。後悔・反省に。右端が切れているので右に寄せる"
+  },
+  "place": {
+   "align": "right"
   }
  },
  "greenscreenmemes/sad-dog-thinking-green-screen-meme.mp4": {
@@ -14278,21 +14288,25 @@
   }
  },
  "greenscreenmemes/unimpressed-dog-green-screen-meme.mp4": {
-  "name": "Unimpressed dog",
+  "name": "不満そうにじっと見つめる茶色いラブラドール",
   "animal": "犬",
   "emotions": [
-   "misc"
+   "anger",
+   "sad"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "unimpressed-dog-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/unimpressed-dog-green-screen-meme/",
   "resolution": "1080x1920",
   "site_date": "2025-09-13",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-23 目で確認。1.6〜6秒で近づいてにらむように見つめる。考えこむ・納得いかないに。3.0秒前後がいちばん大きい。下がまっすぐ切れているので画面の下にそろえる",
   "show": {
-   "ss": 0,
+   "ss": 1.6,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "1.6〜6秒で近づいてにらむように見つめる。考えこむ・納得いかないに。3.0秒前後がいちばん大きい"
+  },
+  "place": {
+   "bottom": 1920
   }
  },
  "greenscreenmemes/upset-cat-meme-green-screen.mp4": {
@@ -14735,17 +14749,14 @@
    "shock",
    "tired"
   ],
-  "note": "2026-12-23 ユーザーが送った素材。上下の帯は切り落とし済み。ぼう然とした顔のまま体だけ踊らされている。「あれ？もう夕方だ」「言われるがまま」「頭がまっしろ」に。元の音は大人向けネタの声の可能性があるので、初めから消音（place の mute）",
+  "note": "2026-12-23 ユーザーが送った素材。上下の帯は切り落とし済み。ぼう然とした顔のまま体だけ踊らされている。「あれ？もう夕方だ」「言われるがまま」「頭がまっしろ」に。元の音のまま使ってよい（2026-12-23 ユーザー「そのまま使ってOK」）",
   "meme": "chinese-cat-dance",
   "resolution": "1080x900",
   "source_url": "https://www.youtube.com/shorts/iMCNDDhA5dY",
   "show": {
    "ss": 0.3,
    "dur": 5.0,
-   "what": "どこを切っても同じ動き。無表情で揺れる"
-  },
-  "place": {
-   "mute": true
+   "what": "どこを切っても同じ動き。無表情で揺れる。声と曲がずっと続く"
   }
  },
  "youtube/goat-and-huh-cat-hd.mp4": {

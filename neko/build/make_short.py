@@ -60,6 +60,12 @@ for _b in story.get("beats", []):
         if _pv: sys.exit(f"止めました: 差し替えの曲 {_a['sound']} は直前7本の {'・'.join(_pv)} で使っています（たまに使うネタ）。元の音で使う")
 for _n, _b in enumerate(story.get("beats", []), 1):
     if _b.get("actors") and float(_b.get("dur", 0)) < 3.0: print(f"注意: 場面{_n} が {_b.get('dur')}秒と短い（ミームを細切れにしない。見せ場をフルで、目安3秒以上）")
+# 尺は40秒〜1分くらい（2026-12-23 ユーザー「40秒～1分程度の間で作成することを心掛けてほしい」）
+_len = sum(float(_b.get("dur", 0)) for _b in story.get("beats", []))
+if "--any-length" not in sys.argv:
+    if _len < 40: sys.exit(f"止めました: 全体が {_len:.1f}秒です。40秒〜1分くらいにする（場面を足す。1場面を引きのばすだけにしない）")
+    if _len > 65: sys.exit(f"止めました: 全体が {_len:.1f}秒です。40秒〜1分くらいにする（要らない場面を外す）")
+if _len > 60: print(f"注意: 全体が {_len:.1f}秒。1分くらいまでに収める")
 SID = story["id"]; WORK = ROOT / "build" / SID; WORK.mkdir(parents=True, exist_ok=True); (ROOT / "renders").mkdir(exist_ok=True)
 MAXB = story.get("max_balance", 1)
 METER = story.get("meter_label", "残高"); UNIT = story.get("unit", "円")
@@ -165,7 +171,9 @@ def analyze(file, ss, dur, region=None):
     x0, x1 = max(cols[0] - m, 0), min(cols[-1] + m, w - 1); y0, y1 = max(rows[0] - m, 0), min(rows[-1] + m, h - 1)
     if region:  # 余白（m）で region の外まで切り出さない（会話する猫 m705 で、隣の猫の切り口の線が細い筋で映った。2026-12-22）
         x0, x1 = max(x0, int(region[0] * w)), min(x1, int(region[1] * w) - 1)
-    return {"key": "0x%02X%02X%02X" % tuple(key), "box": [int(x0), int(y0), int(x1 - x0 + 1) // 2 * 2, int(y1 - y0 + 1) // 2 * 2], "src_wh": [w, h], "touch_bottom": bool(y1 >= h - 12), "clip": clip}
+    return {"key": "0x%02X%02X%02X" % tuple(key), "box": [int(x0), int(y0), int(x1 - x0 + 1) // 2 * 2, int(y1 - y0 + 1) // 2 * 2], "src_wh": [w, h], "touch_bottom": bool(y1 >= h - 12), "clip": clip,
+            # 体が下でまっすぐ切れている素材: 切り口の下に残る緑の余白（素材のpx）。この分だけ画面の外へ下げて、切り口と白いふちを見せない（2026-12-23）
+            "gap": int(y1 - rows[-1]), "cut": bool(rows[-1] >= h - 16 and fg[max(rows[-1] - 6, 0):rows[-1] + 1].any(axis=0).sum() > w * 0.25)}
 
 # ---------- 画像（見出し・背景・文字） ----------
 def rounded(d, box, r, fill, outline=None, width=0): d.rounded_rectangle(box, r, fill=fill, outline=outline, width=width)
@@ -368,6 +376,7 @@ for bi, beat in enumerate(story["beats"], 1):
         sc = min(a.get("h", 1000) / bh, maxw / bw)
         w, h = int(bw * sc) // 2 * 2, int(bh * sc) // 2 * 2
         cx = a.get("cx", W // 2); bottom = a.get("bottom", H if info["touch_bottom"] else (H - 150 if LAYOUT == "simple" else H - 60))
+        if bottom >= H and (info["cut"] or a.get("bottom", 0) >= H): bottom = H + int(info["gap"] * sc) + 14
         y = bottom - h
         top_limit = max(ui_image(beat, ph, [])[1] for ph in beat["phases"] if ph["t"] < dur) + 14
         if LAYOUT == "simple" and beat.get("stamp"):  # 大きな文字（stamp）はセリフのすぐ下。ミームはその下から（顔に文字をかぶせない）
