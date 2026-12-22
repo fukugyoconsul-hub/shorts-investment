@@ -334,32 +334,6 @@
     "slot": "2026-12-23T03:00:00.000Z",
     "deletedAt": "2026-12-21T22:07:43.980Z"
   },
-  "016_waribkan": {
-    "videoId": "rhq9klFuW2k",
-    "publishAt": "2026-12-23T03:00:00.000Z",
-    "title": "デート代の割り勘、半年後に差額を見たら… #猫ミーム",
-    "format": "段階・時系列",
-    "genre": "男女・年齢別",
-    "memes": [
-      "m727",
-      "m074",
-      "m725",
-      "m362",
-      "m262",
-      "m505",
-      "m445",
-      "m497",
-      "m679",
-      "m417",
-      "m583"
-    ],
-    "uploadedAt": "2026-12-21T18:03:31.446Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true,
-    "sheetStatus": "公開予約",
-    "swapOf": "-QskFvfBx20"
-  },
   "019_xmas_bocchi@nvdp680Ym48": {
     "videoId": "nvdp680Ym48",
     "publishAt": "2026-12-24T03:00:00.000Z",
@@ -657,5 +631,34 @@
     "sheet": true,
     "sheetStatus": "公開予約",
     "swapOf": "z4dPhOYZ54U"
+  },
+  "016_waribkan@rhq9klFuW2k": {
+    "videoId": "rhq9klFuW2k",
+    "publishAt": "2026-12-23T03:00:00.000Z",
+    "title": "デート代の割り勘、半年後に差額を見たら… #猫ミーム",
+    "format": "段階・時系列",
+    "genre": "男女・年齢別",
+    "memes": [
+      "m727",
+      "m074",
+      "m725",
+      "m362",
+      "m262",
+      "m505",
+      "m445",
+      "m497",
+      "m679",
+      "m417",
+      "m583"
+    ],
+    "uploadedAt": "2026-12-21T18:03:31.446Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "-QskFvfBx20",
+    "replaced": true,
+    "replacedAt": "2026-12-22T12:07:56.388Z",
+    "slot": "2026-12-23T03:00:00.000Z"
   }
 }
