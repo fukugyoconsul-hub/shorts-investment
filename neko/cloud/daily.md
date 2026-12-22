@@ -14,7 +14,7 @@
 2. 在庫を見る: node publish/slots.mjs --target ${NEKO_TARGET:-6} を実行（Bash で環境変数 NEKO_TARGET をそのまま使う）。1行目の JSON の need が今回作る本数、slots が使う投稿枠（ISO）。「途中で止まった投稿あり」と出たら、先にその台本で node publish/publish.mjs stories/<id>.json を実行して残りを終わらせる。need が 0 なら手順6へ
    在庫は「最低6本以上」で上限はない（2026-12-23 ユーザー）。need は、6本に足りない分と、直近6日間の空いた枠の多いほう。NEKO_TARGET が増えていれば、その分も作ってよい
 3. 1本ずつ作る（slots の古い順。1回の実行で最大3本）:
-   a. 話を選ぶ: まず research/seasonal.json を見て、今回使う枠の日付（日本時間）と同じ date で used が null の季節ネタがあれば、それを作ってその枠に入れる（行事の雰囲気が出る背景・セリフ・サムネイルにする。合う背景が無ければ run_log に「欲しい背景」と書き、いちばん近い背景で作る。作ったら used に台本のidを書く）。季節ネタが無い枠は、research/remake_queue.json の todo が残っていれば、その先頭から作る（元の台本 stories/<元のid>.json を読み、話の筋は活かして今のルールで書き直す。新しい番号のidで作り、投稿まで終わったら todo から外して done に {元のid: 新しいid} を足す）。todo が空なら topic_bank.json の used が null のものから。直前2本（published-main.json の新しい順）とジャンルも型も同じにならないものを選ぶ。performance.md で伸びている型・ジャンルを少し多めにする（公開2日未満の数字では判断しない）
+   a. 話を選ぶ: まず research/seasonal.json を見て、今回使う枠の日付（日本時間）と同じ date で used が null の季節ネタがあれば、それを作ってその枠に入れる（slots.mjs が枠ごとに「行事・ネットの日・触れない日」を表示する。くわしくは下の「行事の日」。行事の雰囲気が出る背景・セリフ・サムネイルにする。合う背景が無ければ run_log に「欲しい背景」と書き、いちばん近い背景で作る。used は投稿時に publish.mjs が書く）。季節ネタが無い枠は、research/remake_queue.json の todo が残っていれば、その先頭から作る（元の台本 stories/<元のid>.json を読み、話の筋は活かして今のルールで書き直す。新しい番号のidで作り、投稿まで終わったら todo から外して done に {元のid: 新しいid} を足す）。todo が空なら topic_bank.json の used が null のものから。直前2本（published-main.json の新しい順）とジャンルも型も同じにならないものを選ぶ。performance.md で伸びている型・ジャンルを少し多めにする（公開2日未満の数字では判断しない）
    b. ミームを選ぶ: assets/memes/catalog.json の freshness が「現役」を主役に（下火は脇役・一瞬、未確認は背景の脇役だけ、少ないは使わない）。候補は python -X utf8 build/meme_timeline.py build/_memes/tl.jpg <id> <id> ...（表情が分かる大きさの10コマ＋音量。2026-12-22〜）か build/meme_sheet.py で中身と音を見てから ss・dur・until を決める（暗い素材を暗い背景に置かない・まっすぐな切り口は bottom 1920／align で画面の端に隠す。STORY_GUIDE.md の 2026-12-22 の項）（基本は catalog.json の show＝見せ場の ss・dur。見せ場の途中で場面を切らない）（build/_memes/sheet.jpg を Read。黒いコマ・素材の外側の白い余白・不自然な切り口があるものは避ける）。直前2本の主役（最初と最後の場面）と同じミームにしない。ユーザーのお気に入り（assets/memes/favorites.json: ヤパパ猫 m726・会話する2匹の猫 m705/m040 など。2026-12-22「このミーム好きなんだよね。頻度高めで」）は頻度高めに使う: 毎回、気持ちが合う場面があれば1つ入れる（ヤパパ猫＝不満・嘆きを叫ぶ場面、会話する猫＝上司と部下・同僚・友達の会話で、強気＝左のオレンジ・弱気＝右のキジトラ）。お気に入りは直前7本のうち4本まで使える（make_short.py が数える）。合わない場面に無理に入れない
    c. 台本を書く: stories/<次の番号3桁>_<英小文字の短い名前>.json（番号は stories/ と published-main.json のいちばん大きい番号の次）。STORY_GUIDE.md の画面の型・長さ（40〜60秒、場面8〜12個。1場面はミームの見せ場＝catalog.json の show の ss・dur で、主役は4〜6秒）・ストーリーの作り方（山と谷・具体的なあるある・ループかオチ）・終わり方（ループかオチ）・文字数・禁止事項を守る。二択・クイズ・問題・心理実験の型は、黒帯に題名でなく問題文（場面の band）を出し、種明かしと最後まで残す。bgm は assets/bgm/INDEX.md から話に合う曲を選び beats は "auto"。upload（title・hook・tags・hashtags）も書く。qa.ok は false。書いたら STORY_GUIDE.md の「台本の採点」で10項目を採点し、8点未満なら書き直す（点は qa.note に書く）
    d. 書き出す: python -X utf8 build/make_short.py stories/<id>.json --snap → python -X utf8 build/make_thumb.py stories/<id>.json（make_short は約60秒の動画で1本4分ほどかかる。Bash の timeout を 600000 にして、終わるまで待つ）
@@ -46,6 +46,17 @@
 - AIで作ったような見た目の素材（つるつるの毛並みで小道具や服を持つ・3Dアニメ調など）は使わない（ユーザー「デザインがAI感満載の素材はなるべく使わない方向性で」）。labels.json の ai: strong は make_short.py が止める。印のない素材でも、見てAIっぽければ使わずに `"ai": "strong"` を書いて catalog.py を流す。allow_ai は使わない
 - seasonal.json に plot があれば、その流れを土台に台本を書く
 - 仮ラベル（auto）の素材を使うときは、meme_sheet.py で中身を見て labels.json の show・note を直し、auto を外してから catalog.py を流す
+
+## 行事の日・ネットで話題の日（2026-12-23 ユーザーの指示）
+ユーザー「世間的に有名なイベントごとのタイミングについては、それにちなんだ動画シナリオにしてほしい。クリスマスの動画みたいに若干盛り込むくらいでもOK」「8/10（野獣の日）など、ネットで話題になった日についても、それにちなんでネタ要素を入れた動画とかに」「3.11のような災害についてのセンシティブな話題は避けて」
+- 予定表は research/seasonal.json（how に使い方、avoid に触れない日）。slots.mjs の「枠」の行を必ず読む
+- 【必ず】の日: その日にちなんだ話を作り、台本に `"event": "2027-02-14"` のように日付を書く。書かないと publish.mjs が止める
+- 【できれば】の日: 小物・背景・ひと言に少し入れるだけでよい（合わなければ普通の話でもよい）
+- 【触れない日】: その日の出来事に触れない。お祝い・語呂合わせ・叫び・爆発・揺れ・水・炎のない、静かで心が温まる話にして `"calm": true` を書く
+- 予定表の note（注意）を守る。ネットの日は、元ネタを知らない人が見ても面白い話にし、知っている人だけが気づく小ネタを1〜2個入れる。キャラクター・商品・実在の人の名前や姿、性的なネタ、だれかをばかにするネタは使わない
+- イベントの日の枠が普通の動画で埋まっていたら、`NEKO_CHANNEL=main node publish/reschedule.mjs <id> <空いている枠のISO>` で別の日に回してから作る
+- 公開の直前に大きな災害・事件が起きていたら、その話を思わせる動画は入れない（予約済みなら reschedule.mjs で後ろに回し、run_log と返答に書く）
+- 行事の背景: kotatsu_night・temple_night・shougatsu_room・shrine_newyear・setsubun_room・valentine_shop・hina_room・sakura_street・koinobori_sky・highway_jam・tanabata_night・matsuri_night・beach_summer・mountain_top・grandma_house・tsukimi_night・halloween_street・yakiniku_table・xmas_street・xmas_room（assets/bg/INDEX.md）
 
 ## 2026-12-23 追加（ユーザーの指示）
 - 投稿したショートは、すべて再生リスト「shorts動画」に入れる。publish.mjs が自動で入れ、この実行の前に playlist.mjs が抜けを埋めている。自分で再生リストを操作しない。「再生リストへの追加に失敗」と出たら node publish/playlist.mjs を1回だけやり直し、それでも失敗なら報告に書く

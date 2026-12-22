@@ -1,0 +1,200 @@
+[
+ {
+  "out": "assets/bg/kotatsu_night.png",
+  "prompt": "photo of cozy japanese living room at night on new years eve, low kotatsu table with a thick quilt, a bowl of mandarin oranges and a bowl of soba noodles on the table, warm ceiling light, dark window outside, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 310,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/shougatsu_room.png",
+  "prompt": "photo of bright japanese tatami room on new years morning, kagami mochi stacked white rice cakes with an orange on top on a wooden stand, pine and bamboo kadomatsu decoration, shoji screens, soft morning sunlight, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 311,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/shrine_newyear.png",
+  "prompt": "photo of japanese shinto shrine approach on new years day morning, big red torii gate, stone path, rows of white paper lanterns, wooden offering box, clear winter sky, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 312,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/temple_night.png",
+  "prompt": "photo of japanese buddhist temple at midnight in winter, large bronze bell in a wooden bell tower, light snow, warm lantern light, dark blue sky, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 313,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/setsubun_room.png",
+  "prompt": "photo of japanese home entrance hall in winter evening, square wooden masu box filled with roasted soybeans on the floor, scattered beans on the wooden floor, warm light, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 314,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/valentine_shop.png",
+  "prompt": "photo of department store chocolate counter for valentines day, glass showcase with rows of gift chocolate boxes, red and pink heart decorations and ribbons, bright light, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 315,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/hina_room.png",
+  "prompt": "photo of japanese tatami room in spring, tiered display stand covered with bright red cloth, small golden folding screen, pink peach blossom branches, paper lanterns, soft light, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 316,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/sakura_street.png",
+  "prompt": "photo of japanese riverside street in full bloom cherry blossom season, pink petals falling, blue sky, spring sunlight, wooden bench, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 317,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/koinobori_sky.png",
+  "prompt": "photo of colorful japanese carp streamers koinobori flying on a pole in a wide green park, bright blue sky, early summer sunlight, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 318,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/highway_jam.png",
+  "prompt": "photo of view of a japanese highway completely jammed with cars in several lanes under a blue sky, brake lights, green mountains in the distance, holiday traffic, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 319,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/tanabata_night.png",
+  "prompt": "photo of bamboo branches decorated with many colorful paper strips for tanabata, night sky with the milky way, wooden japanese veranda, warm lantern, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 320,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/matsuri_night.png",
+  "prompt": "photo of japanese summer festival street at night, rows of food stalls with striped roofs, many glowing red paper lanterns, warm light, wet pavement, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 321,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/beach_summer.png",
+  "prompt": "photo of wide white sand beach in japan in midsummer, calm turquoise sea, big white cumulonimbus clouds, blue sky, striped beach parasol, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 322,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/mountain_top.png",
+  "prompt": "photo of rocky mountain summit in japan with a wooden signpost without writing, sea of clouds below, sunrise light, wide blue sky, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 323,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/grandma_house.png",
+  "prompt": "photo of old japanese countryside house in summer, wooden engawa veranda, sliced watermelon on a plate, wind chime, green rice fields and mountains, bright sunlight, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 324,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/tsukimi_night.png",
+  "prompt": "photo of japanese wooden veranda at night with a huge full moon in the sky, white dango rice dumplings stacked on a wooden stand, silver grass in a vase, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 325,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/halloween_street.png",
+  "prompt": "photo of city street at night on halloween, many carved glowing jack o lantern pumpkins, orange and purple string lights, light fog, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 326,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ },
+ {
+  "out": "assets/bg/yakiniku_table.png",
+  "prompt": "photo of japanese yakiniku barbecue restaurant table, charcoal grill in the center with sizzling beef slices, plates of raw marbled beef, warm light, smoke, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 327,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+ }
+]

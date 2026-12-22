@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/hina_room.png",
+  "prompt": "photo of japanese tatami room in spring, tiered display stand covered with bright red cloth, small golden folding screen, pink peach blossom branches, paper lanterns, soft light, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 316,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+}

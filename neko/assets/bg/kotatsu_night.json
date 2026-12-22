@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/kotatsu_night.png",
+  "prompt": "photo of cozy japanese living room at night on new years eve, low kotatsu table with a thick quilt, a bowl of mandarin oranges and a bowl of soba noodles on the table, warm ceiling light, dark window outside, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 310,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+}

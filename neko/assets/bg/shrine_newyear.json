@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/shrine_newyear.png",
+  "prompt": "photo of japanese shinto shrine approach on new years day morning, big red torii gate, stone path, rows of white paper lanterns, wooden offering box, clear winter sky, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 312,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+}

@@ -1,82 +1,69 @@
-// 予約済み（非公開＋公開予約）の動画の公開日時を付け替える。YouTube・管理シートE列・used-topics.json・published.json をそろえて直す
-// 使い方: node publish/reschedule.mjs <videoId>=<ISO> [<videoId>=<ISO> ...] [--dry]
+// 公開予約中の動画の公開日を変える（上げ直さない）。YouTube・投稿記録・在庫・投稿動画一覧シートをそろえる
+// 使い方: NEKO_CHANNEL=main node publish/reschedule.mjs <台本のid> <新しい枠のISO。例 2026-12-30T03:00:00.000Z> [--dry]
+// 2026-12-23 ユーザー「すでに大晦日や正月分の動画がある場合は、それは通常日のストックに回してもOK」
 import path from "node:path";
-import { youtubeClient, sheetsClient, usedTopics, git, jstLabel, readJson, writeJson, REPO, PUBLISHED, SPREADSHEET_ID, SHEET_NAME } from "./common.mjs";
+import { spawnSync } from "node:child_process";
+import { ROOT, REPO, PUBLISHED, TOPICS, TARGET, MAIN_SHEET_ID, MAIN_SHEET_GID, readJson, writeJson, youtubeClient, mainSheetsClient, usedTopics, git, jstLabel } from "./common.mjs";
+import { eventProblem } from "./events.mjs";
 
+const [SID, slotRaw] = process.argv.slice(2);
 const dry = process.argv.includes("--dry");
-const pairs = process.argv.slice(2).filter((a) => a.includes("=")).map((a) => {
-  const [id, iso] = a.split("=");
-  return { id, at: new Date(iso).toISOString() };
-});
-if (!pairs.length) throw new Error("videoId=ISO を1つ以上指定してください");
-for (const p of pairs) {
-  if (new Date(p.at).getTime() < Date.now() + 30 * 60e3) throw new Error(`${p.id}: 新しい日時 ${jstLabel(p.at)} が近すぎます（30分以上先に）`);
-}
+const fail = (m) => { console.error("止めました: " + m); process.exit(1); };
+if (TARGET !== "main") fail("NEKO_CHANNEL=main で動かす");
+const slot = new Date(slotRaw ?? "").toISOString();
+const topics = usedTopics();
+const pub = readJson(PUBLISHED, {});
+const rec = pub[SID];
+if (!rec) fail(`${SID} は投稿記録がありません`);
+if (Math.min(new Date(slot), new Date(rec.publishAt)) < Date.now() + 30 * 60e3) fail("公開済みか、公開まで30分を切っています");
+const clash = Object.entries(pub).find(([k, p]) => k !== SID && !p.replaced && !p.deletedAt && new Date(p.publishAt).getTime() === new Date(slot).getTime());
+if (clash) fail(`${jstLabel(slot)} は ${clash[0]} が入っています`);
+const story = readJson(path.join(ROOT, "stories", `${SID}.json`));
+const why = eventProblem(story, slot); if (why) fail(why);
 
 const { youtube } = await youtubeClient();
-const res = await youtube.videos.list({ part: ["status", "snippet"], id: pairs.map((p) => p.id) });
-const byId = new Map(res.data.items.map((v) => [v.id, v]));
-for (const p of pairs) {
-  const v = byId.get(p.id);
-  if (!v) throw new Error(`${p.id}: 動画が見つかりません`);
-  if (v.status.privacyStatus !== "private" || !v.status.publishAt) throw new Error(`${p.id}: 公開予約中ではありません（${v.status.privacyStatus}）。公開済みは付け替えできません`);
-  console.log(`${p.id} ${jstLabel(v.status.publishAt)} → ${jstLabel(p.at)}  ${v.snippet.title}`);
-}
+const get = async () => (await youtube.videos.list({ part: ["status"], id: [rec.videoId] })).data.items?.[0]?.status;
+const st = await get();
+if (st?.privacyStatus !== "private" || !st.publishAt) fail(`${rec.videoId} は公開予約中ではありません`);
+console.log(`${SID} ${rec.videoId}: ${jstLabel(st.publishAt)} → ${jstLabel(slot)}`);
 if (dry) process.exit(0);
 
-// 1) YouTube
-for (const p of pairs) {
-  const s = byId.get(p.id).status;
-  const status = { privacyStatus: "private", publishAt: p.at };
-  for (const k of ["embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids", "containsSyntheticMedia"]) if (s[k] !== undefined) status[k] = s[k];
-  await youtube.videos.update({ part: ["status"], requestBody: { id: p.id, status } });
-}
-// 直後の読み直しは古い値が返ることがあるので、少し待って3回まで確かめる
+const status = { privacyStatus: "private", publishAt: slot };
+for (const k of ["embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids", "containsSyntheticMedia"]) if (st[k] !== undefined) status[k] = st[k];
+await youtube.videos.update({ part: ["status"], requestBody: { id: rec.videoId, status } });
 for (let k = 0; ; k++) {
   await new Promise((r) => setTimeout(r, 3000));
-  const check = await youtube.videos.list({ part: ["status"], id: pairs.map((p) => p.id) });
-  const bad = check.data.items.filter((v) => new Date(v.status.publishAt).toISOString() !== pairs.find((p) => p.id === v.id).at);
-  if (!bad.length) break;
-  if (k === 2) throw new Error(`YouTube の予約日時が変わっていません: ${bad.map((v) => `${v.id}=${v.status.publishAt}`).join(", ")}`);
+  const s = await get();
+  if (s.privacyStatus === "private" && s.publishAt && new Date(s.publishAt).getTime() === new Date(slot).getTime()) break;
+  if (k === 4) fail(`日時が変わりません（publishAt=${s.publishAt}）`);
 }
-console.log("YouTube: 付け替え完了");
+console.log("OK: YouTube の公開日時");
 
-// 2) 管理シート E列（クラウドの公開確認がこの日時を見る）
-const sheets = sheetsClient();
-const rows = (await sheets.spreadsheets.values.get({ spreadsheetId: SPREADSHEET_ID, range: `${SHEET_NAME}!A2:K` })).data.values ?? [];
-for (const p of pairs) {
-  const i = rows.findIndex((r) => (r[8] ?? "").includes(p.id));
-  if (i < 0) { console.log(`シート: ${p.id} の行がありません（飛ばします）`); continue; }
-  await sheets.spreadsheets.values.update({
-    spreadsheetId: SPREADSHEET_ID, range: `${SHEET_NAME}!E${i + 2}`, valueInputOption: "USER_ENTERED",
-    requestBody: { values: [[jstLabel(p.at)]] },
-  });
-}
-console.log("シート: E列を更新");
+rec.publishAt = slot; writeJson(PUBLISHED, pub);
+for (const t of topics) if (t.videoId === rec.videoId) t.publishedAt = slot;
+writeJson(TOPICS, topics);
 
-// 3) used-topics.json（クラウドの在庫の正本）
-const topics = usedTopics();
-let n = 0;
-for (const p of pairs) {
-  const t = topics.find((x) => x.videoId === p.id);
-  if (t) { t.publishedAt = p.at; n++; }
+// シート: B列（投稿日）を直し、新しい順の並びになる位置へ行ごと動かす
+const sheets = mainSheetsClient();
+const tab = (await sheets.spreadsheets.get({ spreadsheetId: MAIN_SHEET_ID, fields: "sheets.properties(sheetId,title)" })).data.sheets.find((s) => s.properties.sheetId === MAIN_SHEET_GID).properties.title;
+const rows = (await sheets.spreadsheets.values.get({ spreadsheetId: MAIN_SHEET_ID, range: `'${tab}'!A2:E` })).data.values ?? [];
+const i = rows.findIndex((r) => (r[4] ?? "").includes(rec.videoId));
+if (i < 0) console.error("シートに行がありません（sync_main_sheet.mjs で直す）");
+else {
+  const day = jstLabel(slot).split(" ")[0];
+  await sheets.spreadsheets.values.update({ spreadsheetId: MAIN_SHEET_ID, range: `'${tab}'!B${i + 2}`, valueInputOption: "USER_ENTERED", requestBody: { values: [[day]] } });
+  const t = (s) => { const m = String(s ?? "").match(/(\d{4})\/(\d{1,2})\/(\d{1,2})/); return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) : 0; };
+  const rest = rows.filter((_, k) => k !== i);
+  let to = rest.findIndex((r) => t(r[1]) <= t(day)); if (to < 0) to = rest.length;
+  if (to !== i) await sheets.spreadsheets.batchUpdate({ spreadsheetId: MAIN_SHEET_ID, requestBody: { requests: [{ moveDimension: {
+    source: { sheetId: MAIN_SHEET_GID, dimension: "ROWS", startIndex: i + 1, endIndex: i + 2 }, destinationIndex: (to > i ? to + 1 : to) + 1 } }] } });
+  console.log(`OK: シート ${i + 2}行目 → ${to + 2}行目（${day}）`);
 }
-writeJson(path.join(REPO, "content", "used-topics.json"), topics);
-git(["add", "content/used-topics.json"]);
-git(["commit", "-q", "-m", `chore: reschedule ${n} shorts (neko daily + old style 1/day) [skip ci]`]);
-for (let k = 0; k < 3; k++) {
-  try { git(["push", "-q", "origin", "main"]); break; } catch (e) {
-    if (k === 2) throw e;
-    git(["pull", "--rebase", "-q", "origin", "main"]);
-  }
-}
-console.log(`used-topics.json: ${n}件を更新して push`);
 
-// 4) published.json（猫ミームの記録）
-const pub = readJson(PUBLISHED, {});
-for (const rec of Object.values(pub)) {
-  const p = pairs.find((x) => x.id === rec.videoId);
-  if (p) rec.publishAt = p.at;
+const rel = [PUBLISHED, TOPICS].map((p) => path.relative(REPO, p).replaceAll("\\", "/"));
+git(["add", ...rel]);
+if (spawnSync("git", ["diff", "--staged", "--quiet"], { cwd: REPO }).status !== 0) {
+  git(["commit", "-q", "-m", `chore: move ${rec.videoId} (${SID}) to ${slot.slice(0, 10)} [skip ci]`]);
+  for (let k = 0; k < 4; k++) { try { git(["push", "-q", "origin", "main"]); break; } catch { git(["pull", "--rebase", "--autostash", "-q", "origin", "main"]); } }
 }
-writeJson(PUBLISHED, pub);
-console.log("published.json: 更新");
+console.log(`完了: ${SID} → ${jstLabel(slot)}`);

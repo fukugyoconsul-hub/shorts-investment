@@ -11,6 +11,7 @@ import {
 } from "./common.mjs";
 import { upsertMainSheet } from "./mainsheet.mjs";
 import { syncShortsPlaylist } from "./playlist.mjs";
+import { eventProblem, markEventUsed, SEASONAL } from "./events.mjs";
 // メインで hold の間は予約せず非公開でストック（ユーザーが確かめてから予約する）
 const HOLD = TARGET === "main" && MAIN_SETTINGS.hold === true;
 
@@ -36,6 +37,7 @@ if (!rec) {
   if (!fs.existsSync(thumbPng)) fail(`サムネイルがありません: ${thumbPng}`);
   if (!up.title || !up.hook) fail("台本の upload.title / upload.hook がありません");
   if (TARGET !== "main") fail("猫ミームはメインチャンネルだけに上げる（NEKO_CHANNEL=main）。TACグループには上げない（2026-12-20 ユーザー指示）");
+  const why = eventProblem(story, slotArg); if (why) fail(why); // 行事の日・触れない日（2026-12-23 ユーザー指示）
   if (/第\s*[0-9０-９一二三四五六七八九十]+\s*弾/.test(up.title + up.hook + JSON.stringify(story.thumb ?? {}))) fail("タイトル・サムネイルに「第○弾」を入れない（2026-12-20 ユーザー指示: 初見でも心から楽しめるように）");
   if ([...up.title].length > 100) fail(`タイトルが100字を超えています（${[...up.title].length}字）`);
   if (/https?:\/\//.test(up.title + up.hook)) fail("タイトル・説明の一言にURLを入れない");
@@ -76,6 +78,7 @@ if (!rec) {
   rec = { videoId: res.data.id, publishAt: slotArg, title: up.title, format: story.format ?? null, genre: story.genre ?? null,
           memes: [...new Set(story.beats.flatMap((b) => b.actors.map((a) => a.file ?? a.id)))], uploadedAt: new Date().toISOString(), ...(HOLD ? { hold: true } : {}) };
   pub[SID] = rec; writeJson(PUBLISHED, pub);
+  if (markEventUsed(story, slotArg)) console.log("OK: seasonal.json の used に記録");
   console.log(`OK: https://youtube.com/shorts/${rec.videoId}`);
 }
 
@@ -99,7 +102,7 @@ if (!rec.repo) {
                     videoId: rec.videoId, category: "猫ミーム", format: story.format ?? "neko", style: "neko", storyId: SID, ...(rec.hold ? { hold: true } : {}) });
       writeJson(TOPICS, topics);
       // 台本と投稿記録も一緒に残す（途中で止まっても、次の実行が二重に上げないように）
-      const extra = [PUBLISHED, path.resolve(storyPath)].map((p) => path.relative(REPO, p).replaceAll("\\", "/")).filter((r) => !r.startsWith(".."));
+      const extra = [PUBLISHED, path.resolve(storyPath), SEASONAL].map((p) => path.relative(REPO, p).replaceAll("\\", "/")).filter((r) => !r.startsWith(".."));
       git(["add", path.relative(REPO, TOPICS).replaceAll("\\", "/"), ...extra]);
       git(["commit", "-q", "-m", `chore: add neko-meme short ${rec.videoId} (${SID}) [skip ci]`]);
     }

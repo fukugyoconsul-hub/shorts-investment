@@ -97,7 +97,7 @@ export function jstLabel(iso) {
 export function freeSlots(topics, count, minLeadHours = 2) {
   const now = Date.now();
   const taken = new Set(topics.filter((t) => t.publishedAt).map((t) => new Date(t.publishedAt).toISOString()));
-  for (const p of Object.values(readJson(PUBLISHED, {}))) if (p.publishAt) taken.add(new Date(p.publishAt).toISOString());
+  for (const p of Object.values(readJson(PUBLISHED, {}))) if (p.publishAt && !p.replaced && !p.deletedAt) taken.add(new Date(p.publishAt).toISOString());
   const out = [];
   for (let d = 0; d < 60 && out.length < count; d++) {
     const base = new Date(now + 9 * 3600e3);

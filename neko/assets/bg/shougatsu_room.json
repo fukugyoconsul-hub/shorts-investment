@@ -1,0 +1,11 @@
+{
+  "out": "assets/bg/shougatsu_room.png",
+  "prompt": "photo of bright japanese tatami room on new years morning, kagami mochi stacked white rice cakes with an orange on top on a wooden stand, pine and bamboo kadomatsu decoration, shoji screens, soft morning sunlight, realistic photo, sharp, natural colors, empty, no people, vertical composition",
+  "seed": 311,
+  "width": 832,
+  "height": 1216,
+  "steps": 30,
+  "cfg": 5.5,
+  "ckpt": "RealVisXL_V5.0_fp16.safetensors",
+  "negative": "people, person, human, face, text, watermark, logo, letters, blurry, cartoon, illustration, lowres, deformed, animals, dolls"
+}

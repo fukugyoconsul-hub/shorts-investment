@@ -1,6 +1,7 @@
 // 予約の在庫を見て、今回いくつ作るかと、使う投稿枠を出す
 // 使い方: node publish/slots.mjs [--target 6] [--max 3]
 //   → 1行目に JSON {"queued":予約済み本数,"need":今回作る本数,"slots":[ISO...]}
+import { describeSlot } from "./events.mjs";
 import { usedTopics, freeSlots, futureCount, jstLabel, readJson, PUBLISHED, SLOT_HOURS_JST } from "./common.mjs";
 
 const arg = (k, d) => {
@@ -19,6 +20,7 @@ const need = Math.max(0, Math.min(Math.max(TARGET - queued, gaps), MAX));
 const slots = freeSlots(topics, need);
 console.log(JSON.stringify({ queued, need: slots.length, slots }));
 console.log(`予約済み ${queued}本 / 目標 ${TARGET}本 → 今回 ${slots.length}本: ${slots.map(jstLabel).join("、") || "なし"}`);
+for (const s of slots) console.log("  枠 " + describeSlot(s)); // その日の行事・ネットの日・触れない日（2026-12-23）
 const pub = readJson(PUBLISHED, {});
 const unfinished = Object.entries(pub).filter(([, p]) => !(p.thumb && p.repo && p.sheet));
 if (unfinished.length) console.log(`途中で止まった投稿あり（node publish/publish.mjs stories/<id>.json で続きをやる）: ${unfinished.map(([k]) => k).join(", ")}`);
