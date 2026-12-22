@@ -182,6 +182,8 @@ jobs:
           if node -e 'const s=require("./neko/publish/main-settings.json"); process.exit(s.paused || (s.paused_until && Date.now() < Date.parse(s.paused_until)) ? 0 : 1)'; then echo "一時停止中（neko/publish/main-settings.json の paused / paused_until）"; exit 0; fi
           # 先に公開状態をシートへ反映し、在庫が足りていれば Claude を呼ばない（使用量の節約。2026-12-20）
           (cd neko && node publish/sync_main_sheet.mjs) || echo "シートの反映に失敗（続ける）"
+          # 公開済みのショートを再生リスト「shorts動画」にそろえる（手で投稿したものも入る。2026-12-23 ユーザー指示）
+          (cd neko && node publish/playlist.mjs) || echo "再生リストの更新に失敗（続ける）"
           OUT=$(cd neko && node publish/slots.mjs --target $NEKO_TARGET); echo "$OUT"
           if echo "$OUT" | head -1 | grep -q '"need":0' && ! echo "$OUT" | grep -q "途中で止まった"; then echo "在庫が足りているので今回は作らない"; exit 0; fi
           claude -p "$(cat neko/cloud/daily.md)" \

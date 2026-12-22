@@ -5619,5 +5619,47 @@
   "h": 1280,
   "audio": true,
   "peek": "p_3c70a080ac.jpg"
+ },
+ "youtube/chinese-cat-dance-mur.mp4": {
+  "sec": 12.0,
+  "w": 1080,
+  "h": 900,
+  "audio": true,
+  "peek": "p_8f91c0c9f0.jpg"
+ },
+ "youtube/dancing-tabby-hachimi2.mp4": {
+  "sec": 12.4,
+  "w": 720,
+  "h": 1280,
+  "audio": true,
+  "peek": "p_db589f70f6.jpg"
+ },
+ "youtube/gagging-white-cat-yogurt.mp4": {
+  "sec": 6.1,
+  "w": 1080,
+  "h": 1920,
+  "audio": true,
+  "peek": "p_cf4f55a6fe.jpg"
+ },
+ "youtube/goat-and-huh-cat-hd.mp4": {
+  "sec": 9.1,
+  "w": 1080,
+  "h": 1920,
+  "audio": true,
+  "peek": "p_2ba4fc4e09.jpg"
+ },
+ "youtube/hodomoe-city-cat-hd.mp4": {
+  "sec": 13.5,
+  "w": 1920,
+  "h": 1080,
+  "audio": true,
+  "peek": "p_9649e2a086.jpg"
+ },
+ "youtube/shooting-cat-hd.mp4": {
+  "sec": 5.5,
+  "w": 1080,
+  "h": 1920,
+  "audio": true,
+  "peek": "p_900dcbd863.jpg"
  }
 }

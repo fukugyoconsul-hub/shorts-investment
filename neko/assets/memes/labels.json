@@ -644,7 +644,8 @@
    "what": "ヤギと猫の「は？」"
   },
   "resolution": "1280x720",
-  "source_url": "https://www.memesstyle.com/cat-meme-list"
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "ng": "高画質版 m731 を使う（2026-12-23）"
  },
  "memesstyle/Green Screen Laughing Dog Meme 猫ミーム素材 cat meme .mp4": {
   "name": "大笑いする犬（ジャックラッセル）",
@@ -1006,7 +1007,8 @@
   "note": "銃の表現に注意",
   "meme": "generic-m57",
   "resolution": "1280x720",
-  "source_url": "https://www.memesstyle.com/cat-meme-list"
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "ng": "高画質版 m733 を使う（2026-12-23）"
  },
  "memesstyle/Sleeping Cat Meme 猫ミーム素材 cat meme .mp4": {
   "name": "寝ている猫2",
@@ -1126,7 +1128,8 @@
    "what": "料理を見て嫌がる（4.8秒＝場面の2.8秒目）"
   },
   "resolution": "1280x720",
-  "source_url": "https://www.memesstyle.com/cat-meme-list"
+  "source_url": "https://www.memesstyle.com/cat-meme-list",
+  "ng": "高画質版 m730 を使う（2026-12-23）"
  },
  "memesstyle/thurston waffles green screen 猫ミーム素材 cat meme .mp4": {
   "name": "叫ぶ猫（Thurston Waffles）",
@@ -1265,7 +1268,8 @@
   },
   "resolution": "640x360",
   "source_url": "https://www.memesstyle.com/cat-meme-list",
-  "ai": "strong"
+  "ai": "strong",
+  "ng": "高画質版 m732 を使う（2026-12-23）"
  },
  "memesstyle/中国猫ミーム（男性バージョン) 洗操歌.mp4": {
   "name": "踊るハムスター（洗操歌）",
@@ -1852,21 +1856,21 @@
   }
  },
  "greenscreenmemes/angry-cat-meme-green-screen-2.mp4": {
-  "name": "Angry cat",
+  "name": "立ったまま怒って鳴く茶トラ猫",
   "animal": "猫",
   "emotions": [
    "anger"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "angry-cat-meme-green-screen-2",
   "source_url": "https://greenscreenmemes.com/angry-cat-meme-green-screen-2/",
   "resolution": "1080x1920",
   "site_date": "2026-10-23",
-  "note": "配布元の説明: Green Screen Meme Template of an angry brown tabby cat hiss-meowing and growling aggressively while standing. Originally viral across TikTok and YouTube shorts, this viral animal clip features a Scottish Fold mix vocalizing intensely, frequently overlaid to depict sudden outrage, defensive drama, or",
+  "note": "2026-12-23 目で確認。0.6〜6.4秒と8.7〜9.9秒に怒って鳴く。「高すぎる！」のくり返しに8秒通しで使える",
   "show": {
-   "ss": 0,
+   "ss": 0.5,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "0.6〜6.4秒と8.7〜9.9秒に怒って鳴く。「高すぎる！」のくり返しに8秒通しで使える"
   }
  },
  "greenscreenmemes/angry-cat-meme-green-screen.mp4": {
@@ -4040,21 +4044,26 @@
   }
  },
  "greenscreenmemes/cat-laughing-green-screen-meme.mp4": {
-  "name": "Cat laughing",
+  "name": "真顔から爆笑する茶トラ猫",
   "animal": "猫",
   "emotions": [
+   "joy",
    "smug"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "cat-laughing-green-screen-meme",
   "source_url": "https://greenscreenmemes.com/cat-laughing-green-screen-meme/",
   "resolution": "1080x1920",
   "site_date": "2025-10-01",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-23 目で確認（ユーザーが送った素材の透かしなし版）。0〜1.8秒は無言の真顔、1.9秒で顔を伏せ、2.1〜4.9秒で大笑い。5秒から先は無音。「まじめに聞いてから吹き出す」「まあ誤差ww」など、真顔→爆笑の落差に使う。下と右の端がまっすぐ切れているので右下に寄せる",
   "show": {
    "ss": 0,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "1.8秒まで真顔 → 2.1秒から爆笑。セリフも2段にして、笑いに合わせて2つ目を出す"
+  },
+  "place": {
+   "align": "right",
+   "bottom": 1920
   }
  },
  "greenscreenmemes/cat-laughing-green-screen.mp4": {
@@ -4589,7 +4598,8 @@
    "ss": 0,
    "dur": 5.0,
    "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
-  }
+  },
+  "ng": "高画質版 m733 を使う（2026-12-23）"
  },
  "greenscreenmemes/cat-showing-off-his-moves-green-screen.mp4": {
   "name": "Cat showing off his moves",
@@ -4998,21 +5008,24 @@
   "skip": "背景が緑ではない（緑の割合 0.0）"
  },
  "greenscreenmemes/cat-talking-green-screen.mp4": {
-  "name": "Cat talking",
+  "name": "横からのぞいて話しかける猫",
   "animal": "猫",
   "emotions": [
    "talk"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "cat-talking-green-screen",
   "source_url": "https://greenscreenmemes.com/cat-talking-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2024-10-15",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-23 目で確認。1.5秒から横から顔を出して話しかけてくる。上司・店員・友だちの問いかけに。右端が切れているので右に寄せる",
   "show": {
-   "ss": 0,
+   "ss": 1.3,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "1.5秒から横から顔を出して話しかけてくる。上司・店員・友だちの問いかけに。右端が切れているので右に寄せる"
+  },
+  "place": {
+   "align": "right"
   }
  },
  "greenscreenmemes/cat-texting-and-going-to-sleep-green-screen.mp4": {
@@ -6218,21 +6231,22 @@
   }
  },
  "greenscreenmemes/crazy-laughing-cat-green-screen.mp4": {
-  "name": "Crazy Laughing Cat",
+  "name": "大口で笑いころげる猫",
   "animal": "猫",
   "emotions": [
+   "joy",
    "smug"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "crazy-laughing-cat-green-screen",
   "source_url": "https://greenscreenmemes.com/crazy-laughing-cat-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-08-27",
-  "note": "配布元の説明: Green Screen Meme Template of a white kitten wearing a wig, hysterically laughing while bobbing back and forth. Originating from viral TikTok and short-form video cat meme edits, this animated character features exaggerated audio laughter and manic movement, commonly used to represent unhinged amuse",
+  "note": "2026-12-23 目で確認。8秒まで笑い続ける。調子に乗った返事に。毛が暗いので明るい背景に置く",
   "show": {
-   "ss": 0,
+   "ss": 0.2,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "8秒まで笑い続ける。調子に乗った返事に。毛が暗いので明るい背景に置く"
   }
  },
  "greenscreenmemes/croc-hat-cat-laitada-dance-green-screen.mp4": {
@@ -9049,21 +9063,21 @@
   "ai": "mild"
  },
  "greenscreenmemes/ha-hee-cat-meme-green-screen.mp4": {
-  "name": "ha hee cat",
+  "name": "首をかしげて話す茶白猫（ハーヒー猫）",
   "animal": "猫",
   "emotions": [
-   "misc"
+   "talk"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "ha-hee-cat-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/ha-hee-cat-meme-green-screen/",
   "resolution": "1920x1080",
   "site_date": "2024-03-06",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-23 目で確認。0.3〜5.3秒、首をかしげながら話す。軽い質問・相談・同僚に",
   "show": {
-   "ss": 0,
+   "ss": 0.4,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "0.3〜5.3秒、首をかしげながら話す。軽い質問・相談・同僚に"
   }
  },
  "greenscreenmemes/haaland-eating-a-giant-hot-dog-green-screen.mp4": {
@@ -10081,21 +10095,22 @@
   }
  },
  "greenscreenmemes/kitten-typing-meme-green-screen.mp4": {
-  "name": "Kitten typing",
+  "name": "ノートパソコンを必死に打つ子猫",
   "animal": "猫",
   "emotions": [
+   "tired",
    "talk"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "kitten-typing-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/kitten-typing-meme-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2026-10-20",
-  "note": "配布元の説明: Green Screen Meme Template of a Scottish Fold kitten typing on a laptop next to an iced coffee while vocalizing high-pitched meows. ",
+  "note": "2026-12-23 目で確認。5.7秒からよく鳴きながら打つ。必死の仕事・翌朝いちばんの出社に",
   "show": {
-   "ss": 0,
+   "ss": 4.4,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "5.7秒からよく鳴きながら打つ。必死の仕事・翌朝いちばんの出社に"
   }
  },
  "greenscreenmemes/kitten-vibing-green-screen.mp4": {
@@ -10300,21 +10315,22 @@
   }
  },
  "greenscreenmemes/laughing-cat-green-screen.mp4": {
-  "name": "Laughing cat",
+  "name": "あおむけで大笑いする茶トラ猫",
   "animal": "猫",
   "emotions": [
+   "joy",
    "smug"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "laughing-cat-green-screen",
   "source_url": "https://greenscreenmemes.com/laughing-cat-green-screen/",
   "resolution": "720x1280",
   "site_date": "2026-06-22",
-  "note": "配布元の説明: Green Screen Meme Template of an orange tabby cat sitting back and laughing hysterically. The cat dramatically leans backward with its mouth wide open, wheezing and shaking with intense laughter before slowly pulling itself back up. This viral video clip is commonly used in video edits to react to a",
+  "note": "2026-12-23 目で確認。3〜7秒で大笑い。余裕・調子に乗った返事に。12.4秒は右下に切れ端",
   "show": {
-   "ss": 0,
+   "ss": 2.8,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "3〜7秒で大笑い。余裕・調子に乗った返事に。12.4秒は右下に切れ端"
   }
  },
  "greenscreenmemes/laughing-cat-hahaha-green-screen.mp4": {
@@ -10356,21 +10372,22 @@
   "skip": "背景が緑ではない（緑の割合 0.22）／画質が低い（848x464）"
  },
  "greenscreenmemes/laughing-dog-meme-green-screen.mp4": {
-  "name": "Laughing Dog",
+  "name": "腕を広げて大笑いする犬（ジャックラッセル）",
   "animal": "犬",
   "emotions": [
+   "joy",
    "smug"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "laughing-dog-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/laughing-dog-meme-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2023-11-13",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-23 目で確認。0.4秒と3.2〜3.9秒に笑い声。強気な「やりませんww」に",
   "show": {
    "ss": 0,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "0.4秒と3.2〜3.9秒に笑い声。強気な「やりませんww」に"
   }
  },
  "greenscreenmemes/laughing-dog-meme.mp4": {
@@ -14243,21 +14260,21 @@
   }
  },
  "greenscreenmemes/uni-the-cat-with-a-yellow-bowtie-green-screen.mp4": {
-  "name": "Uni the cat with a yellow bowtie",
+  "name": "黄色い蝶ネクタイの白黒猫",
   "animal": "猫",
   "emotions": [
    "anger"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "uni-the-cat-with-a-yellow-bowtie-green-screen",
   "source_url": "https://greenscreenmemes.com/uni-the-cat-with-a-yellow-bowtie-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2023-12-13",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-23 目で確認。3.2秒までは同じ大きさ（until 3.2）。店員・執事・司会の役に",
   "show": {
    "ss": 0,
-   "dur": 4.9,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "dur": 5.0,
+   "what": "3.2秒までは同じ大きさ（until 3.2）。店員・執事・司会の役に"
   }
  },
  "greenscreenmemes/unimpressed-dog-green-screen-meme.mp4": {
@@ -14298,22 +14315,22 @@
   "ai": "strong"
  },
  "greenscreenmemes/upset-dog-talking-meme-green-screen.mp4": {
-  "name": "Upset dog talking",
+  "name": "困った顔で訴える黒い犬",
   "animal": "犬",
   "emotions": [
    "sad",
    "talk"
   ],
-  "auto": true,
+  "auto": false,
   "meme": "upset-dog-talking-meme-green-screen",
   "source_url": "https://greenscreenmemes.com/upset-dog-talking-meme-green-screen/",
   "resolution": "1080x1920",
   "site_date": "2024-10-13",
-  "note": "配布元の説明なし（題名から仮に分類）",
+  "note": "2026-12-23 目で確認。ずっと小声でしゃべる。遠慮がちなお願い・後輩に",
   "show": {
-   "ss": 0,
+   "ss": 0.3,
    "dur": 5.0,
-   "what": "仮（未確認）。使う前に meme_sheet.py で見せ場を見る"
+   "what": "ずっと小声でしゃべる。遠慮がちなお願い・後輩に"
   }
  },
  "greenscreenmemes/usher-usher-dog-green-screen-meme.mp4": {
@@ -14671,6 +14688,118 @@
    "align": "right",
    "bottom": 1920,
    "min_ss": 0.1
+  }
+ },
+ "youtube/gagging-white-cat-yogurt.mp4": {
+  "name": "おえっとなる白猫（ヨーグルトを差し出す手つき）",
+  "animal": "猫",
+  "emotions": [
+   "sad",
+   "anger"
+  ],
+  "note": "2026-12-23 ユーザーが送った素材。差し出された物を見て「おえっ」となる白猫（m060 の高画質・手つき版）。いやな誘い・高い請求・見たくない数字に。手が左と下で切れているので左下に寄せる",
+  "meme": "generic-m66",
+  "resolution": "1080x1920",
+  "source_url": "https://www.youtube.com/shorts/d-3Okf9LDHc",
+  "show": {
+   "ss": 1.2,
+   "dur": 4.8,
+   "what": "近づいて匂いをかぎ、4.4〜5.5秒で「おえっ」（ss=1.2 なら場面の3.2秒目）"
+  },
+  "place": {
+   "align": "left",
+   "bottom": 1920
+  }
+ },
+ "youtube/dancing-tabby-hachimi2.mp4": {
+  "name": "立って踊るキジトラ（はちみ2）",
+  "animal": "猫",
+  "emotions": [
+   "joy",
+   "smug"
+  ],
+  "note": "2026-12-23 ユーザーが送った素材。配布元「自由に使ってOK」。立って踊る。「〇〇の脳内」「浮かれている頭の中」に。0〜5秒は足や右側が切れるので5.5秒から使う",
+  "meme": "hachimi2-dancing-tabby",
+  "resolution": "720x1280",
+  "source_url": "https://www.youtube.com/shorts/__3MCuR6UOA",
+  "show": {
+   "ss": 5.5,
+   "dur": 5.0,
+   "what": "全身が入って踊る（5.5秒から）"
+  }
+ },
+ "youtube/chinese-cat-dance-mur.mp4": {
+  "name": "中国猫ダンス（ぼう然とした顔で踊る猫・MUR猫）",
+  "animal": "猫",
+  "emotions": [
+   "shock",
+   "tired"
+  ],
+  "note": "2026-12-23 ユーザーが送った素材。上下の帯は切り落とし済み。ぼう然とした顔のまま体だけ踊らされている。「あれ？もう夕方だ」「言われるがまま」「頭がまっしろ」に。元の音は大人向けネタの声の可能性があるので、初めから消音（place の mute）",
+  "meme": "chinese-cat-dance",
+  "resolution": "1080x900",
+  "source_url": "https://www.youtube.com/shorts/iMCNDDhA5dY",
+  "show": {
+   "ss": 0.3,
+   "dur": 5.0,
+   "what": "どこを切っても同じ動き。無表情で揺れる"
+  },
+  "place": {
+   "mute": true
+  }
+ },
+ "youtube/goat-and-huh-cat-hd.mp4": {
+  "name": "ベロベロするヤギと「は？」の猫（高画質版）",
+  "animal": "ヤギ・猫",
+  "emotions": [
+   "shock",
+   "talk"
+  ],
+  "note": "2026-12-23 ユーザーが送った素材（m033 の高画質版）。左のヤギがベロベロまくしたて、右の猫が「は？」。話が通じない相手・理不尽な説明に",
+  "meme": "huh-cat",
+  "resolution": "1080x1920",
+  "source_url": "https://www.youtube.com/shorts/IMc3dtX6b2c",
+  "show": {
+   "ss": 0.2,
+   "dur": 5.0,
+   "what": "ヤギがまくしたて → 猫が「は？」"
+  },
+  "place": {
+   "align": "left",
+   "bottom": 1920
+  }
+ },
+ "youtube/shooting-cat-hd.mp4": {
+  "name": "銃乱射猫（高画質版）",
+  "animal": "猫",
+  "emotions": [
+   "anger"
+  ],
+  "note": "2026-12-23 ユーザーが送った素材（m054・m234 の高画質版）。乱射の音は1.4〜4.9秒、4.7秒に1発。怒りの爆発・ストレス発散・狙って買い物する勢いに。人に向ける話や、悲しい出来事には使わない",
+  "meme": "generic-m57",
+  "resolution": "1080x1920",
+  "source_url": "https://www.youtube.com/shorts/0dvMLJOFnLs",
+  "show": {
+   "ss": 1.2,
+   "dur": 4.2,
+   "what": "1.4秒から乱射 → 4.7秒でとどめの1発"
+  }
+ },
+ "youtube/hodomoe-city-cat-hd.mp4": {
+  "name": "ホドモエシティ猫（高画質版）",
+  "animal": "猫",
+  "emotions": [
+   "joy",
+   "smug"
+  ],
+  "note": "2026-12-23 ユーザーが送った素材（m069 の高画質版）。曲に合わせて得意げに踊る猫。「200円も余った！」「勝った帰り道」などごきげん・得意げに。たまにネタとして曲を hodomoe-mania に差し替える（actor に \"sound\": \"hodomoe-mania\"。直前7本で使っていたら不可）",
+  "meme": "driftveil-cat",
+  "resolution": "1920x1080",
+  "source_url": "https://www.youtube.com/watch?v=yNB1h3iBoTU",
+  "show": {
+   "ss": 0,
+   "dur": 5.0,
+   "what": "どこを切っても踊っている"
   }
  }
 }

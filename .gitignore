@@ -25,6 +25,7 @@ public/bg/*.mp4
 neko/assets/memes/raw/**/*.mp4
 neko/assets/memes/raw/**/*.mov
 neko/assets/memes/raw/**/*.webm
+neko/assets/memes/raw/**/*.m4a
 neko/assets/memes/_peek/
 neko/assets/memes/_*.jpg
 neko/assets/bgm/*.mp3

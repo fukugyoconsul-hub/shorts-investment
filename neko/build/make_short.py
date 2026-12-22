@@ -49,6 +49,15 @@ _over = sorted({i for i in set(_ids) if sum(i in ms for _, ms in _rc) >= (int(_F
 if not any(i.startswith("fav:") for i in _ids) and _FAVOF: print("注意: お気に入りのミーム（" + "・".join(v["name"] for v in _FAV["groups"].values() if v.get("ids")) + "）が入っていない。気持ちが合う場面があれば入れる（assets/memes/favorites.json）")
 if _over and "--allow-reuse" not in sys.argv:
     sys.exit("止めました: 直前の7本のうち2本以上で使ったミームがあります（" + ", ".join(f"{i}: " + "・".join(k for k, ms in _rc if i in ms) for i in _over) + "）。まだ使っていない素材から、場面の気持ち・声に合うものを選ぶ")
+# 素材の音だけ別の曲に差し替える（actor の "sound"）。曲の一覧と使い方は assets/memes/sounds.json（2026-12-23 ユーザー「たまにネタとして挿げ替えてもおもしろい」）。たまにのネタなので、直前7本で使っていたら止める
+_SND = json.load(open(ROOT / "assets/memes/sounds.json", encoding="utf-8"))["sounds"] if (ROOT / "assets/memes/sounds.json").exists() else {}
+for _b in story.get("beats", []):
+    for _a in _b.get("actors", []):
+        if not _a.get("sound"): continue
+        if _a["sound"] not in _SND: sys.exit(f"止めました: 差し替えの曲 {_a['sound']} は assets/memes/sounds.json にありません")
+        if _a.get("id") not in _SND[_a["sound"]]["for"]: sys.exit(f"止めました: {_a['sound']} は {'・'.join(_SND[_a['sound']]['for'])} 用の曲です（踊りの拍に合わせて切り出してあるため）")
+        _pv = [k for k, _ in _rc if (ROOT / "stories" / f"{k}.json").exists() and f'"sound": "{_a["sound"]}"' in (ROOT / "stories" / f"{k}.json").read_text(encoding="utf-8")]
+        if _pv: sys.exit(f"止めました: 差し替えの曲 {_a['sound']} は直前7本の {'・'.join(_pv)} で使っています（たまに使うネタ）。元の音で使う")
 for _n, _b in enumerate(story.get("beats", []), 1):
     if _b.get("actors") and float(_b.get("dur", 0)) < 3.0: print(f"注意: 場面{_n} が {_b.get('dur')}秒と短い（ミームを細切れにしない。見せ場をフルで、目安3秒以上）")
 SID = story["id"]; WORK = ROOT / "build" / SID; WORK.mkdir(parents=True, exist_ok=True); (ROOT / "renders").mkdir(exist_ok=True)
@@ -320,14 +329,29 @@ def stamp_image(text):
     d.text((60, 46), text, font=fs, fill="white", stroke_width=4, stroke_fill="#600000")
     return im.rotate(-7, expand=True, resample=Image.BICUBIC)
 
+def line_image(text, color="white"):
+    """actor の line（ミームの真上に付いて一緒に動くセリフ）。白い字に黒いふち"""
+    lines = text.split("\n"); fs = font(88)
+    while max(text_w(fs, l) for l in lines) > W - 110: fs = font(fs.size - 3)
+    pitch = int(fs.size * 1.17); tw = max(text_w(fs, l) for l in lines)
+    im = Image.new("RGBA", (tw + 60, pitch * len(lines) + 50), (0, 0, 0, 0))
+    for k, l in enumerate(lines):
+        bb = fs.getbbox(l); solid_text(im, ((im.width - (bb[2] - bb[0])) / 2 - bb[0], 20 + pitch * k - bb[1] + 5), l, fs, color, [(11, "black")])
+    return im
+
 # ---------- 場面を1本ずつ作る ----------
+# 2026-12-23 追加（ユーザーの参考動画 FiCNGvjikl8・ZF1V-yYJoms の見せ方）。どれも actor に書く:
+#   "out": 秒     … その秒でいなくなる（場面の途中で話し手だけ替える。聞き手は出したまま）
+#   "line": 文字  … ミームの真上に付いて一緒に動くセリフ（画面の上の say とは別。line_color で色を変えられる）
+#   "slide": [秒, 横, 縦] … その秒から画面の外へ流れていく（1秒あたりのpx。true なら出てすぐ左下へ [at, -140, 395]）。笑いながら去る返事に使う
+#   "sound": 名前 … 素材の音を sounds.json の曲に差し替える
 segs = []; t_acc = 0.0; windows = []
 for bi, beat in enumerate(story["beats"], 1):
     dur = beat["dur"]; windows.append((t_acc, t_acc + dur)); t_acc += dur
     out = WORK / f"beat{bi:02d}.mp4"; segs.append(out)
     placed = []
     for a in beat["actors"]:
-        at = a.get("at", 0.0); need = dur - at
+        at = a.get("at", 0.0); need = min(a.get("out", dur), dur) - at
         # until: 素材のこの秒から先は切れ端が映るので、その手前のコマで止める（上司のヤギ m059 は2.0秒から左に体の切れ端。2026-12-18）
         vneed = min(need, max(a["until"] - a.get("ss", 0), 0.3)) if a.get("until") else need
         info = analyze(a["file"], a.get("ss", 0), vneed, a.get("region"))
@@ -349,6 +373,8 @@ for bi, beat in enumerate(story["beats"], 1):
         if LAYOUT == "simple" and beat.get("stamp"):  # 大きな文字（stamp）はセリフのすぐ下。ミームはその下から（顔に文字をかぶせない）
             _si = stamp_image(beat["stamp"]["text"]); _si = _si.crop(_si.getbbox())
             beat["stamp"].setdefault("y", top_limit - 8); top_limit = beat["stamp"]["y"] + _si.height - 6
+        li = line_image(a["line"], a.get("line_color", "white")) if a.get("line") else None
+        if li: top_limit += li.height - 30
         if y < top_limit and not a.get("overlap_ok") and not a.get("behind_bubble"):
             cut = 0.18 if info["touch_bottom"] else 0.10  # 下にはみ出してよい割合（ショートの下は文字が重なる所）
             if (top_limit + h) - H <= cut * h: y = top_limit
@@ -361,7 +387,7 @@ for bi, beat in enumerate(story["beats"], 1):
         if a.get("align") == "left": x = -24 * sc
         loop = need > info["clip"] - a.get("ss", 0) - 0.05
         if loop: print(f"  注意: {pathlib.Path(a['file']).stem[:24]} は {info['clip']:.1f}秒しかないので、くり返して使います")
-        placed.append((a, {"x": int(x), "y": int(y), "w": w, "h": h, **info, "sc": sc, "loop": loop}))
+        placed.append((a, {"x": int(x), "y": int(y), "w": w, "h": h, **info, "sc": sc, "loop": loop, "need": need, "line": li}))
     base = WORK / f"beat{bi:02d}_base.png"; base_image(beat).save(base)
     phases = beat["phases"]; uis = []
     for k, ph in enumerate(phases):
@@ -369,11 +395,22 @@ for bi, beat in enumerate(story["beats"], 1):
         uis.append((p, ph["t"], phases[k + 1]["t"] if k + 1 < len(phases) else dur + 1))
     args = ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur}", "-i", str(base)]
     for a, p in placed:
-        args += (["-stream_loop", "-1"] if p["loop"] else []) + ["-ss", f"{a.get('ss', 0)}", "-t", f"{dur - a.get('at', 0):.3f}", "-i", str(ROOT / "assets/memes/raw" / a["file"])]
+        args += (["-stream_loop", "-1"] if p["loop"] else []) + ["-ss", f"{a.get('ss', 0)}", "-t", f"{p['need']:.3f}", "-i", str(ROOT / "assets/memes/raw" / a["file"])]
     for p, _, _ in uis: args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur}", "-i", str(p)]
     if beat.get("stamp"):
         sp = WORK / f"beat{bi:02d}_stamp.png"; _si = stamp_image(beat["stamp"]["text"]); (_si.crop(_si.getbbox()) if LAYOUT == "simple" else _si).save(sp)
         args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur}", "-i", str(sp)]
+    nin = 1 + len(placed) + len(uis) + (1 if beat.get("stamp") else 0)  # ここから後ろの入力の番号（line の画像 → 差し替えの曲）
+    for i, (a, p) in enumerate(placed, 1):
+        if p["line"]:
+            lp = WORK / f"beat{bi:02d}_line{i}.png"; p["line"].save(lp); p["line_in"] = nin; nin += 1
+            args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{p['need']:.3f}", "-i", str(lp)]
+    for i, (a, p) in enumerate(placed, 1):
+        if a.get("sound"):
+            sd = _SND[a["sound"]]; sf = ROOT / "assets/memes/raw" / sd["file"]
+            if not sf.exists(): raise SystemExit(f"差し替えの曲のファイルがありません: {sf}")
+            p["snd_args"] = ["-ss", f"{sd.get('offset', 0) + a.get('ss', 0):.3f}", "-t", f"{p['need']:.3f}", "-i", str(sf)]; p["snd_in"] = nin; nin += 1
+            args += p["snd_args"]
     fc = []; cur = "[0:v]"; n_act = len(placed)
     for i, (a, p) in enumerate(placed, 1):
         at = a.get("at", 0.0); bx, by, bw, bh = p["box"]
@@ -393,11 +430,17 @@ for bi, beat in enumerate(story["beats"], 1):
             fc.append(f"[wp{i}][dg{i}]alphamerge[pl{i}]")
             fc.append(f"[k{i}][ma{i}]alphamerge[km{i}]")
             fc.append(f"[pl{i}][km{i}]overlay=0:0[st{i}]")
-            fc.append(f"[st{i}]tpad=stop_mode=clone:stop_duration={dur},trim=0:{dur - at:.3f},setpts=PTS-STARTPTS+{at}/TB[a{i}]")
+            fc.append(f"[st{i}]tpad=stop_mode=clone:stop_duration={dur},trim=0:{p['need']:.3f},setpts=PTS-STARTPTS+{at}/TB[a{i}]")
         else:
-            fc.append(f"[k{i}][m{i}]alphamerge,tpad=stop_mode=clone:stop_duration={dur},trim=0:{dur - at:.3f},setpts=PTS-STARTPTS+{at}/TB[a{i}]")
+            fc.append(f"[k{i}][m{i}]alphamerge,tpad=stop_mode=clone:stop_duration={dur},trim=0:{p['need']:.3f},setpts=PTS-STARTPTS+{at}/TB[a{i}]")
         y_expr = f"{p['y'] - R}" if a.get("behind_bubble") else f"{p['y'] - R}+max(0\\,({at}+0.2-t)/0.2)*420"  # behind_bubble は下から出すと切り口が見えるので、その場に出す
-        fc.append(f"{cur}[a{i}]overlay=x={p['x'] - R}:y='{y_expr}':eval=frame:eof_action=pass[v{i}]"); cur = f"[v{i}]"
+        sl = a.get("slide"); sl = [at, -140, 395] if sl is True else sl
+        mx, my = (f"+max(0\\,t-{sl[0]})*({sl[1]})", f"+max(0\\,t-{sl[0]})*({sl[2]})") if sl else ("", "")
+        fc.append(f"{cur}[a{i}]overlay=x='{p['x'] - R}{mx}':y='{y_expr}{my}':eval=frame:eof_action=pass[v{i}]"); cur = f"[v{i}]"
+        if p["line"]:
+            lw, lh = p["line"].size; lx = min(max(p["x"] + p["w"] / 2 - lw / 2, 10), W - lw - 10); ly = p["y"] - lh + 16
+            fc.append(f"[{p['line_in']}:v]format=rgba,setpts=PTS-STARTPTS+{at}/TB[ln{i}]")
+            fc.append(f"{cur}[ln{i}]overlay=x='{lx:.0f}{mx}':y='{ly}+max(0\\,({at}+0.2-t)/0.2)*420{my}':eval=frame:eof_action=pass[w{i}]"); cur = f"[w{i}]"
     for k, (p, t0, t1) in enumerate(uis):
         idx = 1 + n_act + k
         fc.append(f"{cur}[{idx}:v]overlay=0:0:enable='between(t,{t0},{t1 - 0.001:.3f})'[u{k}]"); cur = f"[u{k}]"
@@ -408,11 +451,13 @@ for bi, beat in enumerate(story["beats"], 1):
     # 音
     amix = []
     for i, (a, p) in enumerate(placed, 1):
-        seg_args = ["-ss", f"{a.get('ss', 0)}", "-t", f"{dur - a.get('at', 0):.3f}", "-i", str(ROOT / "assets/memes/raw" / a["file"])]
-        L = None if a.get("mute") else loudness(seg_args); g = (a.get("lufs", -16) - L) if L is not None and L > -60 else 0
-        if a.get("mute"): g = -120  # 音を消す（2匹を同時に出し、聞き手の側は黙らせる。2026-12-19）
+        seg_args = p.get("snd_args") or ["-ss", f"{a.get('ss', 0)}", "-t", f"{p['need']:.3f}", "-i", str(ROOT / "assets/memes/raw" / a["file"])]
+        mute = a.get("mute") and not a.get("sound")
+        L = None if mute else loudness(seg_args); g = (a.get("lufs", -16) - L) if L is not None and L > -60 else 0
+        if mute: g = -120  # 音を消す（2匹を同時に出し、聞き手の側は黙らせる。2026-12-19）
         ms = int(a.get("at", 0) * 1000)
-        fc.append(f"[{i}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,volume={g:.2f}dB,adelay={ms}|{ms},apad,atrim=0:{dur}[aa{i}]"); amix.append(f"[aa{i}]")
+        fo = f",atrim=0:{p['need']:.3f},afade=t=out:st={max(p['need'] - 0.08, 0):.3f}:d=0.08" if a.get("out") else ""  # 途中でいなくなるときに音がプツッと切れないように
+        fc.append(f"[{p.get('snd_in', i)}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,volume={g:.2f}dB{fo},adelay={ms}|{ms},apad,atrim=0:{dur}[aa{i}]"); amix.append(f"[aa{i}]")
     if amix:
         fc.append("".join(amix) + f"amix=inputs={len(amix)}:normalize=0:duration=longest,atrim=0:{dur}[aout]")
     else:

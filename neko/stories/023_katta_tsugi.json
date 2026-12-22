@@ -1,0 +1,229 @@
+{
+ "id": "023_katta_tsugi",
+ "layout": "simple",
+ "format": "質問と返事のくり返し→逆転",
+ "genre": "FX",
+ "ending": "オチ",
+ "title": [
+  "FXで3万円勝った",
+  "次の日の会社員"
+ ],
+ "unit": "円",
+ "bgm": {
+  "file": "assets/bgm/wallpaper.mp3",
+  "credit": "Music: Wallpaper by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/",
+  "beats": "auto",
+  "lufs": -27
+ },
+ "beats": [
+  {
+   "bg": "office_day",
+   "dur": 4.9,
+   "tag": "10:00 上司",
+   "actors": [
+    {
+     "id": "m256",
+     "ss": 1.3,
+     "h": 1000,
+     "align": "right"
+    },
+    {
+     "id": "m516",
+     "ss": 0,
+     "at": 2.5,
+     "h": 820,
+     "cx": 400,
+     "line": "やりませんww",
+     "slide": [
+      3.5,
+      -140,
+      395
+     ],
+     "line_color": "#ffe600"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "この資料\n今日中にできる？"
+    }
+   ]
+  },
+  {
+   "bg": "cafe",
+   "dur": 4.9,
+   "tag": "12:00 同僚",
+   "actors": [
+    {
+     "id": "m453",
+     "ss": 0.4,
+     "h": 1000,
+     "cx": 770
+    },
+    {
+     "id": "m313",
+     "ss": 0.2,
+     "at": 2.5,
+     "h": 760,
+     "cx": 300,
+     "line": "うなぎでww",
+     "slide": [
+      3.5,
+      -140,
+      395
+     ],
+     "line_color": "#ffe600"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "お昼、牛丼でいい？"
+    }
+   ]
+  },
+  {
+   "bg": "office_night",
+   "dur": 4.9,
+   "tag": "18:00 後輩",
+   "actors": [
+    {
+     "id": "m709",
+     "ss": 0.3,
+     "h": 1000,
+     "cx": 780
+    },
+    {
+     "id": "m514",
+     "ss": 2.8,
+     "at": 2.5,
+     "h": 640,
+     "cx": 300,
+     "line": "帰りまーすww",
+     "slide": [
+      3.5,
+      -140,
+      395
+     ],
+     "line_color": "#ffe600"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "残業、手伝って\nもらえますか…"
+    }
+   ]
+  },
+  {
+   "bg": "city_street",
+   "dur": 6.0,
+   "tag": "帰り道",
+   "actors": [
+    {
+     "id": "m732",
+     "ss": 0,
+     "h": 1050,
+     "sound": "hodomoe-mania"
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "俺、天才かも♪"
+    },
+    {
+     "t": 3.0,
+     "say": "会社やめちゃおっかな〜♪"
+    }
+   ]
+  },
+  {
+   "bg": "home_desk_night",
+   "dur": 5.0,
+   "tag": "23:00",
+   "actors": [
+    {
+     "id": "m728",
+     "ss": 0.3,
+     "h": 900
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "今日のFX"
+    },
+    {
+     "t": 1.6,
+     "say": "今日のFX",
+     "pop": {
+      "text": "−70,000円",
+      "color": "red"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "office_day",
+   "dur": 5.4,
+   "tag": "翌朝 7:30",
+   "actors": [
+    {
+     "id": "m502",
+     "ss": 4.4,
+     "h": 900
+    }
+   ],
+   "phases": [
+    {
+     "t": 0,
+     "say": "資料できてます！"
+    },
+    {
+     "t": 2.4,
+     "say": "残業もやります！\n何でもやります！"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "office_day",
+  "actor": {
+   "id": "m516",
+   "ss": 0.3,
+   "h": 900
+  },
+  "top": [
+   "FXで3万円勝った",
+   "次の日の会社員"
+  ],
+  "big": [
+   "「今日中に」",
+   "やりませんww"
+  ],
+  "bottom": "その日の夜…"
+ },
+ "upload": {
+  "title": "FXで3万円勝った次の日の会社員、だいたいこんな感じ #猫ミーム",
+  "hook": "FXで3万円勝った次の日。上司にも同僚にも後輩にも強気だった会社員が、翌朝いちばんに出社していた理由とは。会社員トレーダーのリアルを猫ミームで。",
+  "tags": [
+   "FX",
+   "会社員",
+   "サラリーマン",
+   "仕事",
+   "残業",
+   "あるある",
+   "お金"
+  ],
+  "hashtags": [
+   "#FX",
+   "#会社員",
+   "#あるある"
+  ]
+ },
+ "qa": {
+  "ok": true,
+  "note": "2026-12-23 参考動画（くり返し型）と新しい素材の試作。6場面・31.1秒。返事が流れていく型。昼の場面で返事の猫が同僚の顔に重なったので素材を入れ替え。全場面のコマとサムネイルを目で確認、-14.2 LUFS"
+ }
+}

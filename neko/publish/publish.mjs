@@ -10,6 +10,7 @@ import {
   readJson, writeJson, youtubeClient, sheetsClient, git, usedTopics, jstLabel,
 } from "./common.mjs";
 import { upsertMainSheet } from "./mainsheet.mjs";
+import { syncShortsPlaylist } from "./playlist.mjs";
 // メインで hold の間は予約せず非公開でストック（ユーザーが確かめてから予約する）
 const HOLD = TARGET === "main" && MAIN_SETTINGS.hold === true;
 
@@ -135,6 +136,12 @@ if (!rec.sheet) {
     }
     rec.sheet = true; writeJson(PUBLISHED, pub);
   } catch (e) { console.error("管理シートの記入に失敗（あとで同じコマンドでやり直せます）:", e.message); }
+}
+
+// ---- 5. 再生リスト「shorts動画」に入れる（2026-12-23 ユーザー指示。差し替えた旧版があれば外す。失敗しても毎日の playlist.mjs が入れ直す） ----
+if (TARGET === "main") {
+  try { await syncShortsPlaylist(youtube); }
+  catch (e) { console.error("再生リストへの追加に失敗（node publish/playlist.mjs でやり直せます）:", e.message); }
 }
 
 console.log(rec.thumb && rec.repo && rec.sheet ? `完了: ${SID} → ${rec.videoId}（${rec.hold ? "非公開でストック・予定 " : ""}${jstLabel(rec.publishAt)}${rec.hold ? "" : " 公開"}）` : `一部未完了: ${SID}`);

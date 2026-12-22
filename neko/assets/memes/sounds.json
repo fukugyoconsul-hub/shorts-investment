@@ -1,0 +1,17 @@
+{
+ "note": "素材の音だけ別の曲に差し替えるときの曲（台本の actor に \"sound\": \"名前\"）。たまに使うネタなので、直前7本で使っていたら make_short.py が止める。for＝使える素材の id（踊りの拍に合わせて切り出してある）",
+ "sounds": {
+  "hodomoe-mania": {
+   "file": "youtube/hodomoe-mania.m4a",
+   "offset": 0,
+   "for": [
+    "m732"
+   ],
+   "title": "ホドモエ mania（Hikakin mania × ホドモエシティの音MAD）",
+   "source_url": "https://www.youtube.com/watch?v=t-txYV1GJBc",
+   "cut": "元の動画の47.632〜61.2秒。元の素材の曲とテンポ（135BPM）も調も同じで、この位置から鳴らすと踊りと拍が合う（2026-12-23 実測）",
+   "use": "ホドモエシティ猫が得意げ・ごきげんに踊る場面のネタ（2026-12-23 ユーザー「たまにネタとして挿げ替えてもおもしろいと思う」）",
+   "risk": "ゲームの曲と有名YouTuberの曲・声を組み合わせた作品なので、YouTubeの著作権の申し立て（Content ID）が付くことがある。付いたら使うのをやめて元の音に戻す"
+  }
+ }
+}

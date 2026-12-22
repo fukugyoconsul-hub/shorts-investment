@@ -11,7 +11,7 @@ import hashlib, json, os, pathlib, shutil, subprocess, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent  # neko/
 RAW, ENC = ROOT / "assets/memes/raw", ROOT / "assets/memes/enc"
 MAN = ENC / "manifest.json"
-EXT = {".mp4", ".mov", ".webm"}
+EXT = {".mp4", ".mov", ".webm", ".m4a"}  # .m4a は素材の音の差し替え用の曲（sounds.json。2026-12-23）
 OPENSSL = shutil.which("openssl") or "openssl"
 
 

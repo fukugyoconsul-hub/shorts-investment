@@ -1,18 +1,21 @@
 // 予約の在庫を見て、今回いくつ作るかと、使う投稿枠を出す
 // 使い方: node publish/slots.mjs [--target 6] [--max 3]
 //   → 1行目に JSON {"queued":予約済み本数,"need":今回作る本数,"slots":[ISO...]}
-import { usedTopics, freeSlots, futureCount, jstLabel, readJson, PUBLISHED } from "./common.mjs";
+import { usedTopics, freeSlots, futureCount, jstLabel, readJson, PUBLISHED, SLOT_HOURS_JST } from "./common.mjs";
 
 const arg = (k, d) => {
   const i = process.argv.indexOf(k);
   return i > 0 ? Number(process.argv[i + 1]) : d;
 };
-const TARGET = arg("--target", 6); // 常に3日分（1日2本）を予約しておく
+const TARGET = arg("--target", 6); // 最低でも持っておく本数。上限はない（2026-12-23 ユーザー「最低6本以上キープ。6～7本の数字にこだわらず、何本でもストックしておいてOK」）
 const MAX = arg("--max", 3); // 1回で作る上限
 
 const topics = usedTopics();
 const queued = futureCount(topics);
-const need = Math.max(0, Math.min(TARGET - queued, MAX));
+// 在庫が6本以上あっても、先の日付に飛び飛びで入っていると途中の日が空く。直近の TARGET 本ぶんの枠（メインは6日間）に空きがあれば、その分も作る
+const horizon = Date.now() + (TARGET / SLOT_HOURS_JST.length) * 86400e3;
+const gaps = freeSlots(topics, 99).filter((s) => new Date(s).getTime() <= horizon).length;
+const need = Math.max(0, Math.min(Math.max(TARGET - queued, gaps), MAX));
 const slots = freeSlots(topics, need);
 console.log(JSON.stringify({ queued, need: slots.length, slots }));
 console.log(`予約済み ${queued}本 / 目標 ${TARGET}本 → 今回 ${slots.length}本: ${slots.map(jstLabel).join("、") || "なし"}`);
