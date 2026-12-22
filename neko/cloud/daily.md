@@ -12,6 +12,7 @@
 手順
 1. 数字の更新: その日（日本時間）まだ research/performance.md が更新されていなければ node publish/stats.mjs を実行する（失敗しても続ける）
 2. 在庫を見る: node publish/slots.mjs --target ${NEKO_TARGET:-6} を実行（Bash で環境変数 NEKO_TARGET をそのまま使う）。1行目の JSON の need が今回作る本数、slots が使う投稿枠（ISO）。「途中で止まった投稿あり」と出たら、先にその台本で node publish/publish.mjs stories/<id>.json を実行して残りを終わらせる。need が 0 なら手順6へ
+   在庫は「最低6本以上」で上限はない（2026-12-23 ユーザー）。need は、6本に足りない分と、直近6日間の空いた枠の多いほう。NEKO_TARGET が増えていれば、その分も作ってよい
 3. 1本ずつ作る（slots の古い順。1回の実行で最大3本）:
    a. 話を選ぶ: まず research/seasonal.json を見て、今回使う枠の日付（日本時間）と同じ date で used が null の季節ネタがあれば、それを作ってその枠に入れる（行事の雰囲気が出る背景・セリフ・サムネイルにする。合う背景が無ければ run_log に「欲しい背景」と書き、いちばん近い背景で作る。作ったら used に台本のidを書く）。季節ネタが無い枠は、research/remake_queue.json の todo が残っていれば、その先頭から作る（元の台本 stories/<元のid>.json を読み、話の筋は活かして今のルールで書き直す。新しい番号のidで作り、投稿まで終わったら todo から外して done に {元のid: 新しいid} を足す）。todo が空なら topic_bank.json の used が null のものから。直前2本（published-main.json の新しい順）とジャンルも型も同じにならないものを選ぶ。performance.md で伸びている型・ジャンルを少し多めにする（公開2日未満の数字では判断しない）
    b. ミームを選ぶ: assets/memes/catalog.json の freshness が「現役」を主役に（下火は脇役・一瞬、未確認は背景の脇役だけ、少ないは使わない）。候補は python -X utf8 build/meme_timeline.py build/_memes/tl.jpg <id> <id> ...（表情が分かる大きさの10コマ＋音量。2026-12-22〜）か build/meme_sheet.py で中身と音を見てから ss・dur・until を決める（暗い素材を暗い背景に置かない・まっすぐな切り口は bottom 1920／align で画面の端に隠す。STORY_GUIDE.md の 2026-12-22 の項）（基本は catalog.json の show＝見せ場の ss・dur。見せ場の途中で場面を切らない）（build/_memes/sheet.jpg を Read。黒いコマ・素材の外側の白い余白・不自然な切り口があるものは避ける）。直前2本の主役（最初と最後の場面）と同じミームにしない。ユーザーのお気に入り（assets/memes/favorites.json: ヤパパ猫 m726・会話する2匹の猫 m705/m040 など。2026-12-22「このミーム好きなんだよね。頻度高めで」）は頻度高めに使う: 毎回、気持ちが合う場面があれば1つ入れる（ヤパパ猫＝不満・嘆きを叫ぶ場面、会話する猫＝上司と部下・同僚・友達の会話で、強気＝左のオレンジ・弱気＝右のキジトラ）。お気に入りは直前7本のうち4本まで使える（make_short.py が数える）。合わない場面に無理に入れない
@@ -45,3 +46,7 @@
 - AIで作ったような見た目の素材（つるつるの毛並みで小道具や服を持つ・3Dアニメ調など）は使わない（ユーザー「デザインがAI感満載の素材はなるべく使わない方向性で」）。labels.json の ai: strong は make_short.py が止める。印のない素材でも、見てAIっぽければ使わずに `"ai": "strong"` を書いて catalog.py を流す。allow_ai は使わない
 - seasonal.json に plot があれば、その流れを土台に台本を書く
 - 仮ラベル（auto）の素材を使うときは、meme_sheet.py で中身を見て labels.json の show・note を直し、auto を外してから catalog.py を流す
+
+## 2026-12-23 追加（ユーザーの指示）
+- 投稿したショートは、すべて再生リスト「shorts動画」に入れる。publish.mjs が自動で入れ、この実行の前に playlist.mjs が抜けを埋めている。自分で再生リストを操作しない。「再生リストへの追加に失敗」と出たら node publish/playlist.mjs を1回だけやり直し、それでも失敗なら報告に書く
+- 短い型（15〜35秒の「くり返し→逆転」「質問と返事のくり返し」）も使ってよい。目安は3本に1本まで。作り方と make_short.py の新しい書き方（line・slide・out・sound）は STORY_GUIDE.md の「2026-12-23」の節。長さ55〜65秒・場面10〜14個は約60秒の型のときの決まり

@@ -58,7 +58,8 @@
 - チャンネル: TACグループ（@tac_group・UC9nkp9qN8BBGejL-TppCy5w）。投稿枠は毎日 8:00・16:00（JST）、常に3日分（6本）を予約
 - 定期実行「【毎日】猫ミームショートを作ってTACグループに予約投稿」（neko-meme-daily-production、毎日10:30・21:30）: 在庫が6本を切った分だけ、ネタ帳 → 台本 → 書き出し → コマとサムネイルを目で確認 → 予約投稿。手順と禁止事項は research/STORY_GUIDE.md
 - ネタ帳: research/topic_bank.json（使ったら used に台本の id。10本を切ったら足す）
-- 在庫と投稿枠: `node publish/slots.mjs [--target 6] [--max 3]`
+- 再生リスト: `node publish/playlist.mjs [--dry]`（公開中のショート全部＋予約中を「shorts動画」に入れる。publish.mjs と毎日の実行からも動く。2026-12-23）
+- 在庫と投稿枠（最低6本・上限なし。2026-12-23）: `node publish/slots.mjs [--target 6] [--max 3]`
 - 予約投稿: `node publish/publish.mjs stories/<id>.json --slot <ISO>`（台本の qa.ok が true でないと上げない。同じ台本は2回上げない。途中で止まったら同じコマンドで続き）。やること: 動画（カテゴリ エンタメ・予約公開）→ サムネイル（JPEG）→ クラウドの在庫 C:\video-projects\tac-group-repo の content/used-topics.json に style:"neko" で追記して push → 管理シート（TACグループタブ）に「予約済み」で記入。記録は publish/published.json
 - 予約日時の付け替え: `node publish/reschedule.mjs <videoId>=<ISO> ... [--dry]`（YouTube・管理シートE列・used-topics.json・published.json をまとめて直す。シートE列はクラウドの公開確認が見るので、YouTubeだけ直すと「エラー」になる）
 - 旧形式の残り（2026-12-17 ユーザー指示「旧型式6本も、6本が無くなるまでは1日あたり1本ずつ同時に投稿」）: 12/17 8:00 のあと 12/18〜12/22 の 12:00 に1日1本。猫ミームは同じ期間も 8:00・16:00。slots.mjs の在庫は猫ミームだけ数える
