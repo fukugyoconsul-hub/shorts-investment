@@ -945,30 +945,6 @@
     "slot": "2026-12-28T03:00:00.000Z",
     "deletedAt": "2026-12-22T17:22:05.971Z"
   },
-  "026_ganjitsu": {
-    "videoId": "BiaBQFLJ6UY",
-    "publishAt": "2027-01-01T03:00:00.000Z",
-    "title": "元日、相場が休みでやることがないトレーダーの1日 #猫ミーム",
-    "format": "1日の流れ",
-    "genre": "FX",
-    "memes": [
-      "m154",
-      "m050",
-      "m363",
-      "m282",
-      "m121",
-      "m362",
-      "m596",
-      "m480",
-      "m623",
-      "m262"
-    ],
-    "uploadedAt": "2026-12-22T17:49:44.892Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true,
-    "sheetStatus": "公開予約"
-  },
   "019_xmas_bocchi@1a5NPt6wI44": {
     "videoId": "1a5NPt6wI44",
     "publishAt": "2026-12-24T03:00:00.000Z",
@@ -1547,6 +1523,37 @@
       "m067"
     ],
     "uploadedAt": "2026-12-23T08:05:21.345Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "adaUvf3Zdbg"
+  },
+  "026_ganjitsu@BiaBQFLJ6UY": {
+    "videoId": "BiaBQFLJ6UY",
+    "publishAt": "2027-01-01T03:00:00.000Z",
+    "title": "元日、相場が休みでやることがないトレーダーの1日 #猫ミーム",
+    "format": "1日の流れ",
+    "genre": "FX",
+    "memes": [
+      "m154",
+      "m050",
+      "m363",
+      "m282",
+      "m121",
+      "m362",
+      "m596",
+      "m480",
+      "m623",
+      "m262"
+    ],
+    "uploadedAt": "2026-12-22T17:49:44.892Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "replaced": true,
+    "replacedAt": "2026-12-23T08:05:41.008Z",
+    "slot": "2027-01-01T03:00:00.000Z"
   }
 }
