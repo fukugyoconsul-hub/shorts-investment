@@ -34,6 +34,11 @@ jobs:
         with:
           node-version: 22
 
+      - name: Check production mode
+        # paused = TACグループは停止中(2026-12-23〜)。予約済みの動画の公開確認とシートの更新だけ行い、在庫の警告・コメント・再生リスト・過去動画の修正は行わない
+        id: mode
+        run: echo "mode=$(node -p "require('./content/production-mode.json').mode")" >> "$GITHUB_OUTPUT"
+
       - name: Install dependencies
         run: npm ci
 
@@ -48,6 +53,7 @@ jobs:
 
       - name: Verify YouTube token belongs to the correct channel
         id: channel
+        if: steps.mode.outputs.mode != 'paused'
         run: node scripts/verify-channel.mjs
         continue-on-error: true
 
@@ -57,6 +63,7 @@ jobs:
 
       - name: Check remaining buffer of scheduled videos
         id: buffer
+        if: steps.mode.outputs.mode != 'paused'
         run: node scripts/check-buffer.mjs
         continue-on-error: true
 
@@ -69,6 +76,7 @@ jobs:
 
       - name: Post promo comment on published videos
         id: promo
+        if: steps.mode.outputs.mode != 'paused'
         run: node scripts/post-promo-comment.mjs
         continue-on-error: true
 
@@ -78,6 +86,7 @@ jobs:
 
       - name: Add videos to series playlists
         id: series
+        if: steps.mode.outputs.mode != 'paused'
         run: node scripts/add-to-series.mjs
         continue-on-error: true
 
@@ -87,6 +96,7 @@ jobs:
 
       - name: Fix category, language and irrelevant hashtags on past videos
         id: fixmeta
+        if: steps.mode.outputs.mode != 'paused'
         run: node scripts/fix-past-metadata.mjs
         continue-on-error: true
 
@@ -96,6 +106,7 @@ jobs:
 
       - name: Check latest Weekly Genre Research run
         id: weekly
+        if: steps.mode.outputs.mode != 'paused'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

@@ -45,12 +45,15 @@ jobs:
           MODE=$(node -e "const fs=require('fs');const p='content/production-mode.json';console.log(fs.existsSync(p)?JSON.parse(fs.readFileSync(p,'utf8')).mode:'cloud')")
           echo "mode=$MODE"
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
-          case "$MODE" in neko*) echo "old=false" >> "$GITHUB_OUTPUT" ;; *) echo "old=true" >> "$GITHUB_OUTPUT" ;; esac
+          case "$MODE" in neko*|paused) echo "old=false" >> "$GITHUB_OUTPUT" ;; *) echo "old=true" >> "$GITHUB_OUTPUT" ;; esac
+          # paused = TACグループは停止中(2026-12-23〜)。集計・SEOの書き直しも行わない。メインの週次リサーチ(neko-weekly)は続ける
 
       - name: Refresh main channel video list (for related-video links)
+        if: steps.mode.outputs.mode != 'paused'
         run: node scripts/fetch-main-channel-videos.mjs
 
       - name: Track video performance
+        if: steps.mode.outputs.mode != 'paused'
         run: node scripts/track-performance.mjs
 
       - name: Weekly PDCA (goal - a recent video with 10k+ views)
@@ -74,9 +77,11 @@ jobs:
         continue-on-error: true  # 2026-12-14 Claudeの答えのJSONが崩れて止まり、記録の保存まで飛ばされたため
 
       - name: Fetch impressions/CTR reports if available
+        if: steps.mode.outputs.mode != 'paused'
         run: node scripts/track-reach.mjs
 
       - name: Auto-retry SEO for underperforming videos
+        if: steps.mode.outputs.mode != 'paused'
         run: node scripts/auto-retry-seo.mjs
 
       - name: Commit updated data

@@ -204,3 +204,11 @@ FX(kaisetsu) / テクニカル(kaisetsu) / ファンダメンタルズ(kaisetsu)
 
 - 2026-12-17 夜: ユーザー指示「クラウド上で全て自動化させてください」で、猫ミームの作成もクラウドに移した。content/production-mode.json を neko-cloud にし、daily-pipeline.yml(1日4回・外部トリガーあり)が .github/workflows/neko.yml(task=daily)を、weekly-research.yml が同じく task=weekly を呼ぶ。Claude Code が neko/cloud/daily.md・weekly.md の手順で、台本→書き出し→コマとサムネイルを目で確認→予約投稿・週次リサーチを行う。ミーム素材は neko/assets/memes/enc/ に1本ずつ暗号化して置き(鍵は GOOGLE_CLIENT_SECRET_JSON から作る)、実行時だけ戻す。フォントは Noto Sans CJK JP Black。実行の記録は neko/research/run_log.md。手元PCの定期実行は止めた
 - 2026-12-17 夜: ユーザーの了承（「再生リストを作る」）で、猫ミームのシリーズ再生リスト「猫ミームで見る お金と仕事のあるある」（公開）を scripts/series.json に足した。watchdog の add-to-series.mjs が公開予定の動画も含めて自動で入れる（非公開のうちは視聴者に見えない）。入れる順を公開日時の古い順に変え、既に入っていた8本も公開順に並べ直した
+
+## 12. TACグループの自動運用を停止中(2026-12-23〜)
+
+- ユーザー指示「一旦こっちから再開の指示があるまではTACグループは止めていいや」。`content/production-mode.json`の`mode`を`paused`にした
+- 止まるもの: 動画の作成と予約投稿、案内コメント、シリーズへの追加、過去動画の修正、SEOの書き直し、集計、ジャンルとトレンドの調査、在庫不足の警告
+- 動くもの: 予約済みの動画の公開確認と管理シートの更新(watchdog)、メインチャンネルの動物ミーム(neko.yml の daily・weekly)
+- `daily-pipeline.yml`・`weekly-research.yml`は無効にしない(メインの動物ミームを呼んでいるため)
+- 再開: ユーザーの指示があったら`mode`を`cloud`に戻す。次の定時実行(14:13・20:13・2:13・8:13)で在庫6本まで作り直す

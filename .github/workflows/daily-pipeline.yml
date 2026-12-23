@@ -21,7 +21,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # 作り方の切り替え(content/production-mode.json)。neko-cloud = 猫ミームをクラウドで作る(2026-12-17〜)、neko-local = 猫ミームを手元のPCで作る、それ以外 = 旧形式
+  # 作り方の切り替え(content/production-mode.json)。neko-cloud = 猫ミームをクラウドで作る(2026-12-17〜)、neko-local = 猫ミームを手元のPCで作る、paused = TACグループは停止中(何も作らない。2026-12-23〜)、それ以外 = 旧形式
+  # このワークフロー自体は無効にしないこと(メインチャンネルの動物ミーム=下の neko も止まる)
   mode:
     runs-on: ubuntu-latest
     outputs:
@@ -51,7 +52,7 @@ jobs:
 
   run-pipeline:
     needs: mode
-    if: ${{ !startsWith(needs.mode.outputs.mode, 'neko') }}
+    if: ${{ !startsWith(needs.mode.outputs.mode, 'neko') && needs.mode.outputs.mode != 'paused' }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:

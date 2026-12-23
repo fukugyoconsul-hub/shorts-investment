@@ -113,9 +113,14 @@ log("========== パイプライン開始(バッファチェック) ==========");
 // 猫ミームはローカルPC(C:\video-projects\neko-meme-shorts)で作って予約投稿し、used-topics.jsonにstyle:"neko"で記録する。
 // content/production-mode.json の mode が "neko-local" の間は、ここで旧形式(ナレーション解説)の動画を作らない。
 // 元に戻すときは mode を "cloud" にする。
+// mode が "paused" の間はTACグループの自動運用そのものを停止中(2026-12-23 ユーザー指示)。
 {
   const modePath = path.join(root, "content", "production-mode.json");
   const mode = fs.existsSync(modePath) ? JSON.parse(fs.readFileSync(modePath, "utf-8")).mode : "cloud";
+  if (mode === "paused") {
+    log("TACグループの自動運用は停止中のため、動画を作りません(content/production-mode.json)");
+    process.exit(0);
+  }
   if (String(mode).startsWith("neko")) {
     log(`猫ミームショートに切り替え済み(${mode})のため、ここでは旧形式の動画を作りません(content/production-mode.json)`);
     process.exit(0);
