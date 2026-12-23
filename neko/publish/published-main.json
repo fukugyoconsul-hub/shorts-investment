@@ -1029,34 +1029,6 @@
     "slot": "2026-12-31T03:00:00.000Z",
     "deletedAt": "2026-12-22T22:49:48.938Z"
   },
-  "025_oomisoka": {
-    "videoId": "adaUvf3Zdbg",
-    "publishAt": "2026-12-31T03:00:00.000Z",
-    "title": "大晦日に1年分のFXの損益を見てしまった独身トレーダー #猫ミーム",
-    "format": "1日の流れ",
-    "genre": "FX",
-    "ending": "共感",
-    "memes": [
-      "m652",
-      "m044",
-      "m478",
-      "m280",
-      "m437",
-      "m006",
-      "m374",
-      "m128",
-      "m631",
-      "m633",
-      "m653",
-      "m067"
-    ],
-    "uploadedAt": "2026-12-22T22:43:25.519Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true,
-    "sheetStatus": "公開予約",
-    "swapOf": "ziuHGEHCmKQ"
-  },
   "016_waribkan@fcbyR6N5g00": {
     "videoId": "fcbyR6N5g00",
     "publishAt": "2026-12-23T03:00:00.000Z",
@@ -1516,6 +1488,41 @@
       "m727"
     ],
     "uploadedAt": "2026-12-23T08:04:55.014Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "kHBdSgLw8yU"
+  },
+  "025_oomisoka@adaUvf3Zdbg": {
+    "videoId": "adaUvf3Zdbg",
+    "publishAt": "2026-12-31T03:00:00.000Z",
+    "title": "大晦日に1年分のFXの損益を見てしまった独身トレーダー #猫ミーム",
+    "format": "1日の流れ",
+    "genre": "FX",
+    "ending": "共感",
+    "memes": [
+      "m652",
+      "m044",
+      "m478",
+      "m280",
+      "m437",
+      "m006",
+      "m374",
+      "m128",
+      "m631",
+      "m633",
+      "m653",
+      "m067"
+    ],
+    "uploadedAt": "2026-12-22T22:43:25.519Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "ziuHGEHCmKQ",
+    "replaced": true,
+    "replacedAt": "2026-12-23T08:05:15.574Z",
+    "slot": "2026-12-31T03:00:00.000Z"
   }
 }
