@@ -120,6 +120,18 @@ if len(_mild) > 2: print("注意: 少しAIっぽい素材が " + str(len(_mild))
 for _b in story["beats"]:
     for _a in _b["actors"]: resolve(_a)
 if story.get("thumb", {}).get("actor"): resolve(story["thumb"]["actor"])
+# 音が途中から始まる場面を止める（2026-12-23 ユーザー「ここの音源が途中から始まっている感じで少し変」。021 の Happy Cat が歌の1.2秒目から鳴っていた）
+#   直し方: ①口の動きと音が合う素材（鳴く・話す）は ss を候補の秒にずらす ②曲や環境音は、絵の ss はそのままで "snd_ss": 秒 を書き、音だけ頭から流す
+#           ③切れ目の無い音（いびき・ざわめき）は "snd_fade": 0.3 でゆっくり入れる ④聞いても自然だと分かっているときだけ "mid_ok": "理由"
+import audio_heads as _ah
+_mid = []
+for _n, _b in enumerate(story["beats"], 1):
+    for _a in _b["actors"]:
+        if _a.get("mute") or _a.get("sound") or _a.get("snd_fade") or _a.get("mid_ok"): continue
+        _s = float(_a.get("snd_ss", _a.get("ss", 0)))
+        _m, _c = _ah.check(ROOT / "assets/memes/raw" / _a["file"], _s)
+        if _m: _mid.append(f"  場面{_n} {_a.get('id')}: {_s}秒は音の途中。近くの音の頭: {'・'.join(map(str, _c))}")
+if _mid: sys.exit("止めました: ミームの音が途中から始まる場面があります\n" + "\n".join(_mid) + "\n  鳴く・話す素材は ss をその秒に、曲や環境音は \"snd_ss\" に書いて音だけ頭から流す（build/audio_heads.py で波形を見られる）")
 
 def run(args, **kw):
     r = subprocess.run([FF, "-hide_banner", "-v", "error", "-y"] + args, capture_output=True, text=True, encoding="utf-8", errors="ignore", **kw)
@@ -357,6 +369,7 @@ segs = []; t_acc = 0.0; windows = []
 for bi, beat in enumerate(story["beats"], 1):
     dur = beat["dur"]; windows.append((t_acc, t_acc + dur)); t_acc += dur
     out = WORK / f"beat{bi:02d}.mp4"; segs.append(out)
+    if "--join-only" in sys.argv and out.exists(): continue  # 場面は作り直さず、つなぎと音量だけやり直す（台本を変えたときは付けない）
     placed = []
     for a in beat["actors"]:
         at = a.get("at", 0.0); need = min(a.get("out", dur), dur) - at
@@ -420,6 +433,9 @@ for bi, beat in enumerate(story["beats"], 1):
             if not sf.exists(): raise SystemExit(f"差し替えの曲のファイルがありません: {sf}")
             p["snd_args"] = ["-ss", f"{sd.get('offset', 0) + a.get('ss', 0):.3f}", "-t", f"{p['need']:.3f}", "-i", str(sf)]; p["snd_in"] = nin; nin += 1
             args += p["snd_args"]
+        elif "snd_ss" in a and not a.get("mute"):  # 絵は ss から、音だけ snd_ss から（曲の頭から流す。2026-12-23）
+            p["snd_args"] = ["-ss", f"{a['snd_ss']}", "-t", f"{p['need']:.3f}", "-i", str(ROOT / "assets/memes/raw" / a["file"])]; p["snd_in"] = nin; nin += 1
+            args += p["snd_args"]
     fc = []; cur = "[0:v]"; n_act = len(placed)
     for i, (a, p) in enumerate(placed, 1):
         at = a.get("at", 0.0); bx, by, bw, bh = p["box"]
@@ -465,8 +481,9 @@ for bi, beat in enumerate(story["beats"], 1):
         L = None if mute else loudness(seg_args); g = (a.get("lufs", -16) - L) if L is not None and L > -60 else 0
         if mute: g = -120  # 音を消す（2匹を同時に出し、聞き手の側は黙らせる。2026-12-19）
         ms = int(a.get("at", 0) * 1000)
+        fi = f",afade=t=in:st=0:d={a['snd_fade']}" if a.get("snd_fade") else ""
         fo = f",atrim=0:{p['need']:.3f},afade=t=out:st={max(p['need'] - 0.08, 0):.3f}:d=0.08" if a.get("out") else ""  # 途中でいなくなるときに音がプツッと切れないように
-        fc.append(f"[{p.get('snd_in', i)}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,volume={g:.2f}dB{fo},adelay={ms}|{ms},apad,atrim=0:{dur}[aa{i}]"); amix.append(f"[aa{i}]")
+        fc.append(f"[{p.get('snd_in', i)}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,volume={g:.2f}dB{fi}{fo},adelay={ms}|{ms},apad,atrim=0:{dur}[aa{i}]"); amix.append(f"[aa{i}]")
     if amix:
         fc.append("".join(amix) + f"amix=inputs={len(amix)}:normalize=0:duration=longest,atrim=0:{dur}[aout]")
     else:
@@ -487,7 +504,11 @@ def density(seg):
     # 1秒以上静かな所がある場面は BGM を流す（音の割合が高くても。2026-12-18: 006 の1場面目が1.3秒静かだった）。曲入りのミームは途切れないので当たらない
     return min(sum(1 for x in v if x > -35) / len(v), 0.59 if best >= 10 else 1)
 lst = WORK / "concat.txt"; lst.write_text("".join(f"file '{s.as_posix()}'\n" for s in segs), encoding="utf-8")
-cat = WORK / "concat.mp4"; run(["-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(cat)])
+# 絵はそのままつなぎ、音は場面ごとにぴったりの長さに切ってからつなぐ（AACのままつなぐと場面ごとに最大0.04秒ずつ余り、最後は音が0.3秒遅れて前の場面の音がはみ出していた。2026-12-23）
+cat = WORK / "concat.mp4"; _n = len(segs)
+_fa = ";".join(f"[{i + 1}:a]aresample=48000:async=1:first_pts=0,aformat=sample_fmts=fltp:channel_layouts=stereo,apad,atrim=0:{b['dur']},asetpts=N/SR/TB[s{i}]" for i, b in enumerate(story["beats"]))
+run(["-f", "concat", "-safe", "0", "-i", str(lst)] + [x for sg in segs for x in ("-i", str(sg))]
+    + ["-filter_complex", _fa + ";" + "".join(f"[s{i}]" for i in range(_n)) + f"concat=n={_n}:v=0:a=1[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", str(cat)])
 total = t_acc; final = ROOT / "renders" / f"{SID}.mp4"
 bg = story.get("bgm")
 if bg and bg.get("beats") == "auto":
