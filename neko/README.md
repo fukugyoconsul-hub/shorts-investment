@@ -61,6 +61,7 @@
 - 再生リスト: `node publish/playlist.mjs [--dry]`（公開中のショート全部＋予約中を「shorts動画」に入れる。publish.mjs と毎日の実行からも動く。2026-12-23）
 - 在庫と投稿枠（最低6本・上限なし。2026-12-23）: `node publish/slots.mjs [--target 6] [--max 3]`
 - 予約投稿: `node publish/publish.mjs stories/<id>.json --slot <ISO>`（台本の qa.ok が true でないと上げない。同じ台本は2回上げない。途中で止まったら同じコマンドで続き）。やること: 動画（カテゴリ エンタメ・予約公開）→ サムネイル（JPEG）→ クラウドの在庫 C:\video-projects\tac-group-repo の content/used-topics.json に style:"neko" で追記して push → 管理シート（TACグループタブ）に「予約済み」で記入。記録は publish/published.json
+- 差し替え: `node publish/swap.mjs stories/<id>.json`（同じ日時に上げ直す）。**古い版は非公開で残るので、同じ回のうちに一覧をユーザーに見せ、了承を得て消すまでを1セットにする**（2026-12-23 ユーザー指示「重複してしまうので古いほうは削除すること」）。洗い出しは `node build/_list_private.mjs --api`、消すときは build/_delete_old8.mjs を手本に、確認したIDだけの専用スクリプトで先に --dry
 - 予約日時の付け替え: `node publish/reschedule.mjs <videoId>=<ISO> ... [--dry]`（YouTube・管理シートE列・used-topics.json・published.json をまとめて直す。シートE列はクラウドの公開確認が見るので、YouTubeだけ直すと「エラー」になる）
 - 旧形式の残り（2026-12-17 ユーザー指示「旧型式6本も、6本が無くなるまでは1日あたり1本ずつ同時に投稿」）: 12/17 8:00 のあと 12/18〜12/22 の 12:00 に1日1本。猫ミームは同じ期間も 8:00・16:00。slots.mjs の在庫は猫ミームだけ数える
 - 認証: TACグループ自動運用のフォルダ（OneDrive\ドキュメント\claude-file\shorts-investment）の client_secret.json・youtube-token.json・service-account.json をその場で読むだけ（コピーしない）
