@@ -619,34 +619,6 @@
     "slot": "2026-12-26T03:00:00.000Z",
     "deletedAt": "2026-12-22T12:14:50.961Z"
   },
-  "017_ichiman": {
-    "videoId": "8icw7gppDto",
-    "publishAt": "2026-12-26T03:00:00.000Z",
-    "title": "1万円もらったら？世代別のリアルな使い道 #猫ミーム",
-    "format": "比較",
-    "genre": "男女・年齢別",
-    "memes": [
-      "m593",
-      "m594",
-      "m018",
-      "m692",
-      "m144",
-      "m726",
-      "m501",
-      "m093",
-      "m637",
-      "m691",
-      "m634",
-      "m322",
-      "m514"
-    ],
-    "uploadedAt": "2026-12-22T12:12:13.100Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true,
-    "sheetStatus": "公開予約",
-    "swapOf": "6nf4mKlmuy0"
-  },
   "018_yukyu@GOoMzHdx55U": {
     "videoId": "GOoMzHdx55U",
     "publishAt": "2026-12-27T03:00:00.000Z",
@@ -1394,6 +1366,41 @@
       "m713"
     ],
     "uploadedAt": "2026-12-23T01:48:59.371Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "3x3PwIcwa2Y"
+  },
+  "017_ichiman@8icw7gppDto": {
+    "videoId": "8icw7gppDto",
+    "publishAt": "2026-12-26T03:00:00.000Z",
+    "title": "1万円もらったら？世代別のリアルな使い道 #猫ミーム",
+    "format": "比較",
+    "genre": "男女・年齢別",
+    "memes": [
+      "m593",
+      "m594",
+      "m018",
+      "m692",
+      "m144",
+      "m726",
+      "m501",
+      "m093",
+      "m637",
+      "m691",
+      "m634",
+      "m322",
+      "m514"
+    ],
+    "uploadedAt": "2026-12-22T12:12:13.100Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "6nf4mKlmuy0",
+    "replaced": true,
+    "replacedAt": "2026-12-23T01:49:15.438Z",
+    "slot": "2026-12-26T03:00:00.000Z"
   }
 }
