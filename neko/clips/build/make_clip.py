@@ -74,11 +74,13 @@ class Clip:
             else:
                 q = s.seq(B, sh); p = s.slide([n for a, n in q if t >= a - .04 or a == B['t0']][-1]); bs = [s.box(n) for _, n in q]; fb = [min(z[0] for z in bs) - 24, min(z[1] for z in bs) - 24, max(z[2] for z in bs) + 24, max(z[3] for z in bs) + 24]
             a = sh.get('box') or fb
-            iw, ih = still(p).size; full = 'box' not in sh and a[0] <= 0 and a[1] <= 0 and a[2] >= iw and a[3] >= ih   # 画面いっぱいの写真
+            iw, ih = still(p).size; a = [max(0, a[0]), max(0, a[1]), min(iw, a[2]), min(ih, a[3])]; full = 'box' not in sh and max(a[2] - a[0], (a[3] - a[1]) * W / h) * h / W > ih   # 横いっぱいのスライド・写真は、帯を細くして全体を見せる
             if full: a = [0, 0, iw, ih]
             if (sh.get('box') or full) and not sh.get('to'): h1 = int(min(h, max(300, W * (a[3] - a[1]) / (a[2] - a[0])))); y += (h - h1) // 2; h = h1   # 横長の範囲は、帯を細くして余計な所を映さない
-            B['y'] = y; v1 = s.view(a, h); v0 = (v1[0], v1[1], v1[2] * (.94 if full else 1.07))
-            if sh.get('to'): v0, v1 = v1, s.view(sh['to'], h)
+            B['y'] = y
+            def inside(v): cw = min(v[2], iw, ih * W / h); ch = cw * h / W; return min(max(v[0], cw / 2), iw - cw / 2), min(max(v[1], ch / 2), ih - ch / 2), cw   # スライドの外を映さない
+            v1 = inside(s.view(a, h)); v0 = inside((v1[0], v1[1], v1[2] * 1.07)); v0 = v0 if v0[2] > v1[2] * 1.02 else (v1[0], v1[1], v1[2] * .94)
+            if sh.get('to'): v0, v1 = v1, inside(s.view(sh['to'], h))
             im.paste(blurbg(p, sh.get('dark', .66)), (0, 0)); c = Cam(p, v0, v1, W, h); k = (t - s.T(B, sh.get('to_at'), .15)) / (sh.get('to_sec', .8) if sh.get('to') else max(.1, B['t1'] - B['t0'])); c.draw(im, y, k, sh.get('fill', '#0a3a26')); B['h'] = h; col = LINE['photo' if sh.get('photo') else 'slide']; d.rectangle((0, y - 8, W, y), fill=col); d.rectangle((0, y + h, W, y + h + 8), fill=col); return c
         bgp = sh.get('bg') or s.seq(B, {})[0][1]; im.paste(blurbg(s.slide(bgp), .74, '#04102a'), (0, 0))
         if 'card' in sh: s.card(im, B, sh['card'], t)
@@ -93,7 +95,7 @@ class Clip:
         for i, (a, tx) in enumerate(R):
             q = t - s.T(B, a)
             if q < 0: continue
-            k = outc(q / .3); hot = i == max(j for j, (z, _) in enumerate(R) if t >= s.T(B, z)); put(im, rrect(1000, g - 24, 26, '#7a1020' if hot else '#0d1b3d', '#ffe100' if hot else '#5a6b99', 6), W / 2 - 80 * (1 - k), y + i * g, 1, k); sp = text(tx, 74, 9); put(im, sp, W / 2 - 80 * (1 - k), y + i * g, min(1, 950 / sp.width), k)
+            k = outc(q / .3); hot = c.get('hot') is not False and i == max(j for j, (z, _) in enumerate(R) if t >= s.T(B, z)); put(im, rrect(1000, g - 24, 26, '#7a1020' if hot else '#0d1b3d', '#ffe100' if hot else '#5a6b99', 6), W / 2 - 80 * (1 - k), y + i * g, 1, k); sp = text(tx, 74, 9); put(im, sp, W / 2 - 80 * (1 - k), y + i * g, min(1, 950 / sp.width), k)
 
     def choice(s, im, B, c, t):
         """二択の札。items: [["A", "無条件で\\n100万円もらえる"], …]  at: 出す時（1つずつ）  win: 光らせる札  win_at"""
@@ -269,6 +271,9 @@ def check(c):
         if o['src'] == j['src'] and not c.silent:
             u = {m for b in o['beats'] for x in b.get('say', []) for m in (range(x[0][0], x[0][1] + 1) if isinstance(x[0], list) else [x[0]])}; r = len(u & used) / max(1, len(used)); r > .3 and bad.append(f"{o['id']} と同じ所を{r:.0%}使っている（30%まで）")
         if o['upload']['title'] == j['upload']['title']: bad.append(f"題名が {o['id']} と同じ")
+    pc = NEKO / 'publish' / 'published-clips.json'
+    if pc.exists():   # 直前の切り抜きと同じBGMにしない
+        L = sorted((r['publishAt'], r.get('bgm'), k) for k, r in json.loads(pc.read_text(encoding='utf-8')).items() if k != c.id and not r.get('deletedAt')); L and L[-1][1] == j['bgm']['file'] and bad.append(f"BGM が直前の切り抜き {L[-1][2]} と同じ")
     u = j['upload']; tl = len(u['title']); tl > 60 and bad.append(f'題名が{tl}文字（60文字まで）'); re.search('[<>]', u['title']) and bad.append('題名に < > は使えない')
     3 <= len(u['hashtags']) <= 8 or bad.append('hashtags は3〜8個'); all(h.startswith('#') for h in u['hashtags']) or bad.append('hashtags は # から始める'); u.get('note') or bad.append('upload.note（概要欄のひとこと解説）が無い')
     for z in used:   # 文の途中で切れていないか

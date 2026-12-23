@@ -214,18 +214,6 @@ jobs:
             --output-format stream-json --verbose \
             | jq -r --unbuffered 'if .type=="assistant" then (.message.content[]? | if .type=="text" then "💬 " + .text elif .type=="tool_use" then "🔧 " + .name + " " + ((.input.command // .input.file_path // .input.query // .input.url // "") | tostring | .[0:240]) else empty end) elif .type=="result" then "=== 結果 ===\n" + (.result // "") else empty end'
 
-      - uses: actions/upload-artifact@v4
-        if: always() && (inputs.task == 'clip-trial' || inputs.task == 'clip')
-        with:
-          name: clip
-          retention-days: 14
-          if-no-files-found: warn
-          path: |
-            neko/clips/renders/clip_*.mp4
-            neko/clips/renders/clip_*_thumbnail.png
-            neko/clips/renders/clip_*_sheet.jpg
-            neko/clips/scripts/
-
       - name: Render given clips again and schedule them
         if: inputs.task == 'clip-publish'
         env:
@@ -240,6 +228,18 @@ jobs:
             node publish/clip.mjs "$s" --slot "$slot" | tee /tmp/clip.log
             grep -q "一部未完了" /tmp/clip.log && node publish/clip.mjs "$s" || true
           done
+
+      - uses: actions/upload-artifact@v4
+        if: always() && startsWith(inputs.task, 'clip')
+        with:
+          name: clip
+          retention-days: 14
+          if-no-files-found: warn
+          path: |
+            neko/clips/renders/clip_*.mp4
+            neko/clips/renders/clip_*_thumbnail.png
+            neko/clips/renders/clip_*_sheet.jpg
+            neko/clips/scripts/
 
       - name: Weekly research (Claude Code)
         if: inputs.task == 'weekly'

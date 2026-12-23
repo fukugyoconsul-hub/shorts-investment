@@ -6,6 +6,7 @@
 
 手順
 1. `node publish/clip_slots.mjs` を実行。1行目の need が 0 なら、作らずに手順7へ（環境変数 CLIP_TRIAL が 1 のときは need が 0 でも試し作りをする）
+1b. 控えの確認: clips/scripts/ に qa.ok が true で、まだ published-clips.json に無い台本があり、直前の切り抜きと kind が違えば、新しく作らずにそれを書き出して（`bank.py get` → `make_clip.py`）、一覧を見て、手順6へ。kind が同じなら控えのまま残し、別の kind の題材で新しく作る（CLIP_TRIAL が 1 のときはこの手順を飛ばす）
 2. 題材を1つ選ぶ: queue.json の優先順で、まだ切り抜いていない横動画。直前の切り抜きと同じ kind は続けない（理論・雑学が続くときは、手法・人物・操作方法も混ぜる）。直前の切り抜きと同じBGMも使わない
 3. `python -X utf8 clips/build/bank.py get <番号>` → `show <番号>`。句の一覧を最後まで読み、スライドの一覧画像を Read で見る。何を見せて何を伏せるかを決める（GUIDE.md の表）。見返されている所が伏せる側に入るとなおよい
 4. 台本 clips/scripts/clip_<英小文字の短い名前>.json を書く。`--check` と `--snap` を回して直す（コマの一覧は必ず Read で見る。スライドの座標は bank.py slide で測る。目分量で書かない）

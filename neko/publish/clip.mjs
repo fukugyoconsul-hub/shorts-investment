@@ -20,7 +20,7 @@ if (c.beats) { // clips/ の台本
   const L = readJson(path.join(ROOT, "clips", "bank", String(c.src), "bank.json")).long, R = path.join(ROOT, "clips", "renders");
   const bgm = fs.readFileSync(path.join(ROOT, "assets", "bgm", "INDEX.md"), "utf-8").split("\n").find((l) => l.includes(`raw/bgm/${c.bgm.file}.m4a`))?.match(/`(BGM: [^`]+)`/)?.[1];
   const k = process.argv.indexOf("--slot");
-  c = { id: c.id, video: path.join(R, `${c.id}.mp4`), thumb: path.join(R, `${c.id}_thumbnail.png`), slot: k > 0 ? new Date(process.argv[k + 1]).toISOString() : readJson(CLIPS, {})[c.id]?.publishAt, ...c.upload, longId: L.id, longTitle: L.title, credits: bgm ? [bgm] : [] };
+  c = { id: c.id, video: path.join(R, `${c.id}.mp4`), thumb: path.join(R, `${c.id}_thumbnail.png`), slot: k > 0 ? new Date(process.argv[k + 1]).toISOString() : readJson(CLIPS, {})[c.id]?.publishAt, ...c.upload, bgm: c.bgm.file, longId: L.id, longTitle: L.title, credits: bgm ? [bgm] : [] };
   if (!c.slot) fail("--slot <公開日時のISO> を付ける");
 }
 const TPL = c.template ?? path.join(ROOT, "publish", "description-template.md");
@@ -45,7 +45,7 @@ if (!rec) {
   const res = await youtube.videos.insert({ part: ["snippet", "status"], requestBody: {
     snippet: { title: c.title, description, tags: c.tags, categoryId: "27", defaultLanguage: "ja", defaultAudioLanguage: "ja" },
     status: { privacyStatus: "private", publishAt: c.slot, selfDeclaredMadeForKids: false } }, media: { body: fs.createReadStream(c.video) } });
-  rec = pub[c.id] = { videoId: res.data.id, publishAt: c.slot, title: c.title, longId: c.longId, related: false, uploadedAt: new Date().toISOString() };
+  rec = pub[c.id] = { videoId: res.data.id, publishAt: c.slot, title: c.title, longId: c.longId, related: false, ...(c.bgm ? { bgm: c.bgm } : {}), uploadedAt: new Date().toISOString() };
   writeJson(CLIPS, pub); console.log("OK: https://youtube.com/shorts/" + rec.videoId);
 }
 const step = async (k, name, fn) => { if (rec[k]) return; try { const r = await fn(); rec[k] = true; writeJson(CLIPS, pub); console.log("OK:", name, r ?? ""); } catch (e) { console.error(name + "に失敗（同じコマンドでやり直せます）:", e.message); } };
