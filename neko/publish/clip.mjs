@@ -9,6 +9,7 @@ import { spawnSync } from "node:child_process";
 import { ROOT, TARGET, readJson, writeJson, youtubeClient, jstLabel } from "./common.mjs";
 import { upsertMainSheet } from "./mainsheet.mjs";
 import { SHORTS_PLAYLIST } from "./playlist.mjs";
+import { setShortsThumb } from "./shorts_thumb.mjs";
 export const CLIPS = path.join(ROOT, "publish", "published-clips.json");
 const fail = (m) => { console.error("止めました: " + m); process.exit(1); };
 if (TARGET !== "main") fail("NEKO_CHANNEL=main を付ける");
@@ -38,9 +39,7 @@ if (!rec) {
   writeJson(CLIPS, pub); console.log("OK: https://youtube.com/shorts/" + rec.videoId);
 }
 const step = async (k, name, fn) => { if (rec[k]) return; try { const r = await fn(); rec[k] = true; writeJson(CLIPS, pub); console.log("OK:", name, r ?? ""); } catch (e) { console.error(name + "に失敗（同じコマンドでやり直せます）:", e.message); } };
-await step("thumb", "サムネイル", async () => {
-  const jpg = c.thumb.replace(/\.png$/, ".jpg"); const r = spawnSync("python", ["-c", "import sys; from PIL import Image; Image.open(sys.argv[1]).convert('RGB').save(sys.argv[2], quality=90)", c.thumb, jpg], { encoding: "utf-8" });
-  if (r.status) throw new Error(r.stderr); await youtube.thumbnails.set({ videoId: rec.videoId, media: { mimeType: "image/jpeg", body: fs.createReadStream(jpg) } }); });
 await step("playlist", "再生リスト「shorts動画」", async () => { await youtube.playlistItems.insert({ part: ["snippet"], requestBody: { snippet: { playlistId: SHORTS_PLAYLIST, resourceId: { kind: "youtube#video", videoId: rec.videoId } } } }); });
 await step("sheet", "投稿動画一覧シート", async () => { const r = await upsertMainSheet({ videoId: rec.videoId, date: c.slot, status: "公開予約", title: c.title, description, tags: c.tags }); rec.sheetStatus = "公開予約"; return r; });
+await step("thumb", "サムネイル", () => setShortsThumb(youtube, rec.videoId, c.thumb)); // 動画の処理が終わってから送る（早いとショートの縦型に反映されない。2026-12-23）
 console.log(rec.thumb && rec.playlist && rec.sheet ? "完了（残り: Studio で関連動画を設定）" : "一部未完了");

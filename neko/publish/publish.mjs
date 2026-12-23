@@ -12,6 +12,7 @@ import {
 import { upsertMainSheet } from "./mainsheet.mjs";
 import { syncShortsPlaylist } from "./playlist.mjs";
 import { describe, hashtagsOf } from "./describe.mjs";
+import { setShortsThumb } from "./shorts_thumb.mjs";
 import { eventProblem, markEventUsed, SEASONAL } from "./events.mjs";
 // メインで hold の間は予約せず非公開でストック（ユーザーが確かめてから予約する）
 const HOLD = TARGET === "main" && MAIN_SETTINGS.hold === true;
@@ -78,17 +79,6 @@ if (!rec) {
   console.log(`OK: https://youtube.com/shorts/${rec.videoId}`);
 }
 
-// ---- 2. サムネイル（PNG は 2MB を超えるので JPEG にする） ----
-if (!rec.thumb) {
-  try {
-    const jpg = thumbPng.replace(/\.png$/, ".jpg");
-    const r = spawnSync(process.env.PYTHON ?? "python", ["-c", `from PIL import Image; Image.open(r"${thumbPng}").convert("RGB").save(r"${jpg}", quality=88)`], { encoding: "utf-8" });
-    if (r.status) throw new Error(r.stderr);
-    await youtube.thumbnails.set({ videoId: rec.videoId, media: { mimeType: "image/jpeg", body: fs.createReadStream(jpg) } });
-    rec.thumb = true; writeJson(PUBLISHED, pub); console.log("OK: サムネイル");
-  } catch (e) { console.error("サムネイル失敗（あとで同じコマンドでやり直せます）:", e.message); }
-}
-
 // ---- 3. クラウドの在庫（used-topics.json）に記録 ----
 if (!rec.repo) {
   try {
@@ -141,6 +131,12 @@ if (!rec.sheet) {
 if (TARGET === "main") {
   try { await syncShortsPlaylist(youtube); }
   catch (e) { console.error("再生リストへの追加に失敗（node publish/playlist.mjs でやり直せます）:", e.message); }
+}
+
+// ---- 6. サムネイル（動画の処理が終わってから送る。早く送るとショートの縦型に反映されない。2026-12-23。記録を先に済ませるため最後に行う） ----
+if (!rec.thumb) {
+  try { console.log("OK: サムネイル", await setShortsThumb(youtube, rec.videoId, thumbPng)); rec.thumb = true; writeJson(PUBLISHED, pub); }
+  catch (e) { console.error("サムネイル失敗（あとで同じコマンドでやり直せます）:", e.message); }
 }
 
 console.log(rec.thumb && rec.repo && rec.sheet ? `完了: ${SID} → ${rec.videoId}（${rec.hold ? "非公開でストック・予定 " : ""}${jstLabel(rec.publishAt)}${rec.hold ? "" : " 公開"}）` : `一部未完了: ${SID}`);
