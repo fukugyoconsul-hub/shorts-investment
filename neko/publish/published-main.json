@@ -861,30 +861,6 @@
     "slot": "2026-12-29T03:00:00.000Z",
     "deletedAt": "2026-12-22T17:22:03.295Z"
   },
-  "022_takasugiru": {
-    "videoId": "kHBdSgLw8yU",
-    "publishAt": "2026-12-29T03:00:00.000Z",
-    "title": "FXトレーダーがお金を使う時 だいたいこんな感じ #猫ミーム",
-    "format": "くり返し→逆転",
-    "genre": "FX",
-    "memes": [
-      "m098",
-      "m730",
-      "m707",
-      "m357",
-      "m014",
-      "m244",
-      "m206",
-      "m706",
-      "m727"
-    ],
-    "uploadedAt": "2026-12-22T17:14:42.989Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true,
-    "sheetStatus": "公開予約",
-    "swapOf": "67SRIyF94Zs"
-  },
   "023_katta_tsugi@dsDXae6_mfQ": {
     "videoId": "dsDXae6_mfQ",
     "publishAt": "2027-01-05T03:00:00.000Z",
@@ -1493,5 +1469,32 @@
     "sheet": true,
     "sheetStatus": "公開予約",
     "swapOf": "HlZC9p1bFUY"
+  },
+  "022_takasugiru@kHBdSgLw8yU": {
+    "videoId": "kHBdSgLw8yU",
+    "publishAt": "2026-12-29T03:00:00.000Z",
+    "title": "FXトレーダーがお金を使う時 だいたいこんな感じ #猫ミーム",
+    "format": "くり返し→逆転",
+    "genre": "FX",
+    "memes": [
+      "m098",
+      "m730",
+      "m707",
+      "m357",
+      "m014",
+      "m244",
+      "m206",
+      "m706",
+      "m727"
+    ],
+    "uploadedAt": "2026-12-22T17:14:42.989Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "67SRIyF94Zs",
+    "replaced": true,
+    "replacedAt": "2026-12-23T08:04:48.129Z",
+    "slot": "2026-12-29T03:00:00.000Z"
   }
 }
