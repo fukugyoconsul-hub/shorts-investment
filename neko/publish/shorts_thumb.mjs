@@ -22,8 +22,14 @@ export async function setShortsThumb(youtube, videoId, png, { waitMin = 12 } = {
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const { youtubeClient } = await import("./common.mjs"); const { youtube } = await youtubeClient(); const a = process.argv.slice(2);
   if (a[0] === "--check") {
-    const ids = a.slice(1);
-    for (let i = 0; i < ids.length; i += 50) for (const v of (await youtube.videos.list({ part: ["snippet", "status"], id: ids.slice(i, i + 50) })).data.items) {
-      const s = v.snippet.thumbnails.shortsAspectRatio; console.log(s ? `縦型あり ${s.width}x${s.height}` : "縦型なし", v.id, v.status.privacyStatus, v.status.publishAt ?? "", v.snippet.title.slice(0, 40)); }
+    // YouTube の読み取りは、入れた直後しばらく「あり」「なし」が揺れる（2026-12-23）。無かったものは間をあけて5回まで読み直す
+    let left = a.slice(1);
+    for (let n = 0; n < 5 && left.length; n++) {
+      if (n) await sleep(5e3); const miss = [];
+      for (let i = 0; i < left.length; i += 50) for (const v of (await youtube.videos.list({ part: ["snippet", "status"], id: left.slice(i, i + 50) })).data.items) {
+        const s = v.snippet.thumbnails.shortsAspectRatio; if (!s && n < 4) { miss.push(v.id); continue; }
+        console.log(s ? `縦型あり ${s.width}x${s.height}` : "縦型なし", v.id, v.status.privacyStatus, v.status.publishAt ?? "", v.snippet.title.slice(0, 40)); if (!s) process.exitCode = 1; }
+      left = miss;
+    }
   } else for (const x of a) { const [id, png] = [x.slice(0, 11), x.slice(12)]; try { console.log("OK:", id, await setShortsThumb(youtube, id, png)); } catch (e) { console.error("失敗:", id, e.message); process.exitCode = 1; } }
 }
