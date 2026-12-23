@@ -1005,7 +1005,8 @@
     "swapOf": "N9xLi0-J7Vk",
     "replaced": true,
     "replacedAt": "2026-12-23T01:46:14.379Z",
-    "slot": "2026-12-23T03:00:00.000Z"
+    "slot": "2026-12-23T03:00:00.000Z",
+    "deletedAt": "2026-12-23T08:07:10.473Z"
   },
   "016_waribkan": {
     "videoId": "7OGk8jXCGFU",
@@ -1063,7 +1064,8 @@
     "swapOf": "3_XjSwxkZx0",
     "replaced": true,
     "replacedAt": "2026-12-23T01:46:53.023Z",
-    "slot": "2026-12-30T03:00:00.000Z"
+    "slot": "2026-12-30T03:00:00.000Z",
+    "deletedAt": "2026-12-23T08:07:19.046Z"
   },
   "021_jumbo_atari": {
     "videoId": "zMV3aMGV0hM",
@@ -1124,7 +1126,8 @@
     "swapOf": "1a5NPt6wI44",
     "replaced": true,
     "replacedAt": "2026-12-23T01:48:27.541Z",
-    "slot": "2026-12-24T03:00:00.000Z"
+    "slot": "2026-12-24T03:00:00.000Z",
+    "deletedAt": "2026-12-23T08:07:11.592Z"
   },
   "019_xmas_bocchi": {
     "videoId": "a7lUC-Al3-E",
@@ -1184,7 +1187,8 @@
     "swapOf": "SxqVbvD-2-c",
     "replaced": true,
     "replacedAt": "2026-12-23T01:48:53.575Z",
-    "slot": "2026-12-25T03:00:00.000Z"
+    "slot": "2026-12-25T03:00:00.000Z",
+    "deletedAt": "2026-12-23T08:07:13.184Z"
   },
   "020_xmas_bakushi": {
     "videoId": "63D2MZUZDxY",
@@ -1244,7 +1248,8 @@
     "swapOf": "6nf4mKlmuy0",
     "replaced": true,
     "replacedAt": "2026-12-23T01:49:15.438Z",
-    "slot": "2026-12-26T03:00:00.000Z"
+    "slot": "2026-12-26T03:00:00.000Z",
+    "deletedAt": "2026-12-23T08:07:14.630Z"
   },
   "017_ichiman": {
     "videoId": "B_wFvZpkEwQ",
@@ -1303,7 +1308,8 @@
     "swapOf": "GOoMzHdx55U",
     "replaced": true,
     "replacedAt": "2026-12-23T01:49:39.249Z",
-    "slot": "2026-12-27T03:00:00.000Z"
+    "slot": "2026-12-27T03:00:00.000Z",
+    "deletedAt": "2026-12-23T08:07:15.887Z"
   },
   "018_yukyu": {
     "videoId": "GsgPFEX2R3o",
@@ -1361,7 +1367,8 @@
     "swapOf": "NVB7qzc4nf0",
     "replaced": true,
     "replacedAt": "2026-12-23T01:50:02.010Z",
-    "slot": "2026-12-28T03:00:00.000Z"
+    "slot": "2026-12-28T03:00:00.000Z",
+    "deletedAt": "2026-12-23T08:07:17.581Z"
   },
   "024_shigoto_osame": {
     "videoId": "gABtrAdfJwI",
@@ -1416,7 +1423,8 @@
     "swapOf": "67SRIyF94Zs",
     "replaced": true,
     "replacedAt": "2026-12-23T08:04:48.129Z",
-    "slot": "2026-12-29T03:00:00.000Z"
+    "slot": "2026-12-29T03:00:00.000Z",
+    "deletedAt": "2026-12-23T08:07:20.533Z"
   },
   "022_takasugiru": {
     "videoId": "peSxVQYBJ8s",
@@ -1472,7 +1480,8 @@
     "swapOf": "ziuHGEHCmKQ",
     "replaced": true,
     "replacedAt": "2026-12-23T08:05:15.574Z",
-    "slot": "2026-12-31T03:00:00.000Z"
+    "slot": "2026-12-31T03:00:00.000Z",
+    "deletedAt": "2026-12-23T08:07:22.233Z"
   },
   "025_oomisoka": {
     "videoId": "Q5leR29r940",
@@ -1527,7 +1536,8 @@
     "sheetStatus": "公開予約",
     "replaced": true,
     "replacedAt": "2026-12-23T08:05:41.008Z",
-    "slot": "2027-01-01T03:00:00.000Z"
+    "slot": "2027-01-01T03:00:00.000Z",
+    "deletedAt": "2026-12-23T08:07:24.082Z"
   },
   "026_ganjitsu": {
     "videoId": "nomlzdTvcR0",
@@ -1583,7 +1593,8 @@
     "swapOf": "dsDXae6_mfQ",
     "replaced": true,
     "replacedAt": "2026-12-23T08:06:05.577Z",
-    "slot": "2027-01-05T03:00:00.000Z"
+    "slot": "2027-01-05T03:00:00.000Z",
+    "deletedAt": "2026-12-23T08:07:25.639Z"
   },
   "023_katta_tsugi": {
     "videoId": "AhnX0revOVs",
@@ -1607,6 +1618,10 @@
       "m382"
     ],
     "uploadedAt": "2026-12-23T08:06:12.106Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "-npq5vwAPKI"
   }
 }
