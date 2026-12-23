@@ -167,5 +167,18 @@
     "format": "1日の流れ",
     "style": "neko",
     "storyId": "020_xmas_bakushi"
+  },
+  {
+    "title": "1万円もらったら？世代別のリアルな使い道 #猫ミーム",
+    "topics": [
+      "20代・30代・50代・70代。同じ1万円でも、世代でこんなに使い道が違う。"
+    ],
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-26T03:00:00.000Z",
+    "videoId": "B_wFvZpkEwQ",
+    "category": "猫ミーム",
+    "format": "比較",
+    "style": "neko",
+    "storyId": "017_ichiman"
   }
 ]
