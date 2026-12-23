@@ -107,7 +107,7 @@ def resolve(a):
         _u = (json.load(open(_sj, encoding="utf-8")).get("files", {}).get(f.split("/")[-1], "") if _sj.exists() else "")
         if " | " in _u:
             import urllib.request
-            (ROOT / "assets/memes/raw" / f).write_bytes(urllib.request.urlopen(urllib.request.Request(_u.split(" | ")[1], headers={"User-Agent": "Mozilla/5.0"}), timeout=90).read())
+            (ROOT / "assets/memes/raw" / f).write_bytes(urllib.request.urlopen(urllib.request.Request(urllib.parse.quote(_u.split(" | ")[1], safe=":/%?=&"), headers={"User-Agent": "Mozilla/5.0"}), timeout=90).read())
             print("  素材を配布元から取得:", f)
     if not (ROOT / "assets/memes/raw" / f).exists():
         k = unicodedata.normalize("NFKC", f).replace(" ", "").lower()

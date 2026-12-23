@@ -18,7 +18,7 @@ for mid in sys.argv[1:]:
     if not _fp.exists():  # 2026-12-22: greenscreenmemes の素材はリポジトリに無いので、配布元から取る（_source.json の mp4 の URL）
         _sj = _fp.parent / "_source.json"; _u = json.load(open(_sj, encoding="utf-8")).get("files", {}).get(_fp.name, "") if _sj.exists() else ""
         if " | " in _u:
-            import urllib.request; _fp.write_bytes(urllib.request.urlopen(urllib.request.Request(_u.split(" | ")[1], headers={"User-Agent": "Mozilla/5.0"}), timeout=90).read())
+            import urllib.request; _fp.write_bytes(urllib.request.urlopen(urllib.request.Request(urllib.parse.quote(_u.split(" | ")[1], safe=":/%?=&"), headers={"User-Agent": "Mozilla/5.0"}), timeout=90).read())
     src = str(ROOT / "assets/memes" / c["file"]); sec = c["sec"]; step = 0.5 if sec <= 8 else sec / N
     r = subprocess.run([FF, "-hide_banner", "-nostats", "-i", src, "-af", f"asetnsamples={int(48000 * step)},astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level",
                         "-vn", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="ignore")

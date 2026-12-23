@@ -21,7 +21,7 @@ _fp = ROOT / "assets/memes/raw" / th["actor"]["file"]
 if not _fp.exists():  # 2026-12-22: greenscreenmemes の素材はリポジトリに無いので、配布元から取る
     _sj = _fp.parent / "_source.json"; _u = json.load(open(_sj, encoding="utf-8")).get("files", {}).get(_fp.name, "") if _sj.exists() else ""
     if " | " in _u:
-        import urllib.request; _fp.write_bytes(urllib.request.urlopen(urllib.request.Request(_u.split(" | ")[1], headers={"User-Agent": "Mozilla/5.0"}), timeout=90).read())
+        import urllib.request; _fp.write_bytes(urllib.request.urlopen(urllib.request.Request(urllib.parse.quote(_u.split(" | ")[1], safe=":/%?=&"), headers={"User-Agent": "Mozilla/5.0"}), timeout=90).read())
 if not (ROOT / "assets/memes/raw" / th["actor"]["file"]).exists():
     _k = unicodedata.normalize("NFKC", th["actor"]["file"]).replace(" ", "").lower()
     th["actor"]["file"] = next(q.relative_to(ROOT / "assets/memes/raw").as_posix() for q in (ROOT / "assets/memes/raw").glob("*/*") if unicodedata.normalize("NFKC", q.relative_to(ROOT / "assets/memes/raw").as_posix()).replace(" ", "").lower() == _k)
