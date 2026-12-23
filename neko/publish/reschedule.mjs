@@ -1,10 +1,10 @@
 // 公開予約中の動画の公開日を変える（上げ直さない）。YouTube・投稿記録・在庫・投稿動画一覧シートをそろえる
-// 使い方: NEKO_CHANNEL=main node publish/reschedule.mjs <台本のid> <新しい枠のISO。例 2026-12-30T03:00:00.000Z> [--dry]
+// 使い方: NEKO_CHANNEL=main node publish/reschedule.mjs <台本のid か 切り抜きのid（clip_…）> <新しい枠のISO。例 2026-12-30T03:00:00.000Z> [--dry]
 // 2026-12-23 ユーザー「すでに大晦日や正月分の動画がある場合は、それは通常日のストックに回してもOK」
 import path from "node:path";
 import { spawnSync } from "node:child_process";
-import { ROOT, REPO, PUBLISHED, TOPICS, TARGET, MAIN_SHEET_ID, MAIN_SHEET_GID, readJson, writeJson, youtubeClient, mainSheetsClient, usedTopics, git, jstLabel } from "./common.mjs";
-import { eventProblem } from "./events.mjs";
+import { ROOT, REPO, PUBLISHED, CLIPS, TOPICS, TARGET, MAIN_SHEET_ID, MAIN_SHEET_GID, readJson, writeJson, youtubeClient, mainSheetsClient, usedTopics, git, jstLabel, dayTaken } from "./common.mjs";
+import { eventProblem, clipProblem } from "./events.mjs";
 
 const [SID, slotRaw] = process.argv.slice(2);
 const dry = process.argv.includes("--dry");
@@ -12,14 +12,13 @@ const fail = (m) => { console.error("止めました: " + m); process.exit(1); }
 if (TARGET !== "main") fail("NEKO_CHANNEL=main で動かす");
 const slot = new Date(slotRaw ?? "").toISOString();
 const topics = usedTopics();
-const pub = readJson(PUBLISHED, {});
+const isClip = !!readJson(CLIPS, {})[SID]; // 横動画の切り抜き（2026-12-24）
+const BOOK = isClip ? CLIPS : PUBLISHED;
+const pub = readJson(BOOK, {});
 const rec = pub[SID];
 if (!rec) fail(`${SID} は投稿記録がありません`);
 if (Math.min(new Date(slot), new Date(rec.publishAt)) < Date.now() + 30 * 60e3) fail("公開済みか、公開まで30分を切っています");
-const clash = Object.entries(pub).find(([k, p]) => k !== SID && !p.replaced && !p.deletedAt && new Date(p.publishAt).getTime() === new Date(slot).getTime());
-if (clash) fail(`${jstLabel(slot)} は ${clash[0]} が入っています`);
-const story = readJson(path.join(ROOT, "stories", `${SID}.json`));
-const why = eventProblem(story, slot); if (why) fail(why);
+const why = dayTaken(slot, SID) ?? (isClip ? clipProblem(slot) : eventProblem(readJson(path.join(ROOT, "stories", `${SID}.json`)), slot)); if (why) fail(why); // 1日1本・行事の日
 
 const { youtube } = await youtubeClient();
 const get = async () => (await youtube.videos.list({ part: ["status"], id: [rec.videoId] })).data.items?.[0]?.status;
@@ -39,7 +38,7 @@ for (let k = 0; ; k++) {
 }
 console.log("OK: YouTube の公開日時");
 
-rec.publishAt = slot; writeJson(PUBLISHED, pub);
+rec.publishAt = slot; writeJson(BOOK, pub);
 for (const t of topics) if (t.videoId === rec.videoId) t.publishedAt = slot;
 writeJson(TOPICS, topics);
 
@@ -60,7 +59,7 @@ else {
   console.log(`OK: シート ${i + 2}行目 → ${to + 2}行目（${day}）`);
 }
 
-const rel = [PUBLISHED, TOPICS].map((p) => path.relative(REPO, p).replaceAll("\\", "/"));
+const rel = [BOOK, TOPICS].map((p) => path.relative(REPO, p).replaceAll("\\", "/"));
 git(["add", ...rel]);
 if (spawnSync("git", ["diff", "--staged", "--quiet"], { cwd: REPO }).status !== 0) {
   git(["commit", "-q", "-m", `chore: move ${rec.videoId} (${SID}) to ${slot.slice(0, 10)} [skip ci]`]);

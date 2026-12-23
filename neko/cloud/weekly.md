@@ -33,7 +33,7 @@
   - https://www.tiktok.com/@greenscreenmemes.com/video/7382981766878989610 、https://www.youtube.com/watch?v=BFMLLVVHRiw 、https://www.youtube.com/watch?v=qRaFnb2jaXY （ページの文字情報でミームの名前を調べるだけ。動画はダウンロードしない。同じミームを配布しているサイト（greenscreenmemes.com など）から入手する）
 - 素材はなるべく高画質なものを選ぶ（短い辺720px以上を目安）。labels.json の各素材に入手元のURLと解像度を書く。低画質の素材は、高画質版が見つかったら差し替える
 - 各ミームの見せ場（catalog.json の show の ss・dur）は、参考動画やリサーチした動画での使われ方に合わせて決める。細切れにしない
-- 行事・ネットで話題の日の予定表 research/seasonal.json を毎週見直す（2026-12-23 ユーザー指示。1年分を登録済み）: ①4週間先までの idea を、いま伸びている型に合わせて具体的な筋（plot）にする ②XやYouTubeで新しく話題になった記念日・語呂合わせの日・ネットミームの日を足す（元ネタ・注意点を note に書く） ③災害・大きな事件の日が増えたら avoid に足す ④10月に翌年の1年分を作る（祝日は内閣府のページで確かめ、第○月曜などの日付を計算し直す）
+- 行事・ネットで話題の日の予定表 research/seasonal.json を毎週見直す（2026-12-23 ユーザー指示。1年分を登録済み）: ①4週間先までの idea を、いま伸びている型に合わせて具体的な筋（plot）にする ②XやYouTubeで新しく話題になった記念日・語呂合わせの日・ネットミームの日を足す（元ネタ・注意点を note に書く） ③災害・大きな事件の日が増えたら avoid に足す ④10月に翌年の1年分を作る（祝日は内閣府のページで確かめ、第○月曜などの日付を計算し直す） ⑤翌年の祝日が内閣府の表（https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv）に載ったら holidays に足す（祝日・行事の日は動物ミームだけ、普通の日は動物ミームか横動画の切り抜きのどちらか1本。2026-12-24 ユーザー指示）
 - 季節の行事は、お金・仕事・トレーダーのあるあると組み合わせる（2026-12-20 ユーザーがクリスマス・年末年始のネタを指定）
 - 2026-12-22 ユーザー「デザインがAI感満載の素材はなるべく使わない」→ 新しく集めた素材は一覧画像（label_sheets.py）で必ず見て、AIで作ったような見た目なら labels.json に `"ai": "strong"`、少し加工っぽいものは `"ai": "mild"` を書いて catalog.py を流す。探すのは実写の動物・昔からある有名なミームを優先する
 - 2026-12-22 ユーザー「もっと他にもたくさんの素材があったでしょ？全部ダウンロードしてないの？」→ 1回10本の上限はやめる。毎週 build/gsm_index.py で greenscreenmemes の動物ミームの一覧を作り直し、新しく載ったものはすべて fetch_greenscreenmemes.py → label_sheets.py → fetch_gsm_descriptions.py → autolabel_gsm.py → inspect_memes.py → catalog.py で台帳に入れる（生ファイルはリポジトリに入れない。_source.json に配布元の URL が残る）

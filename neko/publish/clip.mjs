@@ -6,11 +6,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
-import { ROOT, TARGET, readJson, writeJson, youtubeClient, jstLabel } from "./common.mjs";
+import { TARGET, CLIPS, readJson, writeJson, youtubeClient, jstLabel, dayTaken } from "./common.mjs";
+import { clipProblem } from "./events.mjs";
 import { upsertMainSheet } from "./mainsheet.mjs";
 import { SHORTS_PLAYLIST } from "./playlist.mjs";
 import { setShortsThumb } from "./shorts_thumb.mjs";
-export const CLIPS = path.join(ROOT, "publish", "published-clips.json");
 const fail = (m) => { console.error("止めました: " + m); process.exit(1); };
 if (TARGET !== "main") fail("NEKO_CHANNEL=main を付ける");
 const c = readJson(path.resolve(process.argv[2])); const dry = process.argv.includes("--dry");
@@ -24,6 +24,7 @@ const description = [c.hook, ...(c.note ? ["", c.note] : []), "", "▼ 続きは
 const pub = readJson(CLIPS, {}); let rec = pub[c.id];
 if (!rec) {
   if (new Date(c.slot).getTime() < Date.now() + 30 * 60e3) fail("予約の日時が近すぎるか過去です: " + c.slot);
+  const why = clipProblem(c.slot) ?? dayTaken(c.slot, c.id); if (why) fail(why); // 祝日・行事の日は動物ミームだけ／1日1本（2026-12-24 ユーザー指示。動物ミームが入っている日は reschedule.mjs で先に動かす）
   for (const f of [c.video, c.thumb]) if (!fs.existsSync(f)) fail("ファイルがありません: " + f);
   if ([...c.title].length > 100 || /[<>]/.test(c.title + description) || Buffer.byteLength(description) > 5000) fail("題名か概要欄が長すぎるか、使えない文字があります");
   if (/第\s*[0-9０-９一二三四五六七八九十]+\s*弾/.test(c.title)) fail("「第○弾」は入れない");

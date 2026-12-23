@@ -15,8 +15,9 @@ export function avoidFor(iso) {
 
 // 枠の説明（slots.mjs が出す）
 export function describeSlot(iso) {
-  const d = jstDate(iso), e = eventFor(iso), a = avoidFor(iso), out = [];
+  const d = jstDate(iso), e = eventFor(iso), a = avoidFor(iso), h = readJson(SEASONAL, {}).holidays?.[d], out = [];
   if (e) out.push(`【${e.level}】${e.event ?? "通常の話"}${e.used ? `（作成済み ${e.used}）` : ""}: ${e.idea}${e.bg ? `／背景: ${e.bg}` : ""}${e.note ? `／注意: ${e.note}` : ""}`);
+  else if (h) out.push(`【祝日】${h}（動物ミームの日。祝日・連休らしさを少し入れる）`);
   if (a) out.push(`【触れない日】${a.what}。${a.how}（台本に "calm": true）`);
   return `${d}（${W[new Date(d + "T00:00:00Z").getUTCDay()]}）${out.join(" ") || "行事なし"}`;
 }
@@ -30,6 +31,13 @@ export function eventProblem(story, iso) {
     return `${d} は「${e.event}」の枠です（research/seasonal.json）。ちなんだ話を作って台本に "event": "${d}" を書くか、この動画は別の日の枠に入れる`;
   if (story.event && story.event !== d) return `台本の event は ${story.event} なのに、枠は ${d} です`;
   return null;
+}
+
+// 横動画の切り抜きをこの日に入れてよいか。祝日・行事の日は動物ミームだけ（2026-12-24 ユーザー「祭日やイベントのときは動物系ミーム、それ以外の普通の日は動物系ミームor横動画の切り抜き」）
+export function clipProblem(iso) {
+  const d = jstDate(iso), e = eventFor(iso), h = readJson(SEASONAL, {}).holidays?.[d];
+  const name = e?.event ?? h;
+  return name ? `${d} は「${name}」の日です。祝日・行事の日は動物ミームにするので、切り抜きは普通の日に入れる` : null;
 }
 
 // 投稿できたら used に台本のidを書く

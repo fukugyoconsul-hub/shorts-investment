@@ -7,7 +7,7 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import {
   ROOT, REPO, MAIN_CHANNEL_URL, SPREADSHEET_ID, SHEET_NAME, PUBLISHED, TOPICS, TARGET, MAIN_SETTINGS,
-  readJson, writeJson, youtubeClient, sheetsClient, git, usedTopics, jstLabel,
+  readJson, writeJson, youtubeClient, sheetsClient, git, usedTopics, jstLabel, dayTaken,
 } from "./common.mjs";
 import { upsertMainSheet } from "./mainsheet.mjs";
 import { syncShortsPlaylist } from "./playlist.mjs";
@@ -40,6 +40,7 @@ if (!rec) {
   if (!up.title || !up.hook) fail("台本の upload.title / upload.hook がありません");
   if (TARGET !== "main") fail("猫ミームはメインチャンネルだけに上げる（NEKO_CHANNEL=main）。TACグループには上げない（2026-12-20 ユーザー指示）");
   const why = eventProblem(story, slotArg); if (why) fail(why); // 行事の日・触れない日（2026-12-23 ユーザー指示）
+  const taken = dayTaken(slotArg, SID); if (taken) fail(taken); // 1日1本（2026-12-24 ユーザー指示）
   const chk = spawnSync("python", ["-X", "utf8", path.join(ROOT, "build", "originality.py"), storyPath], { encoding: "utf-8" }); // 再利用・量産型コンテンツ対策（2026-12-23）
   if (chk.status !== 0) fail("オリジナル性の確認で止まりました\n" + (chk.stdout || chk.stderr));
   if (/第\s*[0-9０-９一二三四五六七八九十]+\s*弾/.test(up.title + up.hook + JSON.stringify(story.thumb ?? {}))) fail("タイトル・サムネイルに「第○弾」を入れない（2026-12-20 ユーザー指示: 初見でも心から楽しめるように）");

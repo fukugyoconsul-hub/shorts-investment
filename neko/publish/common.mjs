@@ -93,6 +93,21 @@ export function jstLabel(iso) {
   return `${j.getUTCFullYear()}/${j.getUTCMonth() + 1}/${j.getUTCDate()} ${String(j.getUTCHours()).padStart(2, "0")}:${String(j.getUTCMinutes()).padStart(2, "0")}`;
 }
 
+// メインは1日1本。その日（日本時間）に入っている動画（動物ミーム・横動画の切り抜き）の一覧（2026-12-24 ユーザー「1日1本」「普通の日は動物系ミームor横動画の切り抜き」）
+export const CLIPS = path.join(ROOT, "publish", "published-clips.json"); // 横動画の切り抜きの投稿記録
+const dayOf = (iso) => new Date(new Date(iso).getTime() + 9 * 3600e3).toISOString().slice(0, 10);
+export function bookedOn(iso, exceptId = null) {
+  if (!IS_MAIN) return [];
+  return [[PUBLISHED, "動物ミーム"], [CLIPS, "横動画の切り抜き"]].flatMap(([p, kind]) => Object.entries(readJson(p, {}))
+    .filter(([k, r]) => k !== exceptId && r.publishAt && !r.replaced && !r.deletedAt && dayOf(r.publishAt) === dayOf(iso))
+    .map(([k, r]) => ({ id: k, kind, videoId: r.videoId, publishAt: r.publishAt })));
+}
+// その日にもう1本あるなら理由の文を返す
+export function dayTaken(iso, exceptId = null) {
+  const b = bookedOn(iso, exceptId)[0];
+  return b ? `${dayOf(iso)} は${b.kind}（${b.id}）が入っています。1日1本なので、空いている日に入れる` : null;
+}
+
 // 空いている投稿枠を古い順に count 個（今から minLeadHours 時間より先だけ）
 export function freeSlots(topics, count, minLeadHours = 2) {
   const now = Date.now();
@@ -104,7 +119,7 @@ export function freeSlots(topics, count, minLeadHours = 2) {
     const y = base.getUTCFullYear(), m = base.getUTCMonth(), day = base.getUTCDate() + d;
     for (const h of SLOT_HOURS_JST) {
       const slot = new Date(Date.UTC(y, m, day, h - 9));
-      if (slot.getTime() > now + minLeadHours * 3600e3 && !taken.has(slot.toISOString()) && out.length < count) out.push(slot.toISOString());
+      if (slot.getTime() > now + minLeadHours * 3600e3 && !taken.has(slot.toISOString()) && !bookedOn(slot).length && out.length < count) out.push(slot.toISOString());
     }
   }
   return out;
