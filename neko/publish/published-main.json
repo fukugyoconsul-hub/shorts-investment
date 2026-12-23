@@ -969,33 +969,6 @@
     "slot": "2026-12-28T03:00:00.000Z",
     "deletedAt": "2026-12-22T17:22:05.971Z"
   },
-  "024_shigoto_osame": {
-    "videoId": "HlZC9p1bFUY",
-    "publishAt": "2026-12-28T03:00:00.000Z",
-    "title": "仕事納めの日、「今年中にやる」が全部残ってる会社員 #猫ミーム",
-    "format": "段階・時系列",
-    "genre": "会社員の日常",
-    "memes": [
-      "m727",
-      "m345",
-      "m032",
-      "m522",
-      "m478",
-      "m655",
-      "m725",
-      "m679",
-      "m726",
-      "m162",
-      "m659",
-      "m043"
-    ],
-    "uploadedAt": "2026-12-22T17:19:55.156Z",
-    "thumb": true,
-    "repo": true,
-    "sheet": true,
-    "sheetStatus": "公開予約",
-    "swapOf": "NVB7qzc4nf0"
-  },
   "026_ganjitsu": {
     "videoId": "BiaBQFLJ6UY",
     "publishAt": "2027-01-01T03:00:00.000Z",
@@ -1457,6 +1430,40 @@
       "m448"
     ],
     "uploadedAt": "2026-12-23T01:49:45.349Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "lZhdlLc9tPY"
+  },
+  "024_shigoto_osame@HlZC9p1bFUY": {
+    "videoId": "HlZC9p1bFUY",
+    "publishAt": "2026-12-28T03:00:00.000Z",
+    "title": "仕事納めの日、「今年中にやる」が全部残ってる会社員 #猫ミーム",
+    "format": "段階・時系列",
+    "genre": "会社員の日常",
+    "memes": [
+      "m727",
+      "m345",
+      "m032",
+      "m522",
+      "m478",
+      "m655",
+      "m725",
+      "m679",
+      "m726",
+      "m162",
+      "m659",
+      "m043"
+    ],
+    "uploadedAt": "2026-12-22T17:19:55.156Z",
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "NVB7qzc4nf0",
+    "replaced": true,
+    "replacedAt": "2026-12-23T01:50:02.010Z",
+    "slot": "2026-12-28T03:00:00.000Z"
   }
 }
