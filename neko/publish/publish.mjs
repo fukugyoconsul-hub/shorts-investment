@@ -11,6 +11,7 @@ import {
 } from "./common.mjs";
 import { upsertMainSheet } from "./mainsheet.mjs";
 import { syncShortsPlaylist } from "./playlist.mjs";
+import { describe, hashtagsOf } from "./describe.mjs";
 import { eventProblem, markEventUsed, SEASONAL } from "./events.mjs";
 // メインで hold の間は予約せず非公開でストック（ユーザーが確かめてから予約する）
 const HOLD = TARGET === "main" && MAIN_SETTINGS.hold === true;
@@ -38,6 +39,8 @@ if (!rec) {
   if (!up.title || !up.hook) fail("台本の upload.title / upload.hook がありません");
   if (TARGET !== "main") fail("猫ミームはメインチャンネルだけに上げる（NEKO_CHANNEL=main）。TACグループには上げない（2026-12-20 ユーザー指示）");
   const why = eventProblem(story, slotArg); if (why) fail(why); // 行事の日・触れない日（2026-12-23 ユーザー指示）
+  const chk = spawnSync("python", ["-X", "utf8", path.join(ROOT, "build", "originality.py"), storyPath], { encoding: "utf-8" }); // 再利用・量産型コンテンツ対策（2026-12-23）
+  if (chk.status !== 0) fail("オリジナル性の確認で止まりました\n" + (chk.stdout || chk.stderr));
   if (/第\s*[0-9０-９一二三四五六七八九十]+\s*弾/.test(up.title + up.hook + JSON.stringify(story.thumb ?? {}))) fail("タイトル・サムネイルに「第○弾」を入れない（2026-12-20 ユーザー指示: 初見でも心から楽しめるように）");
   if ([...up.title].length > 100) fail(`タイトルが100字を超えています（${[...up.title].length}字）`);
   if (/https?:\/\//.test(up.title + up.hook)) fail("タイトル・説明の一言にURLを入れない");
@@ -45,15 +48,8 @@ if (!rec) {
 }
 
 // ---- 概要欄 ----
-const hashtags = ["#猫ミーム", "#shorts", ...(up.hashtags ?? [])].filter((v, i, a) => a.indexOf(v) === i).slice(0, 8);
-const bgmUsed = story.bgm?.credit && (story.bgm.beats === "auto" || (story.bgm.beats ?? []).length);
-const description = [
-  up.hook,
-  ...(TARGET === "main" ? [] : ["", "メインチャンネルもやってます。遊びに来てね", MAIN_CHANNEL_URL]),
-  ...(bgmUsed ? ["", story.bgm.credit.replace(" Licensed", "\nLicensed").replace(" http", "\nhttp")] : []),
-  "",
-  hashtags.join(" "),
-].join("\n");
+const hashtags = hashtagsOf(up);
+const description = describe(story); // ひとこと解説つき（publish/describe.mjs）
 
 const { youtube } = await youtubeClient();
 

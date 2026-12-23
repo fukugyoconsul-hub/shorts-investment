@@ -50,6 +50,10 @@ const rows = live.map(([sid, p]) => {
            perDay: Number(s.viewCount ?? 0) / days, pct: a.pct, subs: a.subs, days, ...storyInfo(sid), get band() { return band(this.sec); } };
 }).sort((a, b) => b.perDay - a.perDay);
 
+// 再生が極端に少ない動画（公開から1日以上・50回未満）を見張る。2026-12-19〜20 に公開した2本は、YouTube側のショート配信の不具合（公式が12/21に認めて修正）で5回と27回だった（2026-12-23 追加）
+const stuck = rows.filter((r) => r.days >= 1 && r.views < 50);
+if (stuck.length) console.log("要確認: 公開から1日以上たっても50回未満 → " + stuck.map((r) => `${r.sid}（${r.views}回）`).join("・") + "。中身のせいと決める前に、その日のチャンネル全体のフィード流入と YouTube の公式の不具合情報を見る。勝手に消さない・上げ直さない（ユーザーに知らせる）");
+
 const group = (key) => {
   const m = new Map();
   for (const r of rows) for (const k of [].concat(r[key] ?? "不明")) { const g = m.get(k) ?? []; g.push(r); m.set(k, g); }
@@ -66,6 +70,7 @@ const md = [
   "| 日 | 全体 | ショートのフィード | 検索 |", "|---|---|---|---|",
   ...reach.map((d) => `| ${d.day} | ${d.all} | ${d.SHORTS} | ${d.YT_SEARCH} |`),
   "",
+  ...(stuck.length ? ["## 要確認（公開から1日以上・50回未満）", ...stuck.map((r) => `- ${r.sid}: ${r.views}回（${jstLabel(r.publishAt)} 公開）`), "- 2026-12-18夜〜20 はYouTube側でショートの配信が止まる不具合があった（公式 https://support.google.com/youtube/thread/482115875?hl=ja ）。この期間の数字は、型・ジャンル・ミームの良し悪しの判断に使わない", ""] : []),
   "## 動画ごと（1日あたり再生の多い順）",
   "| 台本 | 公開 | 型 | ジャンル | 長さ | 採点 | 再生 | 1日あたり | 平均視聴率 | 高評価 | 登録 |",
   "|---|---|---|---|---|---|---|---|---|---|---|",

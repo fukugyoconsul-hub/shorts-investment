@@ -26,6 +26,11 @@ def _key(i): return "fav:" + _FAVOF[i] if i in _FAVOF else i
 _ids = [k for _b in story.get("beats", []) for k in dict.fromkeys(_key(a.get("id")) for a in _b.get("actors", []) if a.get("id"))]
 _dup = sorted({i for i in _ids if _ids.count(i) > 1})
 if _dup: sys.exit(f"止めました: 同じミームを2回以上使っています（{', '.join(_dup)}）。1本の中では1回まで")
+# 再利用・量産型コンテンツ対策（2026-12-23 ユーザー指示。build/originality.py）。stories/ の台本だけ確かめる（試作は対象外）
+if story_path.resolve().parent == ROOT / "stories":
+    import originality; _ng, _warn = originality.check(story)
+    for _m in _warn: print("注意（投稿済みの作り直し）:", _m)
+    if _ng: sys.exit("止めました（オリジナル性の確認）:\n  " + "\n  ".join(_ng))
 # 2026-12-22 ユーザー「なんか同じ素材ばかりな気がする。使い回しはしてもいいんだけど、もっと他にもたくさんの素材があったでしょ？」
 # （8本で「は？」の猫・泣くバナナ猫が8本とも出ていた）→ 直前の7本（publish/published-main.json の公開日時の順）のうち2本以上で使ったミームは止める
 def _recent_memes():

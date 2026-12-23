@@ -32,7 +32,7 @@
 - 書き出し: `python -X utf8 build/make_short.py stories/<id>.json --snap` → renders/<id>.mp4、確認用のコマ一覧 build/<id>/snap.jpg（必ず見る）
 - サムネイル: `python -X utf8 build/make_thumb.py stories/<id>.json` → renders/<id>_thumbnail.png（大きな数字・強い色・オチは伏せる）
 - 背景: assets/bg/（32枚。一覧は assets/bg/INDEX.md。ComfyUI・RealVisXL で生成。生成の指示は build/proto1/bg_jobs.json と build/bg_jobs_library.json）。ComfyUI は ~/.claude/skills/script-to-video/scripts/start_services.ps1 で起動
-- BGM: assets/bgm/ の6曲（Kevin MacLeod・CC BY 3.0。TACグループの自動運用と同じライブラリ。曲調とクレジットは assets/bgm/INDEX.md）。概要欄にクレジット必須（台本の bgm.credit を publish.mjs が入れる）
+- BGM: 国内の定番曲11曲（assets/memes/raw/bgm/。2026-12-23〜）を優先し、合う曲が無いときだけ assets/bgm/ の6曲（Kevin MacLeod・CC BY 3.0。TACグループの自動運用と同じライブラリ。曲調とクレジットは assets/bgm/INDEX.md）。概要欄にクレジット必須（台本の bgm.credit を publish.mjs が入れる）
 - 音のルール: 曲の入ったミームの場面にはBGMを重ねない。効果音だけ・無音の場面だけ一定の小さい音量でBGM。台本の bgm.beats を "auto" にすると、ミームの音が鳴っている時間が6割未満の場面を自動で選ぶ（場面に no_bgm: true で除外）。全体 -14 LUFS
 - ミームの中身を見る: `python -X utf8 build/meme_sheet.py m006 m027 ...` → build/_memes/sheet.jpg（0.5秒おきのコマと音の大きさ。黒いコマ・白い余白・切り口を見て ss・dur を決める）
 - 見た目（2026-12-18〜、layout: simple）: 背景の写真を全面に／黒帯の題名（赤＋黄）を全編固定／赤い小箱（段階・金額）／白い縁取りのセリフ（枠なし）／お金の増減は大きな縁取り文字（pop）／白いふちの大きなミーム／名前は縁取り文字。再生数上位の猫ミーム（ほのぼの猫ミームなど）を測ってそろえた（ユーザー「枠が多すぎて観づらい」）

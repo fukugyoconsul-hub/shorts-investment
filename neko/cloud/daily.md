@@ -59,6 +59,12 @@
 - 公開の直前に大きな災害・事件が起きていたら、その話を思わせる動画は入れない（予約済みなら reschedule.mjs で後ろに回し、run_log と返答に書く）
 - 行事の背景: kotatsu_night・temple_night・shougatsu_room・shrine_newyear・setsubun_room・valentine_shop・hina_room・sakura_street・koinobori_sky・highway_jam・tanabata_night・matsuri_night・beach_summer・mountain_top・grandma_house・tsukimi_night・halloween_street・yakiniku_table・xmas_street・xmas_room（assets/bg/INDEX.md）
 
+## BGMと再利用コンテンツ対策（2026-12-23 ユーザーの指示。上の古い記述より優先）
+- STORY_GUIDE.md の「BGMと『再利用コンテンツ』対策」を必ず読む。BGMは assets/bgm/INDEX.md の「国内の定番曲」から話に合うものを選ぶ
+- 台本の upload に `note`（概要欄のひとこと解説・40〜160字）を必ず書く。台本を書いたら `python -X utf8 build/originality.py stories/<id>.json` を流し、「止める」が出たら直してから書き出す
+- 作り直し（remake_queue.json）は、元の話の文を写さない。テーマだけ借りて、設定・登場人物・数字・オチを新しくする（文字の重なり30%未満）。元の数字やオチのほうが良くても写さない
+- stats.mjs が「要確認: 公開から1日以上たっても50回未満」と出したら、消さず・上げ直さず、run_log.md と返答に書く
+
 ## 2026-12-23 追加（ユーザーの指示）
 - 投稿したショートは、すべて再生リスト「shorts動画」に入れる。publish.mjs が自動で入れ、この実行の前に playlist.mjs が抜けを埋めている。自分で再生リストを操作しない。「再生リストへの追加に失敗」と出たら node publish/playlist.mjs を1回だけやり直し、それでも失敗なら報告に書く
 - 尺は40秒〜1分くらい（ユーザー「40秒～1分程度の間で作成することを心掛けてほしい」）。40秒未満と65秒超は make_short.py が止める（--any-length は使わない）。上の古い記述と食い違うところはこちらが正
