@@ -1,9 +1,11 @@
 // メインの猫ミームの公開状態を、投稿動画一覧シートのステータス列に反映する（毎日の実行の最初に。Claude は使わない）
-import { youtubeClient, readJson, writeJson, PUBLISHED, TARGET } from "./common.mjs";
+import path from "node:path";
+import { ROOT, youtubeClient, readJson, writeJson, PUBLISHED, TARGET } from "./common.mjs";
 import { upsertMainSheet } from "./mainsheet.mjs";
 if (TARGET !== "main") process.exit(0);
 const pub = readJson(PUBLISHED, {});
-const recs = Object.values(pub).filter((r) => r.videoId && !r.deleted && !r.replaced);  // 差し替えた旧版はシートの行を新しい版に譲ったので見ない
+const CLIPS = path.join(ROOT, "publish", "published-clips.json"); const clips = readJson(CLIPS, {});  // 横動画の切り抜き（2026-12-23）
+const recs = [...Object.values(pub), ...Object.values(clips)].filter((r) => r.videoId && !r.deleted && !r.replaced);  // 差し替えた旧版はシートの行を新しい版に譲ったので見ない
 if (!recs.length) process.exit(0);
 const { youtube } = await youtubeClient();
 const label = { public: "公開", unlisted: "限定公開", private: "非公開" };
@@ -20,4 +22,4 @@ for (let i = 0; i < recs.length; i += 50) {
     rec.sheetStatus = st; changed++;
   }
 }
-if (changed) writeJson(PUBLISHED, pub);
+if (changed) { writeJson(PUBLISHED, pub); if (Object.keys(clips).length) writeJson(CLIPS, clips); }
