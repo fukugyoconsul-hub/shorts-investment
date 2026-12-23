@@ -65,6 +65,8 @@
 - **1日1本**（2026-12-24 ユーザー指示）: 祝日・行事の日（research/seasonal.json の holidays と items）は動物ミーム、普通の日は動物ミームか横動画の切り抜きのどちらか。publish.mjs・clip.mjs・reschedule.mjs が、同じ日の2本目と行事の日の切り抜きを止める
 - 予約日時の付け替え: `NEKO_CHANNEL=main node publish/reschedule.mjs <台本のid か clip_…> <ISO> [--dry]`（YouTube・投稿動画一覧シート・投稿記録・在庫をまとめて直す）
 - 横動画の切り抜きの予約: `NEKO_CHANNEL=main node publish/clip.mjs <設定.json> [--dry]`。動物ミームが入っている普通の日に入れるときは、先に reschedule.mjs で動物ミームを空いている日に動かす
+- **横動画の切り抜きの自動化**（2026-12-24 ユーザー「切り抜きも自動化」「動物系ミーム3～5に対して、切り抜き系は1」）: 毎日の実行で動物ミームの在庫が足りていれば、`publish/clip_slots.mjs` が切り抜きの番かを見て（前の切り抜きから5日後・普通の日・10日以上先・28日先まで）、番なら cloud/clip.md の手順で Claude が1本作って予約する。作り方は clips/GUIDE.md、題材は clips/queue.json、声とスライドはリリース「clip-bank」（暗号化。clips/build/bank.py）。手動は Actions の neko.yml で task=clip／clip-trial（投稿しない）／clip-publish（stories に台本の場所）
+- **本編へのボタン（関連動画）は API で付けられない**。予約のあと、ユーザーの依頼で手元の Claude が Studio で付け、published-clips.json の related を true にして push する。`publish/clip_guard.mjs` が毎日見て、公開まで48時間を切ってもボタンが無いものは後ろの枠へ回す
 - 旧形式の残り（2026-12-17 ユーザー指示「旧型式6本も、6本が無くなるまでは1日あたり1本ずつ同時に投稿」）: 12/17 8:00 のあと 12/18〜12/22 の 12:00 に1日1本。猫ミームは同じ期間も 8:00・16:00。slots.mjs の在庫は猫ミームだけ数える
 - 認証: TACグループ自動運用のフォルダ（OneDrive\ドキュメント\claude-file\shorts-investment）の client_secret.json・youtube-token.json・service-account.json をその場で読むだけ（コピーしない）
 - 数字: `node publish/stats.mjs` → research/performance.md（動画・型・ジャンルごとの1日あたり再生、平均視聴率）

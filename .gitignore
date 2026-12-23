@@ -43,3 +43,6 @@ neko/assets/memes/raw/**/_source_rev.json
 neko/assets/memes/raw/**/_fetch_log*.json
 # greenscreenmemes の素材はクラウドが配布元から取る（make_short.py）。暗号化した写しは公開リポジトリに入れない（2026-12-22 誤って710本・2.6GBを暗号化したため）
 neko/assets/memes/enc/greenscreenmemes/
+# 横動画の切り抜き（neko/clips/）: 声・スライドの素材庫はリリース「clip-bank」に暗号化して置く。書き出しも入れない
+neko/clips/bank/
+neko/clips/renders/

@@ -10,6 +10,9 @@ name: Neko Meme Shorts
 #   trial       … 毎日（daily）と同じ作り方で試し作り。投稿しない。台本は neko/samples/trial/、動画は成果物として14日残す（2026-12-18）
 #   samples     … 試作を作るだけ（投稿しない）。台本は neko/samples/、動画・サムネイル・コマ一覧は成果物として14日残す
 #                 （2026-12-17 ユーザー指示「一旦、プラスで10本ほど作って下さい。それらのクオリティーを確認してからきめる」）
+#   clip        … 横動画の切り抜きを1本作って予約する（2026-12-24 ユーザー「切り抜きも自動化」）。daily でも、動物ミームの在庫が足りていて切り抜きの番なら作る
+#   clip-trial  … 切り抜きの試し作り。投稿しない。台本は neko/clips/scripts/、動画は成果物として14日残す
+#   clip-publish … 確かめた切り抜きの台本（stories）を書き出し直して、次の切り抜きの枠に予約する（Claude は使わない）
 # daily は daily-pipeline.yml（外部の定時トリガーあり）から、weekly は weekly-research.yml から、content/production-mode.json が
 # neko-cloud のときに呼ばれる。手動でも Actions タブから実行できる。
 # ミーム素材は第三者のものなので、公開リポジトリには暗号化して置き（neko/assets/memes/enc/）、実行時だけ戻す。
@@ -26,7 +29,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "daily（作って予約）/ weekly（週次リサーチ）/ render-test（書き出しだけ試す）/ samples（試作を作るだけ・投稿しない）/ rerender（指定の台本を書き出し直す）/ swap（予約中の動画を作り直した版に差し替える）/ publish（指定の台本を次の空き枠に予約）/ trial（毎日と同じ作り方で試し作り・投稿しない。本数は samples）"
+        description: "daily（作って予約）/ weekly（週次リサーチ）/ render-test（書き出しだけ試す）/ samples（試作を作るだけ・投稿しない）/ rerender（指定の台本を書き出し直す）/ swap（予約中の動画を作り直した版に差し替える）/ publish（指定の台本を次の空き枠に予約）/ trial（毎日と同じ作り方で試し作り・投稿しない。本数は samples）/ clip（横動画の切り抜きを1本作って予約）/ clip-trial（切り抜きの試し作り・投稿しない）/ clip-publish（指定した切り抜きの台本を予約）"
         default: daily
       extra_videos:
         description: "目標在庫(6本)にさらに上乗せして作る本数(通常は0)"
@@ -171,7 +174,12 @@ jobs:
             grep -q "一部未完了" /tmp/pub.log && node publish/publish.mjs "$s" || true
           done
 
+      - name: Hold back clips that still lack the link button to the long video
+        if: inputs.task == 'daily' || inputs.task == 'clip'
+        run: cd neko && node publish/clip_guard.mjs || echo "::warning::切り抜きの本編ボタンの確認に失敗"
+
       - name: Make and schedule shorts (Claude Code)
+        id: memes
         if: inputs.task == 'daily'
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -185,11 +193,52 @@ jobs:
           # 公開済みのショートを再生リスト「shorts動画」にそろえる（手で投稿したものも入る。2026-12-23 ユーザー指示）
           (cd neko && node publish/playlist.mjs) || echo "再生リストの更新に失敗（続ける）"
           OUT=$(cd neko && node publish/slots.mjs --target $NEKO_TARGET); echo "$OUT"
-          if echo "$OUT" | head -1 | grep -q '"need":0' && ! echo "$OUT" | grep -q "途中で止まった"; then echo "在庫が足りているので今回は作らない"; exit 0; fi
+          if echo "$OUT" | head -1 | grep -q '"need":0' && ! echo "$OUT" | grep -q "途中で止まった"; then echo "在庫が足りているので今回は作らない"; echo "idle=1" >> "$GITHUB_OUTPUT"; exit 0; fi
           claude -p "$(cat neko/cloud/daily.md)" \
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep" \
             --output-format stream-json --verbose \
             | jq -r --unbuffered 'if .type=="assistant" then (.message.content[]? | if .type=="text" then "💬 " + .text elif .type=="tool_use" then "🔧 " + .name + " " + ((.input.command // .input.file_path // .input.pattern // "") | tostring | .[0:240]) else empty end) elif .type=="result" then "=== 結果 ===\n" + (.result // "") else empty end'
+
+      - name: Make and schedule one clip of a long video (Claude Code)
+        if: inputs.task == 'clip' || inputs.task == 'clip-trial' || (inputs.task == 'daily' && steps.memes.outputs.idle == '1')
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CLIP_TRIAL: ${{ inputs.task == 'clip-trial' && '1' || '0' }}
+        run: |
+          set -o pipefail
+          OUT=$(cd neko && node publish/clip_slots.mjs); echo "$OUT"
+          if [ "$CLIP_TRIAL" != 1 ] && echo "$OUT" | head -1 | grep -q '"need":0'; then echo "切り抜きは足りているので今回は作らない"; exit 0; fi
+          claude -p "$(cat neko/cloud/clip.md)" \
+            --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch" \
+            --output-format stream-json --verbose \
+            | jq -r --unbuffered 'if .type=="assistant" then (.message.content[]? | if .type=="text" then "💬 " + .text elif .type=="tool_use" then "🔧 " + .name + " " + ((.input.command // .input.file_path // .input.query // .input.url // "") | tostring | .[0:240]) else empty end) elif .type=="result" then "=== 結果 ===\n" + (.result // "") else empty end'
+
+      - uses: actions/upload-artifact@v4
+        if: always() && (inputs.task == 'clip-trial' || inputs.task == 'clip')
+        with:
+          name: clip
+          retention-days: 14
+          if-no-files-found: warn
+          path: |
+            neko/clips/renders/clip_*.mp4
+            neko/clips/renders/clip_*_thumbnail.png
+            neko/clips/renders/clip_*_sheet.jpg
+            neko/clips/scripts/
+
+      - name: Render given clips again and schedule them
+        if: inputs.task == 'clip-publish'
+        env:
+          STORIES: ${{ inputs.stories }}
+        run: |
+          set -e
+          cd neko
+          for s in $STORIES; do
+            python -X utf8 clips/build/bank.py get "$(python -c "import json,sys; print(json.load(open(sys.argv[1],encoding='utf-8'))['src'])" "$s")"
+            python -X utf8 clips/build/make_clip.py "$s"
+            slot=$(node publish/clip_slots.mjs | head -1 | python -c "import json,sys; print(json.loads(sys.stdin.readline())['slot'])")
+            node publish/clip.mjs "$s" --slot "$slot" | tee /tmp/clip.log
+            grep -q "一部未完了" /tmp/clip.log && node publish/clip.mjs "$s" || true
+          done
 
       - name: Weekly research (Claude Code)
         if: inputs.task == 'weekly'

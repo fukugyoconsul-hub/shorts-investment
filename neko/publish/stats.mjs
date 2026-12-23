@@ -3,7 +3,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { google } from "googleapis";
-import { ROOT, PUBLISHED, readJson, youtubeClient, jstLabel } from "./common.mjs";
+import { ROOT, PUBLISHED, CLIPS, readJson, writeJson, youtubeClient, jstLabel } from "./common.mjs";
 
 const pub = readJson(PUBLISHED, {});
 const live = Object.entries(pub).filter(([, p]) => p.videoId && !p.replaced && new Date(p.publishAt).getTime() < Date.now());  // replaced＝差し替えた旧版（非公開）
@@ -54,6 +54,21 @@ const rows = live.map(([sid, p]) => {
 const stuck = rows.filter((r) => r.days >= 1 && r.views < 50);
 if (stuck.length) console.log("要確認: 公開から1日以上たっても50回未満 → " + stuck.map((r) => `${r.sid}（${r.views}回）`).join("・") + "。中身のせいと決める前に、その日のチャンネル全体のフィード流入と YouTube の公式の不具合情報を見る。勝手に消さない・上げ直さない（ユーザーに知らせる）");
 
+// 横動画の切り抜き（2026-12-24〜）。目的は本編への誘導なので、本編の再生が公開後にどれだけ増えたかも並べる
+const clips = readJson(CLIPS, {}), pubClips = Object.entries(clips).filter(([, r]) => r.videoId && !r.deletedAt && new Date(r.publishAt).getTime() < Date.now());
+const clipRows = [];
+if (pubClips.length) {
+  const ids = [...new Set(pubClips.flatMap(([, r]) => [r.videoId, r.longId]))], v = new Map();
+  for (let i = 0; i < ids.length; i += 50) for (const x of (await youtube.videos.list({ part: ["statistics"], id: ids.slice(i, i + 50) })).data.items ?? []) v.set(x.id, x.statistics);
+  let ch = false;
+  for (const [id, r] of pubClips) {
+    const now = Number(v.get(r.longId)?.viewCount ?? 0), views = Number(v.get(r.videoId)?.viewCount ?? 0), days = Math.max((Date.now() - new Date(r.publishAt).getTime()) / 864e5, 0.5);
+    if (r.longBase == null && now) { r.longBase = now; ch = true; }
+    clipRows.push(`| ${id} | ${jstLabel(r.publishAt)} | ${r.title} | ${views} | ${Math.round(views / days)} | ${v.get(r.videoId)?.likeCount ?? ""} | +${now - (r.longBase ?? now)}（計${now}） |`);
+  }
+  if (ch) writeJson(CLIPS, clips);
+}
+
 const group = (key) => {
   const m = new Map();
   for (const r of rows) for (const k of [].concat(r[key] ?? "不明")) { const g = m.get(k) ?? []; g.push(r); m.set(k, g); }
@@ -76,6 +91,7 @@ const md = [
   "|---|---|---|---|---|---|---|---|---|---|---|",
   ...rows.map((r) => `| ${r.sid} | ${jstLabel(r.publishAt)} | ${r.format ?? ""} | ${r.genre ?? ""} | ${r.sec ?? ""}秒 | ${r.score ?? ""} | ${r.views} | ${Math.round(r.perDay)} | ${r.pct != null ? r.pct.toFixed(1) + "%" : ""} | ${r.likes} | ${r.subs ?? ""} |`),
   "",
+  ...(clipRows.length ? ["## 横動画の切り抜き（目的は本編への誘導）", "| id | 公開 | 題名 | 再生 | 1日あたり | 高評価 | 本編の再生の増え方（公開後） |", "|---|---|---|---|---|---|---|", ...clipRows, ""] : []),
   "## 型ごと（平均の1日あたり再生）",
   "| 型 | 本数 | 1日あたり |", "|---|---|---|", group("format"),
   "",
