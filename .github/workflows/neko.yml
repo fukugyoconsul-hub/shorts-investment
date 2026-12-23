@@ -206,6 +206,7 @@ jobs:
           CLIP_TRIAL: ${{ inputs.task == 'clip-trial' && '1' || '0' }}
         run: |
           set -o pipefail
+          if [ "${{ inputs.task }}" = daily ] && node -e 'process.exit(require("./neko/publish/main-settings.json").clips_paused ? 0 : 1)'; then echo "切り抜きは停止中（neko/publish/main-settings.json の clips_paused）"; exit 0; fi
           OUT=$(cd neko && node publish/clip_slots.mjs); echo "$OUT"
           if [ "$CLIP_TRIAL" != 1 ] && echo "$OUT" | head -1 | grep -q '"need":0'; then echo "切り抜きは足りているので今回は作らない"; exit 0; fi
           claude -p "$(cat neko/cloud/clip.md)" \
