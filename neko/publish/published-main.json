@@ -1488,6 +1488,10 @@
       "m043"
     ],
     "uploadedAt": "2026-12-23T01:50:08.447Z",
-    "thumb": true
+    "thumb": true,
+    "repo": true,
+    "sheet": true,
+    "sheetStatus": "公開予約",
+    "swapOf": "HlZC9p1bFUY"
   }
 }
