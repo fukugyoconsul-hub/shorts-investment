@@ -74,8 +74,10 @@ class Clip:
             else:
                 q = s.seq(B, sh); p = s.slide([n for a, n in q if t >= a - .04 or a == B['t0']][-1]); bs = [s.box(n) for _, n in q]; fb = [min(z[0] for z in bs) - 24, min(z[1] for z in bs) - 24, max(z[2] for z in bs) + 24, max(z[3] for z in bs) + 24]
             a = sh.get('box') or fb
-            if sh.get('box') and not sh.get('to'): h1 = int(min(h, max(300, W * (a[3] - a[1]) / (a[2] - a[0])))); y += (h - h1) // 2; h = h1   # 横長の範囲は、帯を細くして余計な所を映さない
-            B['y'] = y; v1 = s.view(a, h); v0 = (v1[0], v1[1], v1[2] * 1.07)
+            iw, ih = still(p).size; full = 'box' not in sh and a[0] <= 0 and a[1] <= 0 and a[2] >= iw and a[3] >= ih   # 画面いっぱいの写真
+            if full: a = [0, 0, iw, ih]
+            if (sh.get('box') or full) and not sh.get('to'): h1 = int(min(h, max(300, W * (a[3] - a[1]) / (a[2] - a[0])))); y += (h - h1) // 2; h = h1   # 横長の範囲は、帯を細くして余計な所を映さない
+            B['y'] = y; v1 = s.view(a, h); v0 = (v1[0], v1[1], v1[2] * (.94 if full else 1.07))
             if sh.get('to'): v0, v1 = v1, s.view(sh['to'], h)
             im.paste(blurbg(p, sh.get('dark', .66)), (0, 0)); c = Cam(p, v0, v1, W, h); k = (t - s.T(B, sh.get('to_at'), .15)) / (sh.get('to_sec', .8) if sh.get('to') else max(.1, B['t1'] - B['t0'])); c.draw(im, y, k, sh.get('fill', '#0a3a26')); B['h'] = h; col = LINE['photo' if sh.get('photo') else 'slide']; d.rectangle((0, y - 8, W, y), fill=col); d.rectangle((0, y + h, W, y + h + 8), fill=col); return c
         bgp = sh.get('bg') or s.seq(B, {})[0][1]; im.paste(blurbg(s.slide(bgp), .74, '#04102a'), (0, 0))
