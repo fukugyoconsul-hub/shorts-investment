@@ -8,7 +8,7 @@
     "uploadedAt": "2026-12-23T12:11:57.085Z",
     "thumb": true,
     "playlist": true,
-    "sheetStatus": "公開予約",
+    "sheetStatus": "公開",
     "sheet": true
   },
   "clip_mt4": {
@@ -83,6 +83,19 @@
     "related": true,
     "bgm": "nandeshou",
     "uploadedAt": "2026-12-23T18:22:46.624Z",
+    "playlist": true,
+    "sheetStatus": "公開予約",
+    "sheet": true,
+    "thumb": true
+  },
+  "clip_martin": {
+    "videoId": "dr7fJ0DiZNo",
+    "publishAt": "2027-01-23T10:00:00.000Z",
+    "title": "勝率57%が100%に？「高勝率」に見せる数え方のからくり",
+    "longId": "RS0w1bMt2hs",
+    "related": false,
+    "bgm": "223am",
+    "uploadedAt": "2026-12-26T11:40:07.761Z",
     "playlist": true,
     "sheetStatus": "公開予約",
     "sheet": true,
